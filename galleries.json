@@ -15,7 +15,8 @@
     "entry": "free",
     "accessibility": "The lift to lower level 3 in the Naala Nura building is temporarily out of service.",
     "source": "seed",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "geocode_failed": "2026-12-07"
   },
   "museum_of_contemporary_art_australia": {
     "name": "Museum of Contemporary Art Australia",
@@ -123,7 +124,8 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "geocode_failed": "2026-12-07"
   },
   "uts": {
     "name": "UTS Gallery",
@@ -177,7 +179,8 @@
     "entry": "paid",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "geocode_failed": "2026-12-07"
   },
   "roslyn_oxley9": {
     "name": "Roslyn Oxley9 Gallery",
@@ -267,7 +270,8 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "geocode_failed": "2026-12-07"
   },
   "darren_knight": {
     "name": "Darren Knight Gallery",
@@ -303,7 +307,8 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "geocode_failed": "2026-12-07"
   },
   "king_street_gallery_on_william": {
     "name": "King Street Gallery on William",
@@ -339,7 +344,8 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "geocode_failed": "2026-12-07"
   },
   "nanda/hobbs": {
     "name": "Nanda/Hobbs",
@@ -447,7 +453,8 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "geocode_failed": "2026-12-07"
   },
   "station_sydney": {
     "name": "STATION Sydney",
@@ -465,16 +472,17 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "geocode_failed": "2026-12-07"
   },
   "schmick_contemporary": {
     "name": "Schmick Contemporary",
     "type": "commercial",
     "address": "Level 1/2-16 Quay St",
     "suburb": "Haymarket",
-    "postcode": "",
-    "latitude": null,
-    "longitude": null,
+    "postcode": "2000",
+    "latitude": -33.8817953,
+    "longitude": 151.2034315,
     "website": "",
     "instagram": "@schmickcontemporary",
     "email": "",
@@ -537,7 +545,8 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "geocode_failed": "2026-12-07"
   },
   "4a_centre_for_contemporary_asian_art": {
     "name": "4A Centre for Contemporary Asian Art",
@@ -627,7 +636,8 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "geocode_failed": "2026-12-07"
   },
   "gaffa": {
     "name": "Gaffa Gallery",
@@ -688,9 +698,9 @@
     "type": "commercial",
     "address": "Shop 4/450 Elizabeth St",
     "suburb": "Surry Hills",
-    "postcode": "",
-    "latitude": null,
-    "longitude": null,
+    "postcode": "2010",
+    "latitude": -33.8874389,
+    "longitude": 151.2083468,
     "website": "https://m2gallery.com.au",
     "instagram": "@m2gallery",
     "email": "",
@@ -1041,7 +1051,8 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:art_almanac",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "geocode_failed": "2026-12-07"
   },
   "state_library_of_nsw": {
     "name": "State Library of NSW",
@@ -1059,7 +1070,8 @@
     "entry": "unknown",
     "accessibility": "The Library is for people of all abilities to access and engage with its facilities and services.",
     "source": "exhibition:city_of_sydney",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "geocode_failed": "2026-12-07"
   },
   "nasha": {
     "name": "Nasha",
@@ -1247,8 +1259,8 @@
     "address": "Level 1/45 Hutchinson St",
     "suburb": "Surry Hills",
     "postcode": "2010",
-    "latitude": null,
-    "longitude": null,
+    "latitude": -33.8848576,
+    "longitude": 151.2173628,
     "website": "https://www.velvetlobster.com.au/",
     "instagram": "@velvet.lobster",
     "email": "info@velvetlobster.com.au",
@@ -1265,8 +1277,8 @@
     "address": "Level 1, 102/8 Quay St",
     "suburb": "Haymarket",
     "postcode": "2000",
-    "latitude": null,
-    "longitude": null,
+    "latitude": -33.8811302,
+    "longitude": 151.2033723,
     "website": "https://www.passagegallery.com/",
     "instagram": "@passagegallery_",
     "email": "info@passagegallery.com",
@@ -1455,7 +1467,8 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "geocode_failed": "2026-12-07"
   },
   "campbelltown_arts_centre": {
     "name": "Campbelltown Arts Centre",
@@ -1761,7 +1774,8 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "geocode_failed": "2026-12-07"
   },
   "barometer": {
     "name": "BAROMETER Gallery",
@@ -2049,7 +2063,8 @@
     "entry": "free",
     "accessibility": "Wheelchair accessible",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "geocode_failed": "2026-12-07"
   },
   "sydney_observatory": {
     "name": "Sydney Observatory",
@@ -2111,8 +2126,8 @@
     "address": "03/46a Macleay St",
     "suburb": "Potts Point",
     "postcode": "2011",
-    "latitude": null,
-    "longitude": null,
+    "latitude": -33.8712763,
+    "longitude": 151.2255544,
     "website": "https://www.free-man.gallery/",
     "instagram": "@__free__man___",
     "email": "info@free-man.gallery",
