@@ -1184,7 +1184,7 @@
     "50 glass maguraglass open ruby st studio": "2782cb2ad702"
   },
   "__meta__": {
-    "last_run": "2026-12-07T10:39:34.433073+00:00",
+    "last_run": "2026-12-07T20:10:06.024791+00:00",
     "instagram_latest": "2026-12-02T02:31:47+0000"
   },
   "747cbd06e895": {
@@ -1310,9 +1310,10 @@
     "description": "Near at Hand: Dobell Australian Drawing Biennial 2026. Opens 12 September 2026. Free ; Nolan Origins. Opens 3 October 2026. Charges apply ; Paula do Prado. Opens ...",
     "source": "serper",
     "source_url": "https://www.artgallery.nsw.gov.au/whats-on/exhibitions/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-14T09:19:56.612195+00:00",
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "art_gallery_of_new_south_wales"
   },
   "7617d2645f0d": {
     "title": "Sydney Contemporary",
@@ -3382,9 +3383,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/Db7O-ilidjz/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-14T09:19:56.637371+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "arthouse"
   },
   "03db9dfd9ec2": {
     "title": "Jacquie Meng",
@@ -3401,10 +3403,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/Db7O-ilidjz/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-14T09:19:56.637398+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "schmick_contemporary"
   },
   "f73e7cef57b1": {
     "title": "Oscar Nimmo: No Place",
@@ -3421,10 +3424,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/Db7O-ilidjz/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-14T09:19:56.637419+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "nasha"
   },
   "0b28009f966f": {
     "title": "Kyle Montgomery | Sly Morikawa: CAVOK",
@@ -3461,7 +3465,8 @@
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/Db7O-ilidjz/",
     "status": "active",
-    "first_seen": "2026-08-14T09:19:56.637469+00:00"
+    "first_seen": "2026-08-14T09:19:56.637469+00:00",
+    "gallery_id": "museum_of_contemporary_art_australia"
   },
   "8f84427da7c6": {
     "title": "Group Exhibition: The Edge of Things",
@@ -3479,7 +3484,8 @@
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/Db7O-ilidjz/",
     "status": "active",
-    "first_seen": "2026-08-14T09:19:56.637494+00:00"
+    "first_seen": "2026-08-14T09:19:56.637494+00:00",
+    "gallery_id": "art_gallery_of_new_south_wales"
   },
   "8a8b36a5aefb": {
     "title": "Kathy Temin: Wall Works 2026",
@@ -3496,9 +3502,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/Db7O-ilidjz/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-14T09:19:56.637515+00:00",
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "ames_yavuz"
   },
   "0266626ac1a8": {
     "title": "Douglas Schofield | Tom Carment",
@@ -3515,8 +3522,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DbpH580CY-0/",
-    "status": "active",
-    "first_seen": "2026-08-14T09:19:56.637537+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-14T09:19:56.637537+00:00",
+    "gallery_id": "king_street_gallery_on_william"
   },
   "eea468074ba3": {
     "title": "Group Exhibition: NEWCOMERS26",
@@ -3571,10 +3579,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DbpH580CY-0/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-14T09:19:56.637598+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "nanda/hobbs"
   },
   "5c0bf589b9dd": {
     "title": "Emily Valentine | Lucy Chetcuti",
@@ -3591,9 +3600,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DbpH580CY-0/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-14T09:19:56.637619+00:00",
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "stanley_street"
   },
   "af945f7a918a": {
     "title": "Group Exhibitions at Tin Sheds Gallery",
@@ -3628,10 +3638,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DbpH580CY-0/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-14T09:19:56.637662+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "m_contemporary"
   },
   "fcf96b9f1be8": {
     "title": "Elger Esser | Locust Jones",
@@ -3648,10 +3659,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DbpH580CY-0/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-14T09:19:56.637683+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "dominik_mersch"
   },
   "c5bb513acbd9": {
     "title": "Donna Marcus: GABO",
@@ -3668,8 +3680,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DbpH580CY-0/",
-    "status": "active",
-    "first_seen": "2026-08-14T09:19:56.637699+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-14T09:19:56.637699+00:00",
+    "gallery_id": "gallery_sally_dancuthbert"
   },
   "8a7dd4a32883": {
     "title": "Group Exhibition: Pilgrimage",
@@ -3705,8 +3718,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DbpH580CY-0/",
-    "status": "active",
-    "first_seen": "2026-08-14T09:19:56.637732+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-14T09:19:56.637732+00:00",
+    "gallery_id": "michael_reid_sydney"
   },
   "9826b8bec1b6": {
     "title": "Aidan Hartshorn: On whose authority",
@@ -3723,10 +3737,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DbpH580CY-0/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-14T09:19:56.637754+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "nsmith"
   },
   "05c9570adc86": {
     "title": "Group Exhibitions at Airspace Projects",
@@ -3743,10 +3758,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DbpH580CY-0/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-14T09:19:56.637771+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "airspace_projects"
   },
   "6493175a1d1e": {
     "title": "Robert Owen: Axiom",
@@ -3821,9 +3837,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DbXPxFgiQZV/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-14T09:19:56.637839+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "goodspace"
   },
   "448f15aaf220": {
     "title": "Emily Ebbs: F\u00e9th Fiada",
@@ -3840,10 +3857,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DbXPxFgiQZV/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-14T09:19:56.637854+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "art_leven"
   },
   "9dba349fed62": {
     "title": "Margaret Olley: Australian Intimiste",
@@ -3860,10 +3878,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DbXPxFgiQZV/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-14T09:19:56.637878+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "national_art_school"
   },
   "1fb893c030b8": {
     "title": "Peta Minnichi: Dissonance at the Edge of Light",
@@ -3880,10 +3899,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DbXPxFgiQZV/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-14T09:19:56.637904+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "velvet_lobster"
   },
   "39e4c20fab09": {
     "title": "Betty Russ: Tearing Field",
@@ -3957,10 +3977,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DbXPxFgiQZV/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-14T09:19:56.637977+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "articulate_project_space"
   },
   "de5f1582281c": {
     "title": "Group Exhibition: Midwinter 2026",
@@ -3977,10 +3998,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DbXPxFgiQZV/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-14T09:19:56.637998+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "defiance"
   },
   "e55cd42f55b8": {
     "title": "Shane Salvador | Nyunmiti Burton",
@@ -3997,10 +4019,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DbXPxFgiQZV/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-14T09:19:56.638020+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "martin_browne_contemporary"
   },
   "c0da2c9854c2": {
     "title": "Group Exhibition: The Weight",
@@ -4075,10 +4098,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DbFar9XCbhd/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-14T09:19:56.638096+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "liverpool_street"
   },
   "cfa51832a71f": {
     "title": "Joseph de la Hoyde: Ubiquity",
@@ -4133,10 +4157,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DbFar9XCbhd/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-14T09:19:56.638158+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "gallery_lnl"
   },
   "7efc2634051b": {
     "title": "Brett Whiteley: Coming Home",
@@ -4153,9 +4178,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DbFar9XCbhd/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-14T09:19:56.638176+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "brett_whiteley_studio"
   },
   "080a3ecf6ecb": {
     "title": "Aaron Crothers: Interconnected",
@@ -4192,10 +4218,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DbFar9XCbhd/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-14T09:19:56.638216+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "darren_knight"
   },
   "72758634bdff": {
     "title": "Group Exhibition: Model Home",
@@ -4305,9 +4332,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DawRcTAkuBv/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-14T09:19:56.638326+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "china_heights"
   },
   "7f98f94eec4e": {
     "title": "Group Exhibitions at Firstdraft",
@@ -4324,10 +4352,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DawRcTAkuBv/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-14T09:19:56.638340+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "firstdraft"
   },
   "077acc02974c": {
     "title": "\u00e9rresh: The Grotto",
@@ -4452,10 +4481,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DaebVLsifZz/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-14T09:19:56.638480+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "4a_centre_for_contemporary_asian_art"
   },
   "833280859282": {
     "title": "Sean Burgess: Glebe - The Good, The Bad, The",
@@ -4544,9 +4574,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DaP-A_ElOQm/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-14T09:19:56.638596+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "artspace"
   },
   "9e8a4b0b005e": {
     "title": "Jo Bertini",
@@ -4655,9 +4686,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DaP-A_ElOQm/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-14T09:19:56.638720+00:00",
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "art_gallery_of_new_south_wales"
   },
   "b20d60799507": {
     "title": "Tony Slater | Ivor Fabok",
@@ -4710,9 +4742,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DaP-A_ElOQm/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-14T09:19:56.638775+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "sydneysydney"
   },
   "a991e6d40cf7": {
     "title": "Group Exhibition: The Beast In Me",
@@ -4837,9 +4870,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DZ6mhdYiSEt/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-14T09:19:56.638940+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "redbase"
   },
   "295f95feee91": {
     "title": "A Constructed World",
@@ -4874,10 +4908,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DZ6mhdYiSEt/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-14T09:19:56.638970+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "campbelltown_arts_centre"
   },
   "61157577b784": {
     "title": "Mirdidingkingathi Juwarnda Sally Gabori",
@@ -4968,9 +5003,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DZptM46CSL9/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-14T09:19:56.639083+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "cassandra_bird"
   },
   "9146e1c4d686": {
     "title": "Edward Woodley: Onsite",
@@ -5041,10 +5077,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DZptM46CSL9/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-14T09:19:56.639155+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "palas"
   },
   "dd83c4be1923": {
     "title": "Avatar: Forms of Vishnu",
@@ -5061,9 +5098,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DZptM46CSL9/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-14T09:19:56.639172+00:00",
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "art_gallery_of_new_south_wales"
   },
   "7eb791d5f550": {
     "title": "Maria Kontis",
@@ -5314,9 +5352,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DZIAIc8kiYH/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-14T09:19:56.639431+00:00",
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "woollahra_gallery_at_redleaf"
   },
   "cf2363bfb2d3": {
     "title": "Amanda Schunker: We Are All Shady Schists",
@@ -5369,9 +5408,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DZIAIc8kiYH/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-14T09:19:56.639500+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "eloise_cato"
   },
   "dd4d77bd9a62": {
     "title": "Janet Parker Smith: This Wild Ride",
@@ -5642,9 +5682,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DY1T4kBEqCA/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-14T09:19:56.639832+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "art_gallery_of_new_south_wales"
   },
   "e1dadfbc86f6": {
     "title": "Group Exhibition: New world order",
@@ -6111,9 +6152,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DbpH580CY-0/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.499802+00:00",
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "nanda/hobbs"
   },
   "150c7a655fb9": {
     "title": "Nathan Nhan: Proverbial",
@@ -6184,9 +6226,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DZ6mhdYiSEt/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.503028+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "redbase"
   },
   "c9f51d896745": {
     "title": "Mirdidingkingathi Juwarnda Sally Gabori and Judy Ledgerwood",
@@ -6365,9 +6408,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DYQ6iXtCWHQ/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.505635+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "goodspace"
   },
   "09224d6d08cb": {
     "title": "John Peart: Unfolding Time",
@@ -6492,9 +6536,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DYQ6iXtCWHQ/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.506127+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "gallery_144"
   },
   "4272e415f8ef": {
     "title": "Dale Frank: Chicken Soup",
@@ -6511,9 +6556,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DYQ6iXtCWHQ/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.506185+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "roslyn_oxley9"
   },
   "62e48586959e": {
     "title": "Todd Fuller | Elefteria Viavianos",
@@ -6602,9 +6648,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DYBHmJSkhUT/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.506498+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "cassandra_bird"
   },
   "b468694f491f": {
     "title": "Archibald, Wynne and Sulman Prizes 2026",
@@ -6766,9 +6813,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DXa2_F5iRno/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.507172+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "schmick_contemporary"
   },
   "d16acf25b308": {
     "title": "Creed McTaggart: High End Memory",
@@ -6785,9 +6833,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DXa2_F5iRno/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.507229+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "china_heights"
   },
   "8a7257c8555e": {
     "title": "Balang John Mawurndjul AM | Kay Lindjuwanga",
@@ -7129,9 +7178,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DWUyby1kt-g/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.508683+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "chalk_horse"
   },
   "08cbabbc7bd0": {
     "title": "Xavier Baxter",
@@ -7166,9 +7216,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DWUyby1kt-g/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.508777+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "darren_knight"
   },
   "85d1e6a75b39": {
     "title": "Group Exhibition: Horizon 26",
@@ -7419,9 +7470,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DVui8makiql/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.509577+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "sydenham_international"
   },
   "10f363866fb8": {
     "title": "Lyndi Sale: Viriditas",
@@ -7528,9 +7580,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DVKQP-mEqin/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.509983+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "goodspace"
   },
   "8db681f34d13": {
     "title": "Kim Leutwyler: Desert Ballads and Sharp Spurs",
@@ -7691,9 +7744,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DUmpWHVEnAO/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.510544+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "goodspace"
   },
   "cd15400df6c5": {
     "title": "Group Show: Between Earth and Moon",
@@ -7800,9 +7854,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DUQXfsFkqGT/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.510901+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "goodspace"
   },
   "deaf1c16fa9e": {
     "title": "Catherine Clayton-Smith | Rachelle Lawler",
@@ -7855,9 +7910,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DUQXfsFkqGT/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.511114+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "fine_arts_sydney"
   },
   "ef2575df1e8d": {
     "title": "Dick Watkins: Dreams of Marvel",
@@ -8000,8 +8056,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DRyKVPikr1s/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.511573+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.511573+00:00",
+    "gallery_id": "sca"
   },
   "c3cbdff94c2c": {
     "title": "Group Show: Layer By Layer",
@@ -8036,8 +8093,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DRyKVPikr1s/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.511697+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.511697+00:00",
+    "gallery_id": "national_art_school"
   },
   "c7d08fa416c2": {
     "title": "Summer Group Show",
@@ -8054,8 +8112,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DRyKVPikr1s/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.511758+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.511758+00:00",
+    "gallery_id": "m_contemporary"
   },
   "3ddd418b1b6c": {
     "title": "Group Show: Whiteout",
@@ -8108,8 +8167,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DRyKVPikr1s/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.511913+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.511913+00:00",
+    "gallery_id": "redbase"
   },
   "2a83c5c90717": {
     "title": "Group Show: Shrimp Show",
@@ -8126,8 +8186,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DRyKVPikr1s/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.511998+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.511998+00:00",
+    "gallery_id": "velvet_lobster"
   },
   "a01936e399f5": {
     "title": "Christina May Carey",
@@ -8144,8 +8205,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DRyKVPikr1s/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.512062+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.512062+00:00",
+    "gallery_id": "laila"
   },
   "1b333290ead0": {
     "title": "Group Show: Painting Now",
@@ -8162,8 +8224,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DRyKVPikr1s/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.512125+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.512125+00:00",
+    "gallery_id": "michael_reid_sydney"
   },
   "a2dc01f39bb8": {
     "title": "Ron Mueck: Encounter",
@@ -8180,8 +8243,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DRyKVPikr1s/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.512185+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.512185+00:00",
+    "gallery_id": "art_gallery_of_new_south_wales"
   },
   "056e56848893": {
     "title": "Group Show: Visions of the Harbour",
@@ -8198,8 +8262,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DRgLectkvyi/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.512260+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.512260+00:00",
+    "gallery_id": "woollahra_gallery_at_redleaf"
   },
   "e1ef612472e8": {
     "title": "Michael Simms: Staged Theoretical",
@@ -8216,8 +8281,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DRgLectkvyi/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.512331+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.512331+00:00",
+    "gallery_id": "eloise_cato"
   },
   "8643061ac857": {
     "title": "Group Show: Shades of Blue",
@@ -8234,8 +8300,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DRgLectkvyi/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.512396+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.512396+00:00",
+    "gallery_id": "goodspace"
   },
   "dedeb0e5c210": {
     "title": "Laura Jones: Rooms y",
@@ -8270,8 +8337,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DRgLectkvyi/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.512525+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.512525+00:00",
+    "gallery_id": "australian_design_centre"
   },
   "aa6699ca8cfc": {
     "title": "James Drinkwater: Anchored by the Sun",
@@ -8306,8 +8374,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DRgLectkvyi/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.512682+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.512682+00:00",
+    "gallery_id": "the_commercial"
   },
   "0b8ce5a6e29c": {
     "title": "Group Show: AT15",
@@ -8342,8 +8411,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DRgLectkvyi/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.512795+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.512795+00:00",
+    "gallery_id": "tiliqua_tiliqua"
   },
   "be63c2abec80": {
     "title": "Julia Gutman: A Fine Line",
@@ -8378,8 +8448,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DROEWh-EvIK/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.512915+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.512915+00:00",
+    "gallery_id": "king_street_gallery_on_william"
   },
   "5df105cac593": {
     "title": "Margaret Preston: A Collection of Important Prints",
@@ -8396,8 +8467,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DROEWh-EvIK/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.513022+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.513022+00:00",
+    "gallery_id": "michael_reid_sydney"
   },
   "f60d2b8fecbc": {
     "title": "Adam Lee: | am the Hermit, You Are the Cave",
@@ -8414,7 +8486,7 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DROEWh-EvIK/",
-    "status": "active",
+    "status": "needs_review",
     "first_seen": "2026-08-16T06:38:39.513102+00:00"
   },
   "66d91ab87235": {
@@ -8432,8 +8504,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DROEWh-EvIK/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.513160+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.513160+00:00",
+    "gallery_id": "nsmith"
   },
   "1cb5d00c47cf": {
     "title": "Group Show: Surfaced",
@@ -8450,8 +8523,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DROEWh-EvIK/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.513218+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.513218+00:00",
+    "gallery_id": "tiliqua_tiliqua"
   },
   "6185f47628d7": {
     "title": "Georgina Cue: | Knew That | Was Watching Television",
@@ -8468,8 +8542,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DROEWh-EvIK/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.513301+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.513301+00:00",
+    "gallery_id": "passage"
   },
   "8ea92de19c61": {
     "title": "Daniel Boyd: I'm Going",
@@ -8504,8 +8579,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DROEWh-EvIK/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.513430+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.513430+00:00",
+    "gallery_id": "1301sw"
   },
   "4c1e2f039523": {
     "title": "Group Show: Love Letter",
@@ -8522,8 +8598,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DROEWh-EvIK/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.513490+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.513490+00:00",
+    "gallery_id": "ames_yavuz"
   },
   "d8f924d31cda": {
     "title": "Group Show: Data Dreams",
@@ -8540,8 +8617,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DROEWh-EvIK/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.513551+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.513551+00:00",
+    "gallery_id": "museum_of_contemporary_art_australia"
   },
   "0881f6f71693": {
     "title": "Chanel Tobler: Dissolving A Marrow Economy",
@@ -8558,8 +8636,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DROEWh-EvIK/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.513630+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.513630+00:00",
+    "gallery_id": "nasha"
   },
   "85af7214ed91": {
     "title": "Gregg Penn: Cosmic Wonder",
@@ -8612,8 +8691,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DROEWh-EvIK/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.513804+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.513804+00:00",
+    "gallery_id": "sydenham_international"
   },
   "2c9132d8cee3": {
     "title": "Megan McKenzie: Inner Workings",
@@ -8648,8 +8728,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DQ8GVRnEv0T/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.513994+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.513994+00:00",
+    "gallery_id": "curatorial_and_co"
   },
   "0991697e49e1": {
     "title": "Group Show: Not What it Scenes",
@@ -8666,8 +8747,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DQ8GVRnEv0T/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.514065+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.514065+00:00",
+    "gallery_id": "goodspace"
   },
   "9f788b0e6f00": {
     "title": "Group Show: Superposition",
@@ -8684,8 +8766,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DQ8GVRnEv0T/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.514115+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.514115+00:00",
+    "gallery_id": "gallery_144"
   },
   "e78f8a4e2eda": {
     "title": "Group Show: There is Birdsong",
@@ -8702,8 +8785,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DQ8GVRnEv0T/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.514181+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.514181+00:00",
+    "gallery_id": "barometer"
   },
   "872b4f4672ba": {
     "title": "Group Show: Immersion",
@@ -8720,8 +8804,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DQ8GVRnEv0T/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.514241+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.514241+00:00",
+    "gallery_id": "draw_space"
   },
   "0b6834fa1b08": {
     "title": "Christopher Kulendran Thomas | Marion Abraham",
@@ -8738,8 +8823,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DQ8GVRnEv0T/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.514322+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.514322+00:00",
+    "gallery_id": "artspace"
   },
   "966145bafde6": {
     "title": "Clemens Krauss: Touched",
@@ -8756,8 +8842,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DQ8GVRnEv0T/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.514384+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.514384+00:00",
+    "gallery_id": "dominik_mersch"
   },
   "1ee4a82cd3cd": {
     "title": "Nicola Moss: Trees are the Answer",
@@ -8810,8 +8897,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DQ8GVRnEv0T/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.514588+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.514588+00:00",
+    "gallery_id": "tiliqua_tiliqua"
   },
   "8554cffda0de": {
     "title": "Matthias Garcia: A Will of Candour",
@@ -8828,8 +8916,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DQ8GVRnEv0T/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.514658+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.514658+00:00",
+    "gallery_id": "chauffeur"
   },
   "f310002051bc": {
     "title": "Shaun Daniel Allen: Between Lands",
@@ -8846,8 +8935,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DQ8GVRnEv0T/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.514727+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.514727+00:00",
+    "gallery_id": "china_heights"
   },
   "9473873fc2a0": {
     "title": "Owen Rye: A Review",
@@ -8882,8 +8972,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DQ8GVRnEv0T/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.514857+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.514857+00:00",
+    "gallery_id": "minerva"
   },
   "fc55daad25b8": {
     "title": "Agus Wijaya: Red Milk",
@@ -8900,8 +8991,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DQ8GVRnEv0T/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.514917+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.514917+00:00",
+    "gallery_id": "stanley_street"
   },
   "29539182d50b": {
     "title": "Anna Mould: Statecraft",
@@ -8918,8 +9010,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DQ8GVRnEv0T/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.515004+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.515004+00:00",
+    "gallery_id": "syrup"
   },
   "a5f5c055e718": {
     "title": "Cameron Haas | Oksana Basarab",
@@ -8936,8 +9029,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DQ8GVRnEv0T/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.515071+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.515071+00:00",
+    "gallery_id": "m_contemporary"
   },
   "aa25b42ecbcb": {
     "title": "Oasis: Definitely Maybe",
@@ -8972,8 +9066,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DQqFm9ckhtw/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.515189+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.515189+00:00",
+    "gallery_id": "goodspace"
   },
   "cd5c1e06d657": {
     "title": "Group Show: AutoMatic",
@@ -8990,8 +9085,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DQqFm9ckhtw/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.515235+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.515235+00:00",
+    "gallery_id": "saint_cloche"
   },
   "a99c6c15e7d2": {
     "title": "The Postgrad Show 2025",
@@ -9008,8 +9104,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DQqFm9ckhtw/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.515298+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.515298+00:00",
+    "gallery_id": "national_art_school"
   },
   "a6e0556bfc97": {
     "title": "Angus Hamra: Jidu and Sitto",
@@ -9026,8 +9123,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DQqFm9ckhtw/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.515364+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.515364+00:00",
+    "gallery_id": "piermarq"
   },
   "a0a23896f61f": {
     "title": "Group Show: Presence in Practice",
@@ -9044,8 +9142,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DQqFm9ckhtw/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.515441+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.515441+00:00",
+    "gallery_id": "tiliqua_tiliqua"
   },
   "ac8b89dc7472": {
     "title": "Group Show: Under Her Skin #7",
@@ -9062,8 +9161,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DQqFm9ckhtw/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.515526+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.515526+00:00",
+    "gallery_id": "m2"
   },
   "285967ddab67": {
     "title": "Anastasia Parmson: Lines of Belonging",
@@ -9116,8 +9216,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DQqFm9ckhtw/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.515710+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.515710+00:00",
+    "gallery_id": "eloise_cato"
   },
   "28aa9af4aee8": {
     "title": "Tamara Henderson: Tantramar",
@@ -9134,8 +9235,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DQqFm9ckhtw/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.515774+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.515774+00:00",
+    "gallery_id": "palas"
   },
   "7a8fef7cd214": {
     "title": "Julz Beresford | Louise Firth",
@@ -9152,8 +9254,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DQqFm9ckhtw/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.515841+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.515841+00:00",
+    "gallery_id": "michael_reid_sydney"
   },
   "bb6037d58504": {
     "title": "Euan Macleod: Glacier",
@@ -9170,8 +9273,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DQqFm9ckhtw/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.515901+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.515901+00:00",
+    "gallery_id": "sh_ervin"
   },
   "8463be41c73e": {
     "title": "And Still | Rise",
@@ -9224,8 +9328,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DQqFm9ckhtw/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.516113+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.516113+00:00",
+    "gallery_id": "velvet_lobster"
   },
   "b94b1023d23b": {
     "title": "Fiona Connor: Rooms | Have Keys To",
@@ -9296,8 +9401,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DQYIvFREhxg/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.516454+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.516454+00:00",
+    "gallery_id": "gallery_144"
   },
   "cf775481d5db": {
     "title": "Group Show: The Good, The True, & The Beautiful",
@@ -9314,8 +9420,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DQYIvFREhxg/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.516533+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.516533+00:00",
+    "gallery_id": "goodspace"
   },
   "f35c06e6fd9c": {
     "title": "James Little: Drink Bleach",
@@ -9368,8 +9475,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DQYIvFREhxg/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.516720+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.516720+00:00",
+    "gallery_id": "darren_knight"
   },
   "22ad5b6cdd9f": {
     "title": "Allan Mitelman: Personal Space",
@@ -9458,8 +9566,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DQGKHrSD0gs/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.517038+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.517038+00:00",
+    "gallery_id": "curatorial_and_co"
   },
   "21139f2c01ae": {
     "title": "Group Show: Know You But Not At All",
@@ -9476,8 +9585,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DQGKHrSD0gs/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.517113+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.517113+00:00",
+    "gallery_id": "goodspace"
   },
   "1dc7d9e95f4d": {
     "title": "Charlotte Swiden: Portals",
@@ -9494,8 +9604,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DQGKHrSD0gs/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.517164+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.517164+00:00",
+    "gallery_id": "saint_cloche"
   },
   "38a1f04168f9": {
     "title": "Hal Witney | Christina Zimpell",
@@ -9584,8 +9695,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DQGKHrSD0gs/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.517521+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.517521+00:00",
+    "gallery_id": "barometer"
   },
   "381d4f26b2e1": {
     "title": "Adriane Strampp: The Architechture of Light",
@@ -9656,8 +9768,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DP0NteckugE/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.517808+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.517808+00:00",
+    "gallery_id": "goodspace"
   },
   "cedf0868f2d4": {
     "title": "Emily Ferretti: Night and Day",
@@ -9692,8 +9805,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DP0NteckugE/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.517945+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.517945+00:00",
+    "gallery_id": "m_contemporary"
   },
   "33a8b1fe8681": {
     "title": "Group Show: Future Universe",
@@ -9710,8 +9824,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DP0NteckugE/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.518017+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.518017+00:00",
+    "gallery_id": "velvet_lobster"
   },
   "e9d324d5df90": {
     "title": "Phill Stallard: Road Trip",
@@ -9746,8 +9861,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DP0NteckugE/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.518163+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.518163+00:00",
+    "gallery_id": "art_gallery_of_new_south_wales"
   },
   "47391991d893": {
     "title": "Danie Mellor: Dirran sd",
@@ -9854,8 +9970,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DP0NteckugE/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.518536+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.518536+00:00",
+    "gallery_id": "china_heights"
   },
   "8c080baf9c89": {
     "title": "Tanya Cubric | Felix Jackson | Samuel Chan",
@@ -9872,8 +9989,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DP0NteckugE/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.518615+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.518615+00:00",
+    "gallery_id": "firstdraft"
   },
   "8739912565c6": {
     "title": "Tom Blake: Index of a Stream",
@@ -9890,8 +10008,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DP0NteckugE/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.518681+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.518681+00:00",
+    "gallery_id": "nsmith"
   },
   "f00dc0bbb145": {
     "title": "Mika Utzon Popov: Made",
@@ -9962,8 +10081,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DPiJJwQkltc/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.518959+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.518959+00:00",
+    "gallery_id": "saint_cloche"
   },
   "64a395b42e12": {
     "title": "Fauvette Loureiro Memorial Scholarship 2025",
@@ -10016,8 +10136,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DPiJJwQkltc/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.519178+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.519178+00:00",
+    "gallery_id": "goodspace"
   },
   "a8727584fe34": {
     "title": "Group Show: Landscapes Reimagined",
@@ -10052,8 +10173,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DPiJJwQkltc/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.519293+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.519293+00:00",
+    "gallery_id": "tiliqua_tiliqua"
   },
   "81cd39b1341e": {
     "title": "Linda Sok: Lineage 1631.1",
@@ -10070,8 +10192,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DPiJJwQkltc/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.519356+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.519356+00:00",
+    "gallery_id": "eloise_cato"
   },
   "1c760efa4b78": {
     "title": "Group Show: Ideas in Hand",
@@ -10142,8 +10265,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DPiJJwQkltc/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.519602+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.519602+00:00",
+    "gallery_id": "martin_browne_contemporary"
   },
   "60c48747efe5": {
     "title": "Group Show: Am A.|. Human Yet?",
@@ -10178,8 +10302,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DPiJJwQkltc/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.519723+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.519723+00:00",
+    "gallery_id": "barometer"
   },
   "639bf22d6df9": {
     "title": "Tim Buckovic",
@@ -10214,8 +10339,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DPiJJwQkltc/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.519836+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.519836+00:00",
+    "gallery_id": "art_gallery_of_new_south_wales"
   },
   "8fcc6e21f36f": {
     "title": "Group Show: Paper Country",
@@ -10232,8 +10358,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DPiJJwQkltc/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.519903+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.519903+00:00",
+    "gallery_id": "art_leven"
   },
   "879e94000572": {
     "title": "Hugo Blomley: Wall Works",
@@ -10322,8 +10449,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DPQNw_CEkj1/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.520254+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.520254+00:00",
+    "gallery_id": "goodspace"
   },
   "53afc3477b8a": {
     "title": "Group Show: Elegant Gesture",
@@ -10358,8 +10486,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DPQNw_CEkj1/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.520366+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.520366+00:00",
+    "gallery_id": "ames_yavuz"
   },
   "8c910e2b8828": {
     "title": "Brook Andrew: Death of a Memorial",
@@ -10412,8 +10541,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DPQNw_CEkj1/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.520576+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.520576+00:00",
+    "gallery_id": "piermarq"
   },
   "8bf18b7315c5": {
     "title": "Group Show: Halfway",
@@ -10484,8 +10614,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DPQNw_CEkj1/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.520807+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.520807+00:00",
+    "gallery_id": "museum_of_contemporary_art_australia"
   },
   "95bcaacfa7d6": {
     "title": "Group Show: Apothecary",
@@ -10502,8 +10633,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DPQNw_CEkj1/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.520871+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.520871+00:00",
+    "gallery_id": "tiliqua_tiliqua"
   },
   "1913002facd9": {
     "title": "Group Show: Resurfacing",
@@ -10574,8 +10706,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DO-QYf-Ehlk/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.521148+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.521148+00:00",
+    "gallery_id": "king_street_gallery_on_william"
   },
   "64918352301a": {
     "title": "Leeroy Chapman: The Sacredness of Nothing",
@@ -10628,8 +10761,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DO-QYf-Ehlk/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.521357+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.521357+00:00",
+    "gallery_id": "goodspace"
   },
   "33b6ce418fc3": {
     "title": "Alex Seaton: The Fabulists",
@@ -10664,8 +10798,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DO-QYf-Ehlk/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.521511+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.521511+00:00",
+    "gallery_id": "m_contemporary"
   },
   "2aa9b81e7d81": {
     "title": "Brooklyn Whelan | Braddon Snape",
@@ -10700,8 +10835,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DO-QYf-Ehlk/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.521640+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.521640+00:00",
+    "gallery_id": "tiliqua_tiliqua"
   },
   "558be28e7572": {
     "title": "James Angus | Hilarie Mais",
@@ -10736,8 +10872,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DO-QYf-Ehlk/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.521791+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.521791+00:00",
+    "gallery_id": "woollahra_gallery_at_redleaf"
   },
   "37171dfcfab0": {
     "title": "Lionel Fogarty: Burraloupoo",
@@ -10754,8 +10891,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DO-QYf-Ehlk/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.521858+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.521858+00:00",
+    "gallery_id": "darren_knight"
   },
   "a9b9e3103b77": {
     "title": "Peter Godwin: Notes to Oneself",
@@ -10772,8 +10910,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DO-QYf-Ehlk/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.521942+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.521942+00:00",
+    "gallery_id": "defiance"
   },
   "5ba5c82d172c": {
     "title": "Tessa MacKay: Social Realism",
@@ -10808,8 +10947,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DO-QYf-Ehlk/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.522088+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.522088+00:00",
+    "gallery_id": "stanley_street"
   },
   "bc98ab97cc8b": {
     "title": "Group Show: Take A Walk",
@@ -10826,8 +10966,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DOsNcBbkuAo/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.522152+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.522152+00:00",
+    "gallery_id": "goodspace"
   },
   "1b5ae94c78fd": {
     "title": "Tim Price: Paint is the Crystal Ball",
@@ -10844,8 +10985,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DOsNcBbkuAo/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.522224+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.522224+00:00",
+    "gallery_id": "velvet_lobster"
   },
   "69f159acf3a7": {
     "title": "Stephanie Houghton: VIBES",
@@ -10880,8 +11022,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DOsNcBbkuAo/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.522354+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.522354+00:00",
+    "gallery_id": "saint_cloche"
   },
   "7834856541da": {
     "title": "Piers Greville | David Ralph",
@@ -10898,8 +11041,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DOsNcBbkuAo/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.522461+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.522461+00:00",
+    "gallery_id": "dominik_mersch"
   },
   "df9468ae66b7": {
     "title": "Group Show at Prop Gallery",
@@ -10970,8 +11114,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DOaIYWpktM5/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.522714+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.522714+00:00",
+    "gallery_id": "goodspace"
   },
   "3eb5023ad9d0": {
     "title": "Group Show: No Cash Value",
@@ -11096,8 +11241,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DOH6jfqEtUJ/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.523180+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.523180+00:00",
+    "gallery_id": "goodspace"
   },
   "cce563eee49b": {
     "title": "Caldwell-Farrell-Standford",
@@ -11114,8 +11260,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DOH6jfqEtUJ/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.523245+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.523245+00:00",
+    "gallery_id": "tiliqua_tiliqua"
   },
   "c5fe17c628be": {
     "title": "Group Show: Sentinels",
@@ -11132,8 +11279,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DOH6jfqEtUJ/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.523304+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.523304+00:00",
+    "gallery_id": "saint_cloche"
   },
   "6c722853a4c5": {
     "title": "Mohamed Khadra: Conference of the Birds y",
@@ -11150,8 +11298,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DOH6jfqEtUJ/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.523377+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.523377+00:00",
+    "gallery_id": "gallery_144"
   },
   "f6d3b1a663de": {
     "title": "Guido Maestri: Buoy y",
@@ -11186,8 +11335,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DOH6jfqEtUJ/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.523503+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.523503+00:00",
+    "gallery_id": "piermarq"
   },
   "06f07854bd56": {
     "title": "Group Show at Australian Galleries",
@@ -11222,8 +11372,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DOH6jfqEtUJ/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.523611+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.523611+00:00",
+    "gallery_id": "m_contemporary"
   },
   "cab751711d11": {
     "title": "Seamus Heidenreich: Time Steps",
@@ -11258,8 +11409,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DOH6jfqEtUJ/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.523740+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.523740+00:00",
+    "gallery_id": "museum_of_contemporary_art_australia"
   },
   "40adb96d4381": {
     "title": "Anoushka Sansom | Ash Veitch | Jeni Mulvey | Group Sh",
@@ -11276,8 +11428,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DOH6jfqEtUJ/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.523831+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.523831+00:00",
+    "gallery_id": "airspace_projects"
   },
   "53264df5ef22": {
     "title": "Seung Yul Oh: We Sung",
@@ -11312,8 +11465,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DOH6jfqEtUJ/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.523987+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.523987+00:00",
+    "gallery_id": "art_gallery_of_new_south_wales"
   },
   "95e2efc4535b": {
     "title": "Hannah Quinlivan: The Weight We Float Above",
@@ -11366,8 +11520,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DOH6jfqEtUJ/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.524232+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.524232+00:00",
+    "gallery_id": "the_commercial"
   },
   "afb8dd519eac": {
     "title": "Group Show: Superspeed Fantasy",
@@ -11384,8 +11539,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DN2Jeut5A_d/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.524299+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.524299+00:00",
+    "gallery_id": "goodspace"
   },
   "a0073ac2854a": {
     "title": "Charlie Sheard | James Coe",
@@ -11402,8 +11558,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DN2Jeut5A_d/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.524351+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.524351+00:00",
+    "gallery_id": "olsen"
   },
   "29cb2bce7cfb": {
     "title": "Helen Britton | Jo Victoria",
@@ -11457,8 +11614,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DN2Jeut5A_d/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.524560+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.524560+00:00",
+    "gallery_id": "nsmith"
   },
   "f00c7e23801e": {
     "title": "Sean Crowley: Vicarious Ground",
@@ -11475,8 +11633,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DN2Jeut5A_d/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.524627+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.524627+00:00",
+    "gallery_id": "chauffeur"
   },
   "2a90b1232705": {
     "title": "Dhambit Munungurr: The Earth is Blue",
@@ -11512,8 +11671,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DN2Jeut5A_d/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.524778+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.524778+00:00",
+    "gallery_id": "unsw"
   },
   "d78d80396e5c": {
     "title": "Marco Fusinato: Thirteen Months in the Year",
@@ -11530,8 +11690,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DN2Jeut5A_d/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.524856+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.524856+00:00",
+    "gallery_id": "palas"
   },
   "606f470c2fd8": {
     "title": "Group Show: Poetics of the Fragment",
@@ -11548,8 +11709,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DN2Jeut5A_d/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.524945+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.524945+00:00",
+    "gallery_id": "day0o1"
   },
   "7629fde5ccca": {
     "title": "Meagan Jacobs | Julia Roche",
@@ -11566,8 +11728,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DN2Jeut5A_d/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.525017+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.525017+00:00",
+    "gallery_id": "defiance"
   },
   "0e1f4cd290af": {
     "title": "Rick Carlino | Jane Guthleben",
@@ -11584,8 +11747,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DN2Jeut5A_d/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.525087+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.525087+00:00",
+    "gallery_id": "m_contemporary"
   },
   "de7ab35f3170": {
     "title": "Anthea Duffy: Mantle",
@@ -11621,8 +11785,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DN2Jeut5A_d/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.525214+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.525214+00:00",
+    "gallery_id": "minerva"
   },
   "001e01016b35": {
     "title": "Group Show: For No Reason",
@@ -11639,9 +11804,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DNkBFBByJIq/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.525276+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "velvet_lobster"
   },
   "b720d9562a38": {
     "title": "Sophie Clague: Ossature",
@@ -11658,10 +11824,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DNkBFBByJIq/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.525338+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "eloise_cato"
   },
   "e6ec763b5399": {
     "title": "Group Show at Firstdraft",
@@ -11697,9 +11864,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DNR3kFpyRgW/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.525454+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "curatorial_and_co"
   },
   "05e0a6895e8c": {
     "title": "Saxon Quinn: No Mirror, No Likey",
@@ -11716,9 +11884,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DNR3kFpyRgW/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.525530+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "saint_cloche"
   },
   "c4a316694eba": {
     "title": "Group Show: Palimpsests",
@@ -11735,9 +11904,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DNR3kFpyRgW/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.525592+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "goodspace"
   },
   "81a96421fa8d": {
     "title": "Group Show: Dream Machine",
@@ -11754,9 +11924,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DNR3kFpyRgW/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.525640+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "gallery_144"
   },
   "15764d54f002": {
     "title": "Ben Smith | Peta O'Brien | Andrew Sullivan",
@@ -11773,10 +11944,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DNR3kFpyRgW/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.525718+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "nanda/hobbs"
   },
   "d2ab0455c38a": {
     "title": "Group Show: Veil 2",
@@ -11830,10 +12002,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DNR3kFpyRgW/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.525918+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "tiles"
   },
   "9f22680e55a1": {
     "title": "Bonnie Huang: Urban Oasis",
@@ -11869,10 +12042,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DNR3kFpyRgW/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.526050+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "nasha"
   },
   "5739f4feb1fe": {
     "title": "Group Show: Little Umbrella Collective",
@@ -11889,9 +12063,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DNAL7DHy6xO/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.526121+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "goodspace"
   },
   "3aa8b1a141d4": {
     "title": "Kitty Callaghan | Midori Goto",
@@ -11908,9 +12083,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DNAL7DHy6xO/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.526176+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "china_heights"
   },
   "0f3c8a45f135": {
     "title": "Mikala Dwyer: Shit Flowers",
@@ -11946,10 +12122,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DNAL7DHy6xO/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.526306+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "stanley_street"
   },
   "d229639e8bfe": {
     "title": "Group Show: Flow States",
@@ -11966,9 +12143,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DNAL7DHy6xO/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.526369+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "annandale"
   },
   "fe7f9fa7bf87": {
     "title": "Vitamin G: V.I.P. Dreams",
@@ -12022,9 +12200,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DMuK_H0yl8L/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.526543+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "cassandra_bird"
   },
   "dd8afff75091": {
     "title": "Peter Graham: Gather in the Golden Grain",
@@ -12041,10 +12220,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DMuK_H0yl8L/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.526605+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "olsen"
   },
   "e00a2869209f": {
     "title": "Justin Maurice Scivetti: Presence",
@@ -12115,10 +12295,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DMuK_H0yl8L/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.526848+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "roslyn_oxley9"
   },
   "2b678067840e": {
     "title": "Firstdraft Fundraiser",
@@ -12189,9 +12370,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DMb6pG1Skht/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.527111+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "goodspace"
   },
   "4f92f960ab21": {
     "title": "James Powditch: Empire Fall",
@@ -12246,9 +12428,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DMb6pG1Skht/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.527298+00:00",
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "chalk_horse"
   },
   "d2dd27971097": {
     "title": "Group Show: Winter Group Exhibition",
@@ -12265,9 +12448,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DMb6pG1Skht/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.527368+00:00",
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "martin_browne_contemporary"
   },
   "807c7d3d0260": {
     "title": "Short 'n' Sweet",
@@ -12302,10 +12486,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DMb6pG1Skht/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.527497+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "coma"
   },
   "584c1dc57c57": {
     "title": "Group Show: S.0o.l.0. 2.0",
@@ -12379,9 +12564,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DMb6pG1Skht/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.527742+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "the_commercial"
   },
   "d2427a5b1540": {
     "title": "Group Show: Waves and Wilderness",
@@ -12416,9 +12602,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DMb6pG1Skht/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.527860+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "4a_centre_for_contemporary_asian_art"
   },
   "89ab0812af54": {
     "title": "Group Show: Cyberdelia",
@@ -12435,9 +12622,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DMJ-JPZy9K2/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.527913+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "goodspace"
   },
   "f93a046edf57": {
     "title": "Group Show: Celebratory",
@@ -12526,9 +12714,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DMJ-JPZy9K2/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.528277+00:00",
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "fine_arts_sydney"
   },
   "d3e21e60f2b0": {
     "title": "Stolon Press & Chui Lee Luk",
@@ -12545,10 +12734,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DMJ-JPZy9K2/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.528344+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "1301sw"
   },
   "0752cd01e90e": {
     "title": "Ronan Pirozzi: Sunder",
@@ -12641,9 +12831,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DL4CjVFS29e/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.528655+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "goodspace"
   },
   "98e5b700ad30": {
     "title": "April Phillips: Drop Let",
@@ -12770,9 +12961,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DL4CjVFS29e/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.529130+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "gallery_144"
   },
   "64429eb51b9c": {
     "title": "Bridget Stehli: Lantana",
@@ -12789,9 +12981,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DL4CjVFS29e/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.529182+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "nasha"
   },
   "5d5a9015e605": {
     "title": "Group Show: Objectality",
@@ -12826,10 +13019,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DLl4OWWJD66/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.529285+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "woollahra_gallery_at_redleaf"
   },
   "e3d44be62bb5": {
     "title": "Group Show: The Colour of Country",
@@ -12882,9 +13076,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DLl4OWWJD66/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.529473+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "tiles"
   },
   "c7b99b206e03": {
     "title": "Group Show: Everything In Its Right Place",
@@ -12955,8 +13150,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DLl4OWWJD66/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.529752+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.529752+00:00",
+    "gallery_id": "art_gallery_of_new_south_wales"
   },
   "53db687a885f": {
     "title": "Gene A\u2019Hern: Dawn Chorus",
@@ -12973,9 +13169,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DLTsRCxy0Mv/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.529843+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "cassandra_bird"
   },
   "245d2a77d62a": {
     "title": "Angus Hamra: Jidu",
@@ -13136,10 +13333,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DLTsRCxy0Mv/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.530374+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "palas"
   },
   "87a08ac27e92": {
     "title": "Andrew Ensor: Featherbrain",
@@ -13210,9 +13408,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DLB2g4yy7Sl/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.530682+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "goodspace"
   },
   "3707c12e52dd": {
     "title": "Zelimir Jun Xiang Harasty: Mask Off",
@@ -13319,9 +13518,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DLB2g4yy7Sl/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.531088+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "uts"
   },
   "3e5ee28ea911": {
     "title": "Mel Booth | Bridget Stehli",
@@ -13392,9 +13592,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DLB2g4yy7Sl/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.531349+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "schmick_contemporary"
   },
   "544225904ca5": {
     "title": "Libby Hackett: Flight of Fancy",
@@ -13447,8 +13648,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DLB2g4yy7Sl/",
-    "status": "active",
-    "first_seen": "2026-08-16T06:38:39.531520+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-16T06:38:39.531520+00:00",
+    "gallery_id": "art_gallery_of_new_south_wales"
   },
   "70bd4d837165": {
     "title": "Group Show: Weeds Crack Concrete",
@@ -13485,9 +13687,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DKwAlztS2qh/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.531647+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "goodspace"
   },
   "6855edaf3b94": {
     "title": "Group Show: A Folded Memory / Ghosts of the Present",
@@ -13504,9 +13707,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DKwAlztS2qh/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.531714+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "tiles"
   },
   "1c219b8e4f1b": {
     "title": "Kiata Mason: The New Wave Luddite",
@@ -13523,9 +13727,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DKwAlztS2qh/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.531768+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "curatorial_and_co"
   },
   "ee5666043466": {
     "title": "Group Show: Actions for Water",
@@ -13542,9 +13747,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DKwAlztS2qh/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.531822+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "tin_sheds"
   },
   "b02176367278": {
     "title": "Shaunagh Ashby: Colour Rythms",
@@ -13579,9 +13785,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DKwAlztS2qh/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.531944+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "artbank_sydney"
   },
   "5dbdfc1a7446": {
     "title": "Philip Wolfhagen: Hallucinations",
@@ -13598,9 +13805,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DKwAlztS2qh/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.532003+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "dominik_mersch"
   },
   "37a1f0823a29": {
     "title": "Group Show: Tear Drop or Tidal Wave",
@@ -13725,9 +13933,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DKd5SjCSrvZ/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.532434+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "goodspace"
   },
   "f3798cfc83e6": {
     "title": "Elliott Routledge: Blemish",
@@ -13798,9 +14007,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DKd5SjCSrvZ/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.532636+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "25b"
   },
   "cc1581dc28ac": {
     "title": "Matt Spierings: First Light, Last Light",
@@ -13997,9 +14207,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DKLrRxKS9RF/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.533437+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "goodspace"
   },
   "2e42ed89e628": {
     "title": "Holly Greenwood: Chameleons",
@@ -14214,9 +14425,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DJ5iIBNSyxJ/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.534153+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "goodspace"
   },
   "b8a33cb16646": {
     "title": "Christopher Jewitt: On the Banks of Dreams",
@@ -14233,9 +14445,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DJ5iIBNSyxJ/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.534213+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "saint_cloche"
   },
   "c70431682f0b": {
     "title": "Anthony Bartok: Drift",
@@ -14252,9 +14465,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DJ5iIBNSyxJ/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.534261+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "chauffeur"
   },
   "faa8efba1a05": {
     "title": "Heath Nock: Super Huge Mega Extreme",
@@ -14271,7 +14485,7 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DJ5iIBNSyxJ/",
-    "status": "active",
+    "status": "needs_review",
     "first_seen": "2026-08-16T06:38:39.534315+00:00",
     "opening_soon_sent": true,
     "canonical_venue": "Gallery 144"
@@ -14345,9 +14559,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DJnlRbLy58N/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.534560+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "goodspace"
   },
   "c1f41c155225": {
     "title": "Marion Borgelt: Vanishing Spectrum",
@@ -14400,9 +14615,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DJnlRbLy58N/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.534729+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "cbd"
   },
   "aaf85e509b21": {
     "title": "Mai Nguyen-Ling",
@@ -14437,9 +14653,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DJnlRbLy58N/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.534822+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "eloise_cato"
   },
   "16b29f320b93": {
     "title": "Bill Henson | Vivienne Shark LeWitt",
@@ -14510,9 +14727,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DJnlRbLy58N/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.535092+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "25b"
   },
   "8b0d62cbb800": {
     "title": "Marcus Dyer-Harrison: Pulling Teeth",
@@ -14529,9 +14747,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DJnlRbLy58N/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.535149+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "tiles"
   },
   "08b1f729d0c3": {
     "title": "m.h.: a bell with no tongue",
@@ -14584,9 +14803,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DJnlRbLy58N/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.535313+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "flinders_street"
   },
   "f65f181a6e8f": {
     "title": "Group Show: Fourth Dimension",
@@ -14621,9 +14841,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DJTfGBty6KS/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.535424+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "cassandra_bird"
   },
   "559e2ef45781": {
     "title": "Henri Matisse | Robert Motherwell",
@@ -14694,9 +14915,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DJTfGBty6KS/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.535676+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "goodspace"
   },
   "e86fa3aa38e7": {
     "title": "Group Show: Malevolent Strains",
@@ -14749,9 +14971,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DJTfGBty6KS/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.535848+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "nanda/hobbs"
   },
   "1e3532931986": {
     "title": "Group Show: Suspicious Cactus",
@@ -14786,9 +15009,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DJTfGBty6KS/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.535983+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "china_heights"
   },
   "6f658181ff0e": {
     "title": "Group Show: 4A A4 2025",
@@ -14823,9 +15047,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DJTfGBty6KS/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.536148+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "sullivan_and_strumpf"
   },
   "b109c9840027": {
     "title": "Group Show: 40/40 Project",
@@ -14860,9 +15085,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DJTfGBty6KS/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.536263+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "artsite_contemporary"
   },
   "c5a72edb673d": {
     "title": "Joseph Christie Evans: Broadway Duchess",
@@ -14915,9 +15141,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DJDVbGwyj3y/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.536501+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "goodspace"
   },
   "76f134531a7f": {
     "title": "Dane Lovett: Goodnight Room",
@@ -14970,9 +15197,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DJDVbGwyj3y/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.536671+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "arthouse"
   },
   "dd124a10597c": {
     "title": "Jon Potter: In Technicolor",
@@ -14989,9 +15217,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DJDVbGwyj3y/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.536720+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "25b"
   },
   "47c65910c1a1": {
     "title": "Amrita Hepi & Althea Tenant",
@@ -15045,9 +15274,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DJDVbGwyj3y/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.536886+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "darren_knight"
   },
   "849ba40884e8": {
     "title": "Group Show: AGITATE/D",
@@ -15118,9 +15348,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DIx351CyIyu/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.537154+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "25b"
   },
   "917cdd8d6ca6": {
     "title": "Edie Duffy: Arched, Full Length",
@@ -15155,9 +15386,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DIx351CyIyu/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.537277+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "mega"
   },
   "b494bb954492": {
     "title": "Ali Noble: Double Rainbow, a Return to Magic",
@@ -15210,9 +15442,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DIfy-5byBsP/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.537470+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "cbd"
   },
   "bc7a5822a5d5": {
     "title": "Group Show: Four Twenty Sixty Nine",
@@ -15229,9 +15462,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DIfy-5byBsP/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.537527+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "central_space"
   },
   "bca533ade5d8": {
     "title": "Susie Dureau: Rhythmia",
@@ -15464,9 +15698,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DH4glBXyUUS/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.538359+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "25b"
   },
   "21aa3d4c5210": {
     "title": "Scott Duncan: Garden of Earthernware Delight",
@@ -15483,9 +15718,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DH4glBXyUUS/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.538420+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "arthouse"
   },
   "b27d895b85e2": {
     "title": "Group Show: Horizon 25",
@@ -15520,9 +15756,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DH4glBXyUUS/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.538528+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "nanda/hobbs"
   },
   "ddbed2268e88": {
     "title": "Izabela Pluta: Undulations",
@@ -15611,9 +15848,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DH4glBXyUUS/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.538823+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "sullivan_and_strumpf"
   },
   "ab7c02c0b8dd": {
     "title": "Fiona Pardington",
@@ -15702,9 +15940,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DHilpqSyx0g/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.539144+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "schmick_contemporary"
   },
   "72379c37d3cb": {
     "title": "Group Show: Irregular Gorilla",
@@ -15739,9 +15978,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DHilpqSyx0g/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.539258+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "25b"
   },
   "c01c4619b4ee": {
     "title": "Francis Upritchard",
@@ -15758,9 +15998,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DHilpqSyx0g/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.539327+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "fine_arts_sydney"
   },
   "4bea1d3d3827": {
     "title": "Linda Sok | Jiva Parthipan",
@@ -15795,9 +16036,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DHXCS8hyb07/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.539449+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "cassandra_bird"
   },
   "fb40d9d8611d": {
     "title": "Courtney McClelland | Chloe Caday",
@@ -15941,9 +16183,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DHDMq4Ny64q/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.539967+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "goodspace"
   },
   "8646e6d25ce8": {
     "title": "Phil James: Oh Boy",
@@ -15960,9 +16203,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DHDMq4Ny64q/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.540017+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "chalk_horse"
   },
   "7b0de62472ea": {
     "title": "Group Show: Fading Glow",
@@ -15979,9 +16223,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DHDMq4Ny64q/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.540065+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "blank"
   },
   "d6968091fec1": {
     "title": "Group Show: Horizons",
@@ -15998,9 +16243,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DHDMq4Ny64q/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.540111+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "cbd"
   },
   "21f5427cb686": {
     "title": "Travis Ficarra: The Love of the Brute",
@@ -16089,9 +16335,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DHDMq4Ny64q/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.540436+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "tiles"
   },
   "16fcdc0eca4e": {
     "title": "Cheolyu Kim: Chasing Dreams",
@@ -16126,9 +16373,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DGuVezNSZOF/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.540554+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "25b"
   },
   "aa723ea7b25c": {
     "title": "Tommy Carman",
@@ -16253,9 +16501,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DGuVezNSZOF/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.541010+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "art_gallery_of_new_south_wales"
   },
   "1dea050039c2": {
     "title": "Group Show: AB(SENSE)",
@@ -16380,9 +16629,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DGcnWhLSbk5/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.541416+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "day0o1"
   },
   "1853d949771a": {
     "title": "The Intelligence of Painting",
@@ -16471,9 +16721,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DGJx53nSuby/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.541716+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "goodspace"
   },
   "16763d09f8ae": {
     "title": "Denis Beaubois: Indivisible",
@@ -16562,9 +16813,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DF2iy_ayGbY/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.542077+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "goodspace"
   },
   "4b778fef7839": {
     "title": "Luke Hardy: Lotus",
@@ -16671,9 +16923,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DF2iy_ayGbY/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.542438+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "sydenham_international"
   },
   "93e9f97840bd": {
     "title": "Rosemary Laing | Cybele Cox",
@@ -16726,9 +16979,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DFkc7Lhyke0/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.542619+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "olsen"
   },
   "513db8d4893d": {
     "title": "ARTEXPRESS 2025",
@@ -16781,9 +17035,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DFkc7Lhyke0/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.542792+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "nanda/hobbs"
   },
   "7f93ddf56d45": {
     "title": "Rodney Adams & Renee Wally",
@@ -16800,9 +17055,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DFkc7Lhyke0/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.542845+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "chalk_horse"
   },
   "e108992024c9": {
     "title": "Ondine Seabrook | Gabriel Cole",
@@ -16819,9 +17075,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DFkc7Lhyke0/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.542901+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "china_heights"
   },
   "03c4f461938f": {
     "title": "Al Poulet: Recent Paintings",
@@ -16892,9 +17149,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DFUEm7XSXrV/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-16T06:38:39.543163+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "sullivan_and_strumpf"
   },
   "cd40fbd18afc": {
     "title": "Finlay Tease: Kill Me A Son",
@@ -18262,10 +18520,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DcNWLAliaJQ/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-19T09:11:58.645206+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "curatorial_and_co"
   },
   "bcf32ec5c626": {
     "title": "Pollyxenia Joannou | Nuha Saad: Chroma Vector",
@@ -18282,10 +18541,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DcNWLAliaJQ/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-19T09:11:58.645362+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "cbd"
   },
   "5b02d89a87a8": {
     "title": "Mechelle Bounpraseuth: Yang dee yuu (Still good)",
@@ -18302,10 +18562,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DcNWLAliaJQ/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-19T09:11:58.645454+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "chalk_horse"
   },
   "04125a1b4657": {
     "title": "Group Exhibitions at Mosman Art Gallery",
@@ -18341,9 +18602,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DcNWLAliaJQ/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-19T09:11:58.645589+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "sullivan_and_strumpf"
   },
   "7903fcd37928": {
     "title": "Digby Wigney: By This Ditch",
@@ -18360,10 +18622,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DcNWLAliaJQ/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-19T09:11:58.645659+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "tiles"
   },
   "143d29da7933": {
     "title": "Adele Warner",
@@ -18380,9 +18643,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DcNWLAliaJQ/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-19T09:11:58.645718+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "minerva"
   },
   "d0711d42c94b": {
     "title": "Huseyin Sami | Tara Denny",
@@ -18399,10 +18663,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DcNWLAliaJQ/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-19T09:43:35.734219+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "syrup"
   },
   "11ae53ace4e8": {
     "title": "Applications are now open for Sydney Contemporary 2026 ...",
@@ -18527,7 +18792,7 @@
     "description": "And This Is Where We Land Lane Cove Exhibitions And This Is Where We Land And This Is Where We Land 9 Oct 2026",
     "source": "city_of_sydney",
     "source_url": "https://whatson.cityofsydney.nsw.gov.au/events/and-this-is-where-we-land",
-    "status": "active",
+    "status": "needs_review",
     "first_seen": "2026-08-25T11:05:20.595291+00:00"
   },
   "606898a59161": {
@@ -18563,10 +18828,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/Dccam_BEh6B/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-25T11:05:21.278830+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "gallery_144"
   },
   "df0f62ee7d93": {
     "title": "Joan Ross | Casey Chen",
@@ -18583,8 +18849,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/Dccam_BEh6B/",
-    "status": "active",
-    "first_seen": "2026-08-25T11:05:21.760830+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-25T11:05:21.760830+00:00",
+    "gallery_id": "nsmith"
   },
   "3e6baf8b4b2a": {
     "title": "Pedro Wonaeamirri",
@@ -18601,7 +18868,7 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/Dccam_BEh6B/",
-    "status": "active",
+    "status": "needs_review",
     "first_seen": "2026-08-25T11:05:22.092740+00:00",
     "opening_soon_sent": true,
     "closing_soon_sent": true
@@ -18621,10 +18888,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/Dccam_BEh6B/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-25T11:05:22.462335+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "coma"
   },
   "52ec01f1b408": {
     "title": "Daniel McMahon: EPURE - STUDIES IN GRAPHITE",
@@ -18641,10 +18909,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/Dccam_BEh6B/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-25T11:05:22.712625+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "m2"
   },
   "f1b118efbac9": {
     "title": "Noel McKenna: Memory",
@@ -18661,9 +18930,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/Dccam_BEh6B/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-25T11:05:26.312698+00:00",
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "darren_knight"
   },
   "72fcdb91fe0b": {
     "title": "Nigel Harrison: Transition | Peter Stevens",
@@ -18680,9 +18950,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/Dccam_BEh6B/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-25T11:05:26.595779+00:00",
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "defiance"
   },
   "c4d2c321b366": {
     "title": "Tjala Arts | Nicola Gower Wallis: Minyma Tjuta",
@@ -18699,10 +18970,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/Dccam_BEh6B/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-25T11:05:26.885043+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "martin_browne_contemporary"
   },
   "b0b5d44d703a": {
     "title": "Group Exhibition: Thicker Than Water",
@@ -18719,10 +18991,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/Dccam_BEh6B/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-25T11:05:27.117834+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "nanda/hobbs"
   },
   "0932f481882d": {
     "title": "Jin Sha: The Blue Veil",
@@ -18758,10 +19031,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/Dccam_BEh6B/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-25T11:05:27.772049+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "utopia_art_sydney"
   },
   "9ef93b4cb8b4": {
     "title": "Group Exhibition: Heirloom",
@@ -18778,10 +19052,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/Dccam_BEh6B/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-25T11:05:28.121994+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "pari"
   },
   "f737f99e58d2": {
     "title": "Group Exhibition: Narratives of Body, Self and",
@@ -18798,8 +19073,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/Dccam_BEh6B/",
-    "status": "active",
-    "first_seen": "2026-08-25T11:05:28.466134+00:00"
+    "status": "closed",
+    "first_seen": "2026-08-25T11:05:28.466134+00:00",
+    "gallery_id": "scieppan"
   },
   "b28c4579b7b1": {
     "title": "\u2018Breathing Life\u2019 group show",
@@ -18817,7 +19093,8 @@
     "source": "city_of_sydney",
     "source_url": "https://whatson.cityofsydney.nsw.gov.au/events/breathing-life-group-show",
     "status": "needs_review",
-    "first_seen": "2026-08-28T21:50:03.694916+00:00"
+    "first_seen": "2026-08-28T21:50:03.694916+00:00",
+    "gallery_id": "tiliqua_tiliqua"
   },
   "64aa29ea964b": {
     "title": "Exhibition Opening: To the Owner",
@@ -18835,7 +19112,8 @@
     "source": "city_of_sydney",
     "source_url": "https://whatson.cityofsydney.nsw.gov.au/events/exhibition-opening-to-the-owner",
     "status": "needs_review",
-    "first_seen": "2026-08-28T21:50:03.695158+00:00"
+    "first_seen": "2026-08-28T21:50:03.695158+00:00",
+    "gallery_id": "uts"
   },
   "8e95a35c8c2b": {
     "title": "DRAWING NOW",
@@ -18852,9 +19130,10 @@
     "description": "DRAW Space presents DRAWING NOW at Airspace Projects. Featuring work by Lana Ardere, Megan Kennedy, William Potanin, Emma Regner and Kevin Wong.",
     "source": "serper",
     "source_url": "https://drawspace.org/exhibitions-and-events",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-08-30T10:09:21.426769+00:00",
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "airspace_projects"
   },
   "0271b9a33094": {
     "title": "Opening: Heather B. Swann, Jordan Gower & Remy Faint",
@@ -18872,7 +19151,8 @@
     "source": "city_of_sydney",
     "source_url": "https://whatson.cityofsydney.nsw.gov.au/events/opening-heather-b-swann-jordan-gower-and-remy-faint",
     "status": "needs_review",
-    "first_seen": "2026-08-30T10:09:21.769382+00:00"
+    "first_seen": "2026-08-30T10:09:21.769382+00:00",
+    "gallery_id": "unsw"
   },
   "e3a1bf6f2955": {
     "title": "Art Atrium",
@@ -18890,7 +19170,8 @@
     "source": "art_almanac",
     "source_url": "https://artatrium.com.au/",
     "status": "needs_review",
-    "first_seen": "2026-08-31T10:09:22.725781+00:00"
+    "first_seen": "2026-08-31T10:09:22.725781+00:00",
+    "gallery_id": "art_atrium"
   },
   "f14cede04d2c": {
     "title": "Stella Downer Fine Art",
@@ -18908,7 +19189,8 @@
     "source": "art_almanac",
     "source_url": "https://www.stelladownerfineart.com.au/",
     "status": "needs_review",
-    "first_seen": "2026-08-31T10:09:22.726208+00:00"
+    "first_seen": "2026-08-31T10:09:22.726208+00:00",
+    "gallery_id": "stella_downer_fine_art"
   },
   "b4695a8c1ebe": {
     "title": "Australian Life Exhibition",
@@ -18979,9 +19261,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/Dcw6uNGEh6m/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-09-02T10:18:44.493213+00:00",
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "artbank_sydney"
   },
   "d3ba7ab2703b": {
     "title": "Group Exhibition: DRAWING NOW",
@@ -18998,10 +19281,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/Dcw6uNGEh6m/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-09-02T10:18:44.938485+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "draw_space"
   },
   "91b4b21a256b": {
     "title": "Group Exhibition: Lebenswelt",
@@ -19018,10 +19302,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/Dcw6uNGEh6m/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-09-02T10:18:45.731890+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "1301sw"
   },
   "b4ba7fbd6f65": {
     "title": "Group Exhibition: Expanded Textiles",
@@ -19038,9 +19323,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/Dcw6uNGEh6m/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-09-02T10:18:45.953885+00:00",
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "articulate_project_space"
   },
   "cae270b43276": {
     "title": "Palp",
@@ -19056,7 +19342,7 @@
     "instagram": "@lissfinney",
     "description": "Opening Wednesday 10 September from 6pm, running about three weeks. Viewings by appointment; message the gallery for the address.",
     "source": "manual",
-    "status": "active",
+    "status": "closed",
     "opening_soon_sent": true,
     "closing_soon_sent": true
   },
@@ -19074,7 +19360,7 @@
     "instagram": "@__szwc",
     "description": "Opening Wednesday 10 September from 6pm, running about three weeks. Viewings by appointment; message the gallery for the address.",
     "source": "manual",
-    "status": "active",
+    "status": "closed",
     "opening_soon_sent": true,
     "closing_soon_sent": true
   },
@@ -19111,7 +19397,7 @@
     "description": "3 \u2013 6 September 2026 \u2026 among the first to experience Sydney Contemporary's 10th edition at Art Night, an evening of art, music, performance and opening-night ...",
     "source": "serper",
     "source_url": "https://sydneycontemporary.com.au/art-night/",
-    "status": "active",
+    "status": "needs_review",
     "first_seen": "2026-09-07T10:17:34.739784+00:00"
   },
   "a647a0a68d33": {
@@ -19129,9 +19415,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DdDIJpgiVCK/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-09-09T10:18:07.560303+00:00",
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "king_street_gallery_on_william"
   },
   "7249b801f85e": {
     "title": "Group Exhibition at Annandale Galleries",
@@ -19148,10 +19435,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DdDIJpgiVCK/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-09-09T10:18:08.497452+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "annandale"
   },
   "1c469dfbaba6": {
     "title": "Group Exhibition: Here\u2019s Your Flowers",
@@ -19168,9 +19456,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DdDIJpgiVCK/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-09-09T10:18:08.703042+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "goodspace"
   },
   "e407a334ee5a": {
     "title": "Alana Hunt: To the Owner",
@@ -19189,7 +19478,8 @@
     "source_url": "https://www.instagram.com/p/DdDIJpgiVCK/",
     "status": "active",
     "first_seen": "2026-09-09T10:18:08.923756+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "uts"
   },
   "643197af7bed": {
     "title": "Group Exhibition: Peace of a Park",
@@ -19206,10 +19496,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DdDIJpgiVCK/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-09-09T10:18:09.171301+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "schmick_contemporary"
   },
   "10aba7fe39ed": {
     "title": "Mitchell Cheesman: A Sip From Stained Glass",
@@ -19226,10 +19517,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DdDIJpgiVCK/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-09-09T10:18:09.446134+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "curatorial_and_co"
   },
   "9d14922e74a0": {
     "title": "Genevieve Carroll | Alex Bray",
@@ -19246,10 +19538,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DdDIJpgiVCK/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-09-09T10:18:09.681704+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "king_street_gallery_on_william"
   },
   "169e35ce2eea": {
     "title": "Annie Treacy | Jane Noel",
@@ -19266,10 +19559,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DdDIJpgiVCK/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-09-09T10:18:09.851552+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "the_shop"
   },
   "8008a741e769": {
     "title": "Sydney Contemporary 2026 Unveils 100+ Gallery Lineup| green ...",
@@ -19286,8 +19580,9 @@
     "description": "Sydney Contemporary returns to Carriageworks from 3\u20136 September 2026, featuring more than 100 galleries, 500 artists from 33 countries, major First Nations presentations and international contemporary art highlights.",
     "source": "serper",
     "source_url": "https://greenmagazine.com.au/sydney-contemporary-2026-gallery-highlights/",
-    "status": "active",
-    "first_seen": "2026-09-10T10:18:14.367062+00:00"
+    "status": "closed",
+    "first_seen": "2026-09-10T10:18:14.367062+00:00",
+    "gallery_id": "carriageworks"
   },
   "92d8961225c9": {
     "title": "Exhibition Opening: Bill Henson",
@@ -19305,7 +19600,8 @@
     "source": "city_of_sydney",
     "source_url": "https://whatson.cityofsydney.nsw.gov.au/events/exhibition-opening-bill-henson",
     "status": "needs_review",
-    "first_seen": "2026-09-14T10:17:42.275358+00:00"
+    "first_seen": "2026-09-14T10:17:42.275358+00:00",
+    "gallery_id": "roslyn_oxley9"
   },
   "8438134bcebe": {
     "title": "Oliver Abbott: Guide",
@@ -19322,7 +19618,7 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DdVUM90ibsj/",
-    "status": "active",
+    "status": "needs_review",
     "first_seen": "2026-09-16T10:18:52.786059+00:00",
     "closing_soon_sent": true
   },
@@ -19341,10 +19637,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DdVUM90ibsj/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-09-16T10:18:53.354381+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "saint_cloche"
   },
   "af0dbe739e7f": {
     "title": "Kat Shapiro Wood: Flux",
@@ -19361,10 +19658,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DdVUM90ibsj/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-09-16T10:18:53.629631+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "chalk_horse"
   },
   "c006f733bc8e": {
     "title": "Susa Haus: Kite Karoro Papua New Guinea",
@@ -19381,9 +19679,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DdVUM90ibsj/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-09-16T10:18:53.845026+00:00",
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "scratch_art_space"
   },
   "872964b078c1": {
     "title": "Samantha Everton: Thirteen",
@@ -19400,10 +19699,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DdVUM90ibsj/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-09-16T10:18:54.111584+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "arthouse"
   },
   "c30c8991ea66": {
     "title": "Group Exhibition: Tactile Illusions",
@@ -19420,10 +19720,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DdVUM90ibsj/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-09-16T10:18:54.446171+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "china_heights"
   },
   "c70f7111de44": {
     "title": "Group Exhibition: Portia Geach Memorial Award",
@@ -19440,9 +19741,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DdVUM90ibsj/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-09-16T10:18:54.639432+00:00",
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "sh_ervin"
   },
   "b324daad77f2": {
     "title": "Oliver Abbott: Guide",
@@ -19459,10 +19761,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DdVUM90ibsj/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-09-16T10:18:55.113470+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "dominik_mersch"
   },
   "a800e269ca40": {
     "title": "Kathryn Dolby | Amber Wallis",
@@ -19479,10 +19782,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DdVUM90ibsj/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-09-16T10:18:55.426969+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "nasha"
   },
   "4efe9f17f243": {
     "title": "Pierre Cavalan",
@@ -19499,10 +19803,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DdVUM90ibsj/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-09-16T10:18:55.698576+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "stanley_street"
   },
   "942cf44bae65": {
     "title": "Angus Nivison: Orbit",
@@ -19519,10 +19824,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DdVUM90ibsj/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-09-16T10:18:55.872071+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "utopia_art_sydney"
   },
   "92b1e4a597db": {
     "title": "Tony Albert: Reverb",
@@ -19539,10 +19845,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DdVUM90ibsj/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-09-16T10:18:56.035679+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "sullivan_and_strumpf"
   },
   "36b70b588c04": {
     "title": "Group Exhibition: Elsewhere Held and Lingered",
@@ -19559,10 +19866,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DdVUM90ibsj/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-09-16T10:18:56.218621+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "ames_yavuz"
   },
   "62c31ac2d72b": {
     "title": "Group Exhibition: Spring Introductions 2026",
@@ -19579,10 +19887,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DdVUM90ibsj/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-09-16T10:18:56.469591+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "artsite_contemporary"
   },
   "273445cbcb0a": {
     "title": "Visit | Sydney Contemporary",
@@ -19599,8 +19908,9 @@
     "description": "Sydney Contemporary, Australasia\u2019s premier art fair, returns to Carriageworks from 9\u201312 September 2027 (VIP Preview 8 September). With over 100 galleries and more than 500 artists, the Fair is the largest and most diverse gathering of contemporary art in the region.",
     "source": "serper",
     "source_url": "https://sydneycontemporary.com.au/visit/",
-    "status": "active",
-    "first_seen": "2026-09-17T10:17:48.899615+00:00"
+    "status": "suppressed",
+    "first_seen": "2026-09-17T10:17:48.899615+00:00",
+    "suppressed_reason": "page/profile title ('Visit |')"
   },
   "9aa1065b105a": {
     "title": "200th anniversary exhibitions",
@@ -19618,7 +19928,8 @@
     "source": "city_of_sydney",
     "source_url": "https://whatson.cityofsydney.nsw.gov.au/events/200th-anniversary-exhibitions",
     "status": "needs_review",
-    "first_seen": "2026-09-17T10:17:49.402986+00:00"
+    "first_seen": "2026-09-17T10:17:49.402986+00:00",
+    "gallery_id": "state_library_of_nsw"
   },
   "b67c5cff98a0": {
     "title": "200th anniversary exhibitions",
@@ -19708,7 +20019,7 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DdnsVitCbeX/",
-    "status": "active",
+    "status": "needs_review",
     "first_seen": "2026-09-23T14:51:55.815445+00:00",
     "closing_soon_sent": true
   },
@@ -19727,10 +20038,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DdnsVitCbeX/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-09-23T14:51:56.044529+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "4a_centre_for_contemporary_asian_art"
   },
   "55884a554caf": {
     "title": "Zi Xin: Words of Wisdom",
@@ -19747,10 +20059,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DdnsVitCbeX/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-09-23T14:51:56.348092+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "cbd"
   },
   "78587f83d6e1": {
     "title": "David Collins | Kyle Murrell",
@@ -19767,10 +20080,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DdnsVitCbeX/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-09-23T14:51:56.710177+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "defiance"
   },
   "9c455aa1ee14": {
     "title": "Leslie Rice | Christopher Horder | Liam Ross",
@@ -19787,10 +20101,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DdnsVitCbeX/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-09-23T14:51:56.965876+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "nanda/hobbs"
   },
   "17dac5b957f8": {
     "title": "Anna Johnson: Barometric",
@@ -19807,10 +20122,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DdnsVitCbeX/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-09-23T14:51:57.185243+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "eloise_cato"
   },
   "1a042d03ba62": {
     "title": "Jacob Davidson: Transmission",
@@ -19827,10 +20143,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DdnsVitCbeX/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-09-23T14:51:57.524270+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "gallery_144"
   },
   "c4199ffe75fe": {
     "title": "Ben Reid | Luke Parker",
@@ -19847,10 +20164,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DdnsVitCbeX/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-09-23T14:51:57.763847+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "syrup"
   },
   "b419414981b2": {
     "title": "Agneta Ekholm | Malcolm Greenwood",
@@ -19867,9 +20185,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DdnsVitCbeX/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-09-23T14:51:57.967553+00:00",
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "m_contemporary"
   },
   "171c0e2fdb3a": {
     "title": "Sydney Contemporary art installation at Sydney Fish Market",
@@ -19904,8 +20223,9 @@
     "description": "Entries open Monday 21 September and close Tuesday 13 October 2026. Finalists will be exhibited online and at Woollahra Gallery from 4\u201329 ...",
     "source": "serper",
     "source_url": "https://www.instagram.com/reel/DaUq1-GvjW1/",
-    "status": "active",
-    "first_seen": "2026-09-24T14:52:07.100224+00:00"
+    "status": "closed",
+    "first_seen": "2026-09-24T14:52:07.100224+00:00",
+    "gallery_id": "woollahra_gallery_at_redleaf"
   },
   "5bcaa954ac2b": {
     "title": "Exhibition: 2026 Ewart Art Prize",
@@ -19996,7 +20316,8 @@
     "source": "city_of_sydney",
     "source_url": "https://whatson.cityofsydney.nsw.gov.au/events/feathered-friends",
     "status": "needs_review",
-    "first_seen": "2026-09-24T14:52:08.627056+00:00"
+    "first_seen": "2026-09-24T14:52:08.627056+00:00",
+    "gallery_id": "the_corner_gallery"
   },
   "65cfb58548d6": {
     "title": "National Awards Exhibition 2026 \u2013 miniature art",
@@ -20032,7 +20353,8 @@
     "source": "city_of_sydney",
     "source_url": "https://whatson.cityofsydney.nsw.gov.au/events/natural-connections-a-group-show",
     "status": "needs_review",
-    "first_seen": "2026-09-25T15:07:32.292197+00:00"
+    "first_seen": "2026-09-25T15:07:32.292197+00:00",
+    "gallery_id": "tiliqua_tiliqua"
   },
   "6d606ddfd0ec": {
     "title": "Sydney Contemporary Art Fair",
@@ -20049,8 +20371,9 @@
     "description": "Australasia's premier art fair returns to Carriageworks from 3\u20136 September 2026. Discover 100 galleries, contemporary art, installations, talks and more.",
     "source": "serper",
     "source_url": "https://sydneycontemporary.com.au/",
-    "status": "active",
-    "first_seen": "2026-09-26T14:19:17.883273+00:00"
+    "status": "closed",
+    "first_seen": "2026-09-26T14:19:17.883273+00:00",
+    "gallery_id": "carriageworks"
   },
   "fce18d9dfce5": {
     "title": "Sydney Contemporary 2026 - Michael Reid",
@@ -20067,8 +20390,9 @@
     "description": "Dates 3\u20146 Sep 2026 Gallery. Berlin returns to Carriageworks this September for the 10th anniversary edition of Sydney Contemporary, presenting exceptional new ...",
     "source": "serper",
     "source_url": "https://michaelreid.com.au/exhibition/sydney-contemporary-2026/",
-    "status": "active",
-    "first_seen": "2026-09-28T18:04:05.519960+00:00"
+    "status": "closed",
+    "first_seen": "2026-09-28T18:04:05.519960+00:00",
+    "gallery_id": "carriageworks"
   },
   "a6fe33fbc1e1": {
     "title": "Art Gallery Of Nsw Exhibition",
@@ -20085,9 +20409,10 @@
     "description": "Upcoming exhibitions include Nolan: Origins from 3 October 2026 to 7 February 2027 and Takashi Murakami, opening 5 December 2026 through 18 July ...",
     "source": "serper",
     "source_url": "https://www.instagram.com/popular/art-gallery-of-nsw-exhibition/",
-    "status": "active",
+    "status": "suppressed",
     "first_seen": "2026-09-29T16:27:44.205717+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "suppressed_reason": "venue name, not a show"
   },
   "9f979fed8b2c": {
     "title": "Data Centres & Digital Infrastructure Show",
@@ -20140,9 +20465,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/Dd5SVBEEmJ8/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-09-30T16:22:31.681109+00:00",
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "woollahra_gallery_at_redleaf"
   },
   "71193506c30d": {
     "title": "Peter Wegner: Reminisce: Paintings from life",
@@ -20159,10 +20485,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/Dd5SVBEEmJ8/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-09-30T16:22:32.329939+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "king_street_gallery_on_william"
   },
   "fe7c15ba17e8": {
     "title": "Kate Banazi: You Get Me",
@@ -20179,10 +20506,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/Dd5SVBEEmJ8/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-09-30T16:22:32.621448+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "curatorial_and_co"
   },
   "971eacf07ff3": {
     "title": "Zaide Harker | Gleb Dusavitskiy",
@@ -20199,10 +20527,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/Dd5SVBEEmJ8/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-09-30T16:22:32.869145+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "saint_cloche"
   },
   "da472a5710ac": {
     "title": "Michael McHugh | Tiarnie Edwards",
@@ -20219,10 +20548,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/Dd5SVBEEmJ8/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-09-30T16:22:33.215339+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "martin_browne_contemporary"
   },
   "746d43e1a9a7": {
     "title": "Aaron Aryadharma Matheson",
@@ -20239,9 +20569,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/Dd5SVBEEmJ8/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-09-30T16:22:33.545268+00:00",
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "liverpool_street"
   },
   "9de8fef2281c": {
     "title": "Group Exhibition: EDGE",
@@ -20258,10 +20589,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/Dd5SVBEEmJ8/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-09-30T16:22:33.791672+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "articulate_project_space"
   },
   "1f0de846aef3": {
     "title": "Melissa Howe: those ghostly traces",
@@ -20278,9 +20610,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/Dd5SVBEEmJ8/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-09-30T16:22:34.063408+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "sydenham_international"
   },
   "e6e81c28f77f": {
     "title": "Exhibitions",
@@ -20297,7 +20630,7 @@
     "description": "16 September - 24 October 2026. The Redfern Gallery returns to the British Art Fair. Visit us at Stand 9. Exhibition 15 April - 12 June 2026",
     "source": "serper",
     "source_url": "https://www.redfern-gallery.com/exhibitions/",
-    "status": "active",
+    "status": "needs_review",
     "first_seen": "2026-10-01T16:59:30.885685+00:00",
     "closing_soon_sent": true
   },
@@ -20335,7 +20668,8 @@
     "source": "art_almanac",
     "source_url": "https://www.gallerylanecove.com.au/",
     "status": "needs_review",
-    "first_seen": "2026-10-01T16:59:31.304596+00:00"
+    "first_seen": "2026-10-01T16:59:31.304596+00:00",
+    "gallery_id": "gallery_lane_cove_and_creative_studios"
   },
   "44f2284f7eba": {
     "title": "Sculpture by the Sea, Bondi 2026",
@@ -20389,7 +20723,8 @@
     "source": "city_of_sydney",
     "source_url": "https://whatson.cityofsydney.nsw.gov.au/events/studio-ceramics-from-hand-to-object",
     "status": "needs_review",
-    "first_seen": "2026-10-02T16:12:20.440621+00:00"
+    "first_seen": "2026-10-02T16:12:20.440621+00:00",
+    "gallery_id": "unsw"
   },
   "6ee8e2ec18d1": {
     "title": "The Enterprise Tech, Cloud & AI Show",
@@ -20424,9 +20759,10 @@
     "description": "Contemporary art exhibition Bill Henson Bill Henson at Roslyn Oxley9 Gallery Sydney Australia \u00b7 Bill Henson Roslyn Oxley9 Gallery 25 September\u201317 October 2026",
     "source": "serper",
     "source_url": "https://ocula.com/cities/australia/sydney-art-galleries/exhibitions/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-10-05T18:17:11.329792+00:00",
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "roslyn_oxley9"
   },
   "20e3585c68cd": {
     "title": "Drummoyne Art Society Members Art Exhibition",
@@ -20461,7 +20797,7 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DeLGMVmktWH/",
-    "status": "active",
+    "status": "needs_review",
     "first_seen": "2026-10-07T16:18:35.501464+00:00",
     "closing_soon_sent": true
   },
@@ -20480,10 +20816,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DeLGMVmktWH/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-10-07T16:18:35.813372+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "sca"
   },
   "d258f3936671": {
     "title": "Group Exhibition: Intertwined",
@@ -20500,10 +20837,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DeLGMVmktWH/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-10-07T16:18:36.041659+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "scratch_art_space"
   },
   "e8dea595fa43": {
     "title": "Chun Yin Rainbow Chan",
@@ -20520,10 +20858,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DeLGMVmktWH/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-10-07T16:18:36.305594+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "verge"
   },
   "c920dca74cf4": {
     "title": "Andy Ewing | Kirthana Selvaraj",
@@ -20542,7 +20881,8 @@
     "source_url": "https://www.instagram.com/p/DeLGMVmktWH/",
     "status": "active",
     "first_seen": "2026-10-07T16:18:36.509972+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "4a_centre_for_contemporary_asian_art"
   },
   "a5ce0a9f068b": {
     "title": "Ren\u00e9e Est\u00e9e: One for Sorrow, Two for Joy",
@@ -20559,10 +20899,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DeLGMVmktWH/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-10-07T16:18:36.851612+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "coma"
   },
   "cdc5c273fbde": {
     "title": "Jemima Lucas",
@@ -20581,7 +20922,8 @@
     "source_url": "https://www.instagram.com/p/DeLGMVmktWH/",
     "status": "active",
     "first_seen": "2026-10-07T16:18:37.073137+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "passage"
   },
   "7321dafe6a44": {
     "title": "Jelena Telecki: Kaput",
@@ -20598,10 +20940,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DeLGMVmktWH/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-10-07T16:18:37.285053+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "1301sw"
   },
   "10d3ea1b7103": {
     "title": "West Papua is not an empty land",
@@ -20618,10 +20961,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DeLGMVmktWH/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-10-07T16:18:37.593638+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "cross_art_projects"
   },
   "3dbff1f0fc27": {
     "title": "Julien Playoust",
@@ -20638,10 +20982,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DeLGMVmktWH/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-10-07T16:18:37.788663+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "scieppan"
   },
   "1020fbc6ce89": {
     "title": "Amy Clarke Solo Exhibition",
@@ -20659,7 +21004,8 @@
     "source": "city_of_sydney",
     "source_url": "https://whatson.cityofsydney.nsw.gov.au/events/amy-clarke-solo-exhibition",
     "status": "needs_review",
-    "first_seen": "2026-10-08T16:21:04.653362+00:00"
+    "first_seen": "2026-10-08T16:21:04.653362+00:00",
+    "gallery_id": "m2"
   },
   "1b47b48c4f80": {
     "title": "Black Myth 25 Jun \u2013 8 Nov 2026 White Rabbit Gallery ...",
@@ -20676,9 +21022,10 @@
     "description": "Exhibitions in Sydney this week! \u2728\ufe0f Featured: Black Myth 25 Jun \u2013 8 Nov 2026. White Rabbit Gallery, Chippendale @whiterabbitgallery",
     "source": "serper",
     "source_url": "https://www.instagram.com/p/DZ6mhdYiSEt/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-10-09T16:04:42.894009+00:00",
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "white_rabbit"
   },
   "aa8a7638e60d": {
     "title": "Time flies when you're having fun. Tonight is the 25th ...",
@@ -20695,7 +21042,7 @@
     "description": "What: 2026 Woollahra Small Sculpture Prize Exhibition When: 2 October to 29 November 2026 Where: Woollahra Gallery at Redleaf, 548 New ...",
     "source": "serper",
     "source_url": "https://www.instagram.com/p/Dd8v_czPpA9/",
-    "status": "active",
+    "status": "needs_review",
     "first_seen": "2026-10-09T16:04:43.236148+00:00",
     "closing_soon_sent": true
   },
@@ -20750,8 +21097,9 @@
     "description": "Open Thursday to Sunday 10am \u2013 4pm. Surry Hills NSW. Opens 15 October 2026 Free Related events the Coming Home exhibition at the Brett Whiteley Studio, Surry ...",
     "source": "serper",
     "source_url": "https://www.artgallery.nsw.gov.au/visit/brett-whiteley-studio/",
-    "status": "active",
-    "first_seen": "2026-10-11T15:32:39.430768+00:00"
+    "status": "closed",
+    "first_seen": "2026-10-11T15:32:39.430768+00:00",
+    "gallery_id": "art_gallery_of_new_south_wales"
   },
   "9777b320fd7c": {
     "title": "Visions of the Harbour",
@@ -20768,7 +21116,7 @@
     "description": "Woollahra Gallery at Redleaf is temporarily closed for installation 23 September to Thursday 1 October 2026. The Gallery will reopen at 10am on ...",
     "source": "serper",
     "source_url": "https://www.woollahragallery.com.au/Whats-On/Past-Exhibitions/2026/Visions-of-the-Harbour",
-    "status": "active",
+    "status": "needs_review",
     "first_seen": "2026-10-11T15:32:39.917533+00:00"
   },
   "0db7339de177": {
@@ -20786,7 +21134,7 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DedP5vBkkUB/",
-    "status": "active",
+    "status": "needs_review",
     "first_seen": "2026-10-14T14:27:49.820814+00:00",
     "closing_soon_sent": true
   },
@@ -20805,9 +21153,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DedP5vBkkUB/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-10-14T14:27:50.373134+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "gallery_id": "goodspace"
   },
   "cb567ba44022": {
     "title": "Fiona Barrett-Clark: Where the Light Rests",
@@ -20824,10 +21173,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DedP5vBkkUB/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-10-14T14:27:50.648291+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "saint_cloche"
   },
   "373861d96409": {
     "title": "Brett Whiteley Travelling Art Scholarship 2026",
@@ -20844,9 +21194,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DedP5vBkkUB/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-10-14T14:27:50.833997+00:00",
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "brett_whiteley_studio"
   },
   "fe50d8f4ac2f": {
     "title": "Philjames | Yoshio Honjo",
@@ -20863,10 +21214,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DedP5vBkkUB/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-10-14T14:27:51.120288+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "nanda/hobbs"
   },
   "e38fc60c9d98": {
     "title": "Kevin White | Sergei Shatrov",
@@ -20883,10 +21235,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DedP5vBkkUB/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-10-14T14:27:51.419428+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "gallery_lnl"
   },
   "b309147fff63": {
     "title": "Group Exhibition: The Shape We Take at Night",
@@ -20903,10 +21256,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DedP5vBkkUB/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-10-14T14:27:51.600759+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "china_heights"
   },
   "b991d88240cb": {
     "title": "Allie Jonscher: Touching Grass",
@@ -20923,10 +21277,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DedP5vBkkUB/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-10-14T14:27:51.821815+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "1301sw"
   },
   "ee7464e3dbd8": {
     "title": "John Davis: 1970s & 1980s",
@@ -20943,10 +21298,11 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DedP5vBkkUB/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-10-14T14:27:52.017919+00:00",
     "opening_soon_sent": true,
-    "closing_soon_sent": true
+    "closing_soon_sent": true,
+    "gallery_id": "sydneysydney"
   },
   "dc1db4ecd427": {
     "title": "Sydney Contemporary (@sydneycontemporary)",
@@ -20963,8 +21319,9 @@
     "description": "Australasia's Premier Art Fair 9-12 September 2027, Carriageworks. Exhibition on until 25 October Sydney \u2026 2026 Opening soon \u2013 Artspace launches Artspace ...",
     "source": "serper",
     "source_url": "https://www.instagram.com/sydneycontemporary/?hl=en",
-    "status": "active",
-    "first_seen": "2026-10-15T14:05:40.606769+00:00"
+    "status": "suppressed",
+    "first_seen": "2026-10-15T14:05:40.606769+00:00",
+    "suppressed_reason": "page/profile title ('(@sydneycontemporary)')"
   },
   "93e5fe93863f": {
     "title": "Wall of Tears exhibition",
@@ -21017,9 +21374,10 @@
     "description": "Join us for the opening night: Thursday 22 October 2026, 6\u20139pm at Artspace. Free registration via link in bio. \u2014 This exhibition is supported by The Medich ...",
     "source": "serper",
     "source_url": "https://www.instagram.com/artspacesydney/?hl=en",
-    "status": "active",
+    "status": "suppressed",
     "first_seen": "2026-10-22T14:29:20.959797+00:00",
-    "opening_soon_sent": true
+    "opening_soon_sent": true,
+    "suppressed_reason": "page/profile title ('(@artspacesydney)')"
   },
   "ad4a816b76fe": {
     "title": "Exhibition: Back in the Buff",
@@ -21054,8 +21412,9 @@
     "description": "Sydney Contemporary marks its 10th edition in 2026, at Carriageworks from 3-6 September 2026 to showcase your artists, Australasia's premier ...",
     "source": "serper",
     "source_url": "https://www.google.com/goto?url=CAES0QEB6zswFc8n1aqlli7C1PnD_PpDq4AEqE4umrOlnkjlLzcDEM-E2xfK3f6hwce2wBK4lsIDyodQBURfiL_lHIadh7BdmeSskBdylqn8GZ4FN-IKeNd1rOYLr7lF597Z3RtjyHfozW8dPxosdDLyYa3V26k4zlEBZlmr4-giVIsi4zu8TNKIz_g78sLz36zQ6ipmdmfD2KpvPER1jZcUiq16f-7x08O0UBawsG9w2aXjwCBGlUin5VealJ-FhOBQVSVkqC_Ebx7pM-zxsK-3GBE4Vg",
-    "status": "active",
-    "first_seen": "2026-10-30T15:47:05.639715+00:00"
+    "status": "closed",
+    "first_seen": "2026-10-30T15:47:05.639715+00:00",
+    "gallery_id": "carriageworks"
   },
   "43bc4e8e2554": {
     "title": "Driftline Glass Exhibition",
@@ -21090,8 +21449,9 @@
     "description": "Opening Night Free Thursday 30 April 2026 6:00 PM - 9:00 PM National Art School 156 Forbes Street Darlinghurst, NSW 2010 Australia , a major ...",
     "source": "serper",
     "source_url": "https://www.google.com/goto?url=CAESfQHrOzAVItfWAZEIu1l2289aiLBGRBmdEB6bQquW1jI3a7mE4e835avLP9me_2L8K49m_fqX98x9gX-XwuJOwyOERkUBViREN6pQfpJK20s42-V9Bq_UKE5crBMOy1OoEXEjeD3Dmia7Kcwqg3YZxqvmNsbiBbIqc3-TqdjP",
-    "status": "active",
-    "first_seen": "2026-10-31T15:14:51.382976+00:00"
+    "status": "closed",
+    "first_seen": "2026-10-31T15:14:51.382976+00:00",
+    "gallery_id": "national_art_school"
   },
   "0e59b3d46f80": {
     "title": "Mosman Art Gallery",
@@ -21109,7 +21469,8 @@
     "source": "art_almanac",
     "source_url": "https://mosmanartgallery.org.au/",
     "status": "needs_review",
-    "first_seen": "2026-11-02T19:24:30.151324+00:00"
+    "first_seen": "2026-11-02T19:24:30.151324+00:00",
+    "gallery_id": "mosman"
   },
   "06be224bab2b": {
     "title": "Takashi Murakami - Art Gallery of NSW",
@@ -21127,7 +21488,8 @@
     "source": "serper",
     "source_url": "https://www.artgallery.nsw.gov.au/whats-on/exhibitions/takashi-murakami/",
     "status": "active",
-    "first_seen": "2026-11-05T17:17:09.256410+00:00"
+    "first_seen": "2026-11-05T17:17:09.256410+00:00",
+    "gallery_id": "art_gallery_of_new_south_wales"
   },
   "4e55d83b1f32": {
     "title": "Sydney Royal Easter Show",
@@ -21144,8 +21506,9 @@
     "description": "Experience the Sydney Royal Easter Show at Sydney Olympic Park from 19\u201330 March 2027. Explore animals, agriculture, food, entertainment and more.",
     "source": "serper",
     "source_url": "https://www.eastershow.com.au/",
-    "status": "active",
-    "first_seen": "2026-11-11T17:02:47.995559+00:00"
+    "status": "suppressed",
+    "first_seen": "2026-11-11T17:02:47.995559+00:00",
+    "suppressed_reason": "page/profile title ('Royal Easter Show')"
   },
   "af3bfcf757c0": {
     "title": "Holly Greenwood: Fever Dream",
@@ -21163,7 +21526,8 @@
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DgbfPSfErgV/",
     "status": "active",
-    "first_seen": "2026-12-07T09:51:28.536099+00:00"
+    "first_seen": "2026-12-07T09:51:28.536099+00:00",
+    "gallery_id": "olsen"
   },
   "3c8f82f5b44e": {
     "title": "Group Exhibition: Convergence",
@@ -21199,7 +21563,8 @@
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DgbfPSfErgV/",
     "status": "active",
-    "first_seen": "2026-12-07T09:51:28.975637+00:00"
+    "first_seen": "2026-12-07T09:51:28.975637+00:00",
+    "gallery_id": "tiles"
   },
   "cee3e72850cf": {
     "title": "Group Exhibition: Daring 2026",
@@ -21217,7 +21582,8 @@
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DgbfPSfErgV/",
     "status": "active",
-    "first_seen": "2026-12-07T09:51:29.293600+00:00"
+    "first_seen": "2026-12-07T09:51:29.293600+00:00",
+    "gallery_id": "curatorial_and_co"
   },
   "cd8e93adb3db": {
     "title": "Ed Bats: Three For All",
@@ -21235,7 +21601,8 @@
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DgbfPSfErgV/",
     "status": "active",
-    "first_seen": "2026-12-07T09:51:29.588641+00:00"
+    "first_seen": "2026-12-07T09:51:29.588641+00:00",
+    "gallery_id": "laila"
   },
   "6133f726a0c5": {
     "title": "exhibition at Nanda/Hobbs",
@@ -21252,8 +21619,10 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DgJVz-YkvYl/",
-    "status": "active",
-    "first_seen": "2026-12-07T09:51:30.034218+00:00"
+    "status": "suppressed",
+    "first_seen": "2026-12-07T09:51:30.034218+00:00",
+    "gallery_id": "nanda/hobbs",
+    "suppressed_reason": "generic duplicate of 'James Drinkwater: Cornucopia'"
   },
   "e77be504fcf8": {
     "title": "Group Exhibition: Blood",
@@ -21270,8 +21639,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DgJVz-YkvYl/",
-    "status": "active",
-    "first_seen": "2026-12-07T09:51:30.332060+00:00"
+    "status": "closed",
+    "first_seen": "2026-12-07T09:51:30.332060+00:00",
+    "gallery_id": "goodspace"
   },
   "75214f3d12f1": {
     "title": "James Drinkwater: Cornucopia",
@@ -21289,7 +21659,8 @@
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DgJVz-YkvYl/",
     "status": "active",
-    "first_seen": "2026-12-07T09:51:30.532490+00:00"
+    "first_seen": "2026-12-07T09:51:30.532490+00:00",
+    "gallery_id": "nanda/hobbs"
   },
   "3104a6f1208c": {
     "title": "Robyn Sweaney | Scott Duncan",
@@ -21307,7 +21678,8 @@
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DgJVz-YkvYl/",
     "status": "active",
-    "first_seen": "2026-12-07T09:51:30.746711+00:00"
+    "first_seen": "2026-12-07T09:51:30.746711+00:00",
+    "gallery_id": "arthouse"
   },
   "6aaa78bd6134": {
     "title": "William Potanin: Total Station",
@@ -21343,7 +21715,8 @@
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DgJVz-YkvYl/",
     "status": "active",
-    "first_seen": "2026-12-07T09:51:30.929452+00:00"
+    "first_seen": "2026-12-07T09:51:30.929452+00:00",
+    "gallery_id": "roslyn_oxley9"
   },
   "16808a6baae7": {
     "title": "Group Exhibition: OFFLINE",
@@ -21361,7 +21734,8 @@
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DgJVz-YkvYl/",
     "status": "active",
-    "first_seen": "2026-12-07T09:51:31.131258+00:00"
+    "first_seen": "2026-12-07T09:51:31.131258+00:00",
+    "gallery_id": "8_wall"
   },
   "2a41c9076087": {
     "title": "Group Exhibition: The Time Between Us",
@@ -21378,8 +21752,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DgJVz-YkvYl/",
-    "status": "active",
-    "first_seen": "2026-12-07T09:51:31.655125+00:00"
+    "status": "closed",
+    "first_seen": "2026-12-07T09:51:31.655125+00:00",
+    "gallery_id": "cassandra_bird"
   },
   "90ba4d9b74c4": {
     "title": "Nathan Hawkes: Radius; its pictures",
@@ -21397,7 +21772,8 @@
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DgJVz-YkvYl/",
     "status": "active",
-    "first_seen": "2026-12-07T09:51:32.008799+00:00"
+    "first_seen": "2026-12-07T09:51:32.008799+00:00",
+    "gallery_id": "chalk_horse"
   },
   "a9f7a62e6ae0": {
     "title": "Group Exhibition: Asterologic",
@@ -21415,7 +21791,8 @@
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DgJVz-YkvYl/",
     "status": "active",
-    "first_seen": "2026-12-07T09:51:32.193710+00:00"
+    "first_seen": "2026-12-07T09:51:32.193710+00:00",
+    "gallery_id": "the_commercial"
   },
   "9283402a9f9b": {
     "title": "Group Exhibition: The Skin of Things",
@@ -21433,7 +21810,8 @@
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DgJVz-YkvYl/",
     "status": "active",
-    "first_seen": "2026-12-07T09:51:32.405433+00:00"
+    "first_seen": "2026-12-07T09:51:32.405433+00:00",
+    "gallery_id": "stanley_street"
   },
   "54b9a8b3ae08": {
     "title": "Martin King: Early Days of Ornithology",
@@ -21451,7 +21829,8 @@
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DgJVz-YkvYl/",
     "status": "active",
-    "first_seen": "2026-12-07T09:51:33.031180+00:00"
+    "first_seen": "2026-12-07T09:51:33.031180+00:00",
+    "gallery_id": "king_street_gallery_on_william"
   },
   "b8ee358790b6": {
     "title": "Jane Guthleben: Daisy Chains",
@@ -21469,7 +21848,8 @@
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DgJVz-YkvYl/",
     "status": "active",
-    "first_seen": "2026-12-07T09:51:33.231346+00:00"
+    "first_seen": "2026-12-07T09:51:33.231346+00:00",
+    "gallery_id": "m_contemporary"
   },
   "4f6bd2ae8103": {
     "title": "Angela Lane and Clare Milledge: False Awakening",
@@ -21505,7 +21885,8 @@
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/Df3O4xvDuPx/",
     "status": "active",
-    "first_seen": "2026-12-07T09:51:33.484489+00:00"
+    "first_seen": "2026-12-07T09:51:33.484489+00:00",
+    "gallery_id": "eloise_cato"
   },
   "ab0c881c3f9a": {
     "title": "Vipoo Srivilasa | Joshua Charadia",
@@ -21523,7 +21904,8 @@
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/Df3O4xvDuPx/",
     "status": "active",
-    "first_seen": "2026-12-07T09:51:33.952106+00:00"
+    "first_seen": "2026-12-07T09:51:33.952106+00:00",
+    "gallery_id": "nsmith"
   },
   "c80f03e5a29f": {
     "title": "Hannah Lange: Where We Once Were",
@@ -21559,7 +21941,8 @@
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/Df3O4xvDuPx/",
     "status": "active",
-    "first_seen": "2026-12-07T09:51:34.170765+00:00"
+    "first_seen": "2026-12-07T09:51:34.170765+00:00",
+    "gallery_id": "sullivan_and_strumpf"
   },
   "367c1790d238": {
     "title": "Michelle van Eimeren: Transmute",
@@ -21577,7 +21960,8 @@
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/Df3O4xvDuPx/",
     "status": "active",
-    "first_seen": "2026-12-07T09:51:34.273881+00:00"
+    "first_seen": "2026-12-07T09:51:34.273881+00:00",
+    "gallery_id": "cbd"
   },
   "42ba3524b692": {
     "title": "Group Exhibition: Quiet precision; dust in the wind",
@@ -21595,7 +21979,8 @@
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/Df3O4xvDuPx/",
     "status": "active",
-    "first_seen": "2026-12-07T09:51:34.474229+00:00"
+    "first_seen": "2026-12-07T09:51:34.474229+00:00",
+    "gallery_id": "1301sw"
   },
   "ae91758c5211": {
     "title": "Charmaine Davis: Tapestry of Country",
@@ -21630,8 +22015,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DflVNmBEhqJ/",
-    "status": "active",
-    "first_seen": "2026-12-07T09:51:34.549506+00:00"
+    "status": "closed",
+    "first_seen": "2026-12-07T09:51:34.549506+00:00",
+    "gallery_id": "goodspace"
   },
   "354a2427265c": {
     "title": "Group Exhibition: Ground, Air, Light",
@@ -21649,7 +22035,8 @@
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DflVNmBEhqJ/",
     "status": "active",
-    "first_seen": "2026-12-07T09:51:34.891356+00:00"
+    "first_seen": "2026-12-07T09:51:34.891356+00:00",
+    "gallery_id": "day0o1"
   },
   "b26701d5810a": {
     "title": "Max Berry: Earthling",
@@ -21685,7 +22072,8 @@
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DflVNmBEhqJ/",
     "status": "active",
-    "first_seen": "2026-12-07T09:51:34.991160+00:00"
+    "first_seen": "2026-12-07T09:51:34.991160+00:00",
+    "gallery_id": "flinders_street"
   },
   "bc9a9d807734": {
     "title": "David Fairbairn | Kirsty Neilson",
@@ -21936,7 +22324,7 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/De_Zx9qkrXL/",
-    "status": "active",
+    "status": "needs_review",
     "first_seen": "2026-12-07T09:51:35.211253+00:00"
   },
   "6ddec6d20755": {
@@ -22008,8 +22396,9 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DevKdLmEvuh/",
-    "status": "active",
-    "first_seen": "2026-12-07T09:51:35.320784+00:00"
+    "status": "closed",
+    "first_seen": "2026-12-07T09:51:35.320784+00:00",
+    "gallery_id": "eloise_cato"
   },
   "88688e924b6a": {
     "title": "Arm Wantaya: Make Yourself at Home",
@@ -22152,8 +22541,9 @@
     "description": "Premier Art Fair 9-12 September 2027, Sydney Contemporary at Carriageworks from 9-12 September 2027. Australasia's premier art fair. Opening this Friday - Max ...",
     "source": "serper",
     "source_url": "https://www.instagram.com/sydneycontemporary/?hl=en",
-    "status": "active",
-    "first_seen": "2026-12-07T10:07:28.240233+00:00"
+    "status": "suppressed",
+    "first_seen": "2026-12-07T10:07:28.240233+00:00",
+    "suppressed_reason": "page/profile title ('(@sydneycontemporary)')"
   },
   "15b3c38f28cb": {
     "title": "Opening Night | Places Where I Go.",
@@ -22170,7 +22560,7 @@
     "description": "Next date: Wednesday, 09 December 2026 | 06:00 PM to 08:00 PM. When Wednesday, 09 December 2026 | 06:00 PM - 08:00 PM Location Woollahra Gallery at Redleaf, ...",
     "source": "serper",
     "source_url": "https://www.woollahragallery.com.au/Whats-On/Events/Opening-Night-Places-Where-I-Go",
-    "status": "active",
+    "status": "needs_review",
     "first_seen": "2026-12-07T10:07:29.115099+00:00",
     "closing_soon_sent": true
   },
