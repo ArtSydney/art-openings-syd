@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-07T09:51:36.292223+00:00",
-  "count": 1091,
+  "generated": "2026-12-07T10:07:30.376152+00:00",
+  "count": 1093,
   "exhibitions": [
     {
       "id": "9515e19be2ea",
@@ -16815,6 +16815,24 @@
       "status": "active"
     },
     {
+      "id": "15b3c38f28cb",
+      "title": "Opening Night | Places Where I Go.",
+      "artist": "",
+      "venue": "Redleaf",
+      "gallery_key": "",
+      "address": "",
+      "suburb": "Woollahra",
+      "start_date": "2026-12-09",
+      "end_date": "2026-12-09",
+      "opening_date": "2026-12-09",
+      "opening_time": "06:00 PM",
+      "website": "https://www.woollahragallery.com.au/Whats-On/Events/Opening-Night-Places-Where-I-Go",
+      "instagram": "",
+      "description": "Next date: Wednesday, 09 December 2026 | 06:00 PM to 08:00 PM. When Wednesday, 09 December 2026 | 06:00 PM - 08:00 PM Location Woollahra Gallery at Redleaf, ...",
+      "source": "serper",
+      "status": "active"
+    },
+    {
       "id": "4e55d83b1f32",
       "title": "Sydney Royal Easter Show",
       "artist": "",
@@ -16865,6 +16883,24 @@
       "website": "",
       "instagram": "@sydneycontemporary",
       "description": "Australasia's Premier Art Fair 9-12 September 2027, Carriageworks. Exhibition on until 25 October Sydney \u2026 2026 Opening soon \u2013 Artspace launches Artspace ...",
+      "source": "serper",
+      "status": "active"
+    },
+    {
+      "id": "eb56f2bd2e10",
+      "title": "Sydney Contemporary (@sydneycontemporary) \u2022 Instagram photos and videos",
+      "artist": "",
+      "venue": "Carriageworks",
+      "gallery_key": "carriageworks",
+      "address": "",
+      "suburb": "",
+      "start_date": "2027-09-12",
+      "end_date": "2027-09-12",
+      "opening_date": null,
+      "opening_time": null,
+      "website": "",
+      "instagram": "@sydneycontemporary",
+      "description": "Premier Art Fair 9-12 September 2027, Sydney Contemporary at Carriageworks from 9-12 September 2027. Australasia's premier art fair. Opening this Friday - Max ...",
       "source": "serper",
       "status": "active"
     },
