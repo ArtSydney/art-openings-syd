@@ -33,11 +33,6 @@ def build():
         # regardless of whether the scraper wrote "Sullivan + Strumpf" or "Sullivan+Strumpf"
         gallery_key = fuzzy_match_gallery(galleries, venue) if venue else None
         canonical_venue = galleries[gallery_key]["name"] if gallery_key else venue
-        # A known gallery's address beats whatever the listing said: listings
-        # keep a gallery's old address for years after it moves.
-        gal = galleries[gallery_key] if gallery_key else {}
-        address = gal.get("address") or rec.get("address", "")
-        suburb = gal.get("suburb") or rec.get("suburb", "")
 
         records.append({
             "id": key,
@@ -45,8 +40,8 @@ def build():
             "artist": rec.get("artist", ""),
             "venue": canonical_venue,
             "gallery_key": gallery_key or "",
-            "address": address,
-            "suburb": suburb,
+            "address": rec.get("address", ""),
+            "suburb": rec.get("suburb", ""),
             "start_date": rec.get("start_date", ""),
             "end_date": rec.get("end_date", ""),
             "opening_date": rec.get("opening_date", ""),

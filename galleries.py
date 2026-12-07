@@ -14,7 +14,8 @@ postcode      - Postcode
 latitude      - Decimal degrees (from geocoding)
 longitude     - Decimal degrees (from geocoding)
 geocoded_by   - How the pin was placed: nsw-address | osm-place | osm-address | legacy
-osm_place     - Seed only: an OpenStreetMap place to pin a gallery with no street number
+geocoded_address - The "address|suburb" the pin was placed for; a pin follows its address
+address_source - "seed" when the address comes from SEED_GALLERIES; nothing else may change it
 website       - Gallery website URL
 instagram     - Instagram handle (@handle)
 email         - Contact email
@@ -757,6 +758,7 @@ def enrich_gallery_instagram(galleries, max_fetches=10):
 # galleries.json on every run, even if an old listing names them again.
 CLOSED_GALLERIES = {
     "Sarah Cottier Gallery": "closed 1 June 2024 (sarahcottiergallery.com/about)",
+    "25B": "farewell group show '25Bye' on @25b_gallery, posted 4 June 2025; no posts since",
 }
 
 
@@ -768,14 +770,6 @@ def remove_closed(galleries):
             print(f"[galleries] Removed {name}: {why}")
 
 
-def _address_key(address):
-    """What locates an address, ignoring 'Level 1,', 'Shop 2/', St vs Street."""
-    parsed = geocoder.parse_address(address or "")
-    if parsed:
-        return parsed
-    return re.sub(r"[^a-z0-9]", "", (address or "").lower())
-
-
 def seed_galleries(galleries):
     """Add curated seed galleries that aren't already present.
 
@@ -783,10 +777,9 @@ def seed_galleries(galleries):
     and instagram from seed — so fixes to seed names (e.g. Nanda/Hobbs)
     automatically flow through to galleries.json on the next pipeline run.
 
-    Seed addresses are verified, so they replace whatever an exhibition
-    listing filled in earlier (galleries move; old listings keep the old
-    address). When that moves the gallery, its pin is cleared so it is
-    placed again at the new address.
+    Addresses are only filled when blank, never overwritten. A seed
+    gallery is marked address_source=seed so that nothing later in the run
+    (exhibition enrichment, scrapes) fills or changes its address.
     """
     added = 0
 
@@ -799,23 +792,10 @@ def seed_galleries(galleries):
             if seed.get("name"):
                 galleries[matched]["name"] = seed["name"]
             g = galleries[matched]
-            moved = bool(seed.get("address")) and \
-                _address_key(seed["address"]) != _address_key(g.get("address"))
-            for field in ("address", "suburb", "osm_place"):
-                if seed.get(field):
-                    g[field] = seed[field]
-            # The seed owns this gallery's address: nothing later in the run
-            # (exhibition enrichment, scrapes) may change it.
-            g["address_source"] = "seed"
-            if moved:
-                g.pop("geocode_failed", None)
-                g.pop("geocoded_by", None)
-                g["latitude"] = g["longitude"] = None
-                # The old postcode belonged to the old address.
-                g["postcode"] = ""
-            for field in ("website", "entry", "type", "email", "hours"):
+            for field in ("address", "website", "entry", "type", "email", "hours"):
                 if seed.get(field) and not g.get(field):
                     g[field] = seed[field]
+            g["address_source"] = "seed"
             # Always apply seed instagram (seed is verified)
             if seed.get("instagram"):
                 galleries[matched]["instagram"] = seed["instagram"]
@@ -836,7 +816,6 @@ def seed_galleries(galleries):
             "hours": "",
             "entry": seed.get("entry", "unknown"),
             "accessibility": "",
-            **({"osm_place": seed["osm_place"]} if seed.get("osm_place") else {}),
             "address_source": "seed",
             "source": "seed",
             "last_verified": datetime.now(tz=timezone.utc).strftime("%Y-%m-%d"),
@@ -955,6 +934,18 @@ def geocode_missing(galleries, max_geocodes=20, max_rechecks=20):
         except ValueError:
             return True
 
+    def where(g):
+        return f"{g.get('address') or ''}|{g.get('suburb') or ''}"
+
+    # A pin belongs to the address it was placed for. If the address has
+    # since been corrected by hand, the old pin is wrong: place it again.
+    for g in galleries.values():
+        if g.get("geocoded_by") and g.get("geocoded_by") != "legacy" \
+                and g.get("geocoded_address") not in (None, where(g)):
+            g["latitude"] = g["longitude"] = None
+            g.pop("geocoded_by", None)
+            g.pop("geocode_failed", None)
+
     missing = [g for g in galleries.values()
                if g.get("latitude") is None
                and (g.get("address") or g.get("osm_place")) and due(g)][:max_geocodes]
@@ -965,7 +956,7 @@ def geocode_missing(galleries, max_geocodes=20, max_rechecks=20):
         for g in missing:
             lat, lng, how = geocoder.locate(g)
             if lat is not None:
-                g.update(latitude=lat, longitude=lng, geocoded_by=how)
+                g.update(latitude=lat, longitude=lng, geocoded_by=how, geocoded_address=where(g))
                 g.pop("geocode_failed", None)
                 placed += 1
             else:
@@ -975,13 +966,20 @@ def geocode_missing(galleries, max_geocodes=20, max_rechecks=20):
             lat, lng, how = geocoder.locate(g)
             rechecked += 1
             if lat is None:
-                g["geocoded_by"] = "legacy"
+                if not geocoder.parse_address(g.get("address") or ""):
+                    # No street number and no named place: the old pin can
+                    # only have been the middle of the suburb. Drop it.
+                    print(f"[galleries] Removed suburb-centre pin for {g.get('name')}")
+                    g["latitude"] = g["longitude"] = None
+                    g["geocode_failed"] = today.isoformat()
+                else:
+                    g["geocoded_by"] = "legacy"
                 continue
             d = _metres(g["latitude"], g["longitude"], lat, lng)
             if d > 150:
                 moved += 1
                 print(f"[galleries] Moved {g.get('name')} {d:.0f} m to its {how} location")
-            g.update(latitude=lat, longitude=lng, geocoded_by=how)
+            g.update(latitude=lat, longitude=lng, geocoded_by=how, geocoded_address=where(g))
     except geocoder.GeocodeBlocked as e:
         print(f"[galleries] Nominatim refused requests ({e}); stopping geocoding for this run")
         health.report("geocoding", f"Nominatim refused requests ({e})")
