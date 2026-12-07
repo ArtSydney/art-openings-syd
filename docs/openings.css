@@ -1,0 +1,87 @@
+/* Exhibitions page. Colours come from shared/artsydney.css; nothing here
+   names a hex value, so every colour scheme works without changes. */
+
+/* opening nights strip */
+.strip{margin-top:28px; display:flex; gap:12px; align-items:stretch}
+.strip-label{flex:0 0 auto; width:90px; display:flex; align-items:center; color:var(--accent); font-family:var(--font-body); letter-spacing:.08em}
+.strip-row{display:flex; gap:12px; overflow-x:auto; padding-bottom:6px; scrollbar-width:none; scroll-snap-type:x proximity; flex:1}
+.strip-item{
+  flex:0 0 250px; scroll-snap-align:start; text-decoration:none; padding:14px 16px;
+  background:var(--surface); border:1px solid var(--line); border-radius:14px;
+}
+.strip-item:hover{border-color:var(--line-strong)}
+.strip-when{font-size:12px; font-weight:600; color:var(--muted)}
+.strip-when.soon{color:var(--accent)}
+.strip-title{font-weight:600; margin-top:4px; line-height:1.3}
+.strip-where{font-size:13px; color:var(--muted); margin-top:2px}
+@media (max-width:640px){ .strip{flex-direction:column; gap:8px} .strip-label{width:auto} }
+
+/* list + map */
+.layout{margin-top:12px; display:grid; grid-template-columns:minmax(0,1fr); gap:32px; align-items:start}
+.map-col{display:none}
+@media (min-width:1100px){
+  .layout{grid-template-columns:minmax(0,1fr) 400px}
+  .map-col{display:block; position:sticky; top:16px}
+  .map-only{display:none}
+}
+body.show-map .map-col{display:block}
+body.show-map .list-col{display:none}
+.map-card{overflow:hidden}
+.map{height:min(70vh,620px); background:var(--surface-2)}
+body.show-map .map{height:70vh}
+.map-foot{display:flex; align-items:center; gap:12px; padding:12px 16px; border-top:1px solid var(--line); font-size:13px; color:var(--muted)}
+[data-theme="night"] .leaflet-tile, [data-theme="harbour"] .leaflet-tile{filter:invert(1) hue-rotate(180deg) brightness(.9) contrast(.85)}
+.leaflet-container{font-family:var(--font-body) !important}
+.leaflet-popup-content-wrapper,.leaflet-popup-tip{background:var(--surface) !important; color:var(--ink) !important}
+.leaflet-popup-content{margin:14px 16px !important; font-size:14px !important; line-height:1.4 !important}
+.leaflet-popup-content b{font-family:var(--font-display); font-size:15px}
+.leaflet-popup-content ul{margin:6px 0 0; padding-left:16px}
+.pin{display:grid; place-items:center; width:30px; height:30px; border-radius:50%;
+  background:var(--accent); color:var(--on-accent); font:600 13px/1 var(--font-body);
+  border:2px solid var(--surface); box-shadow:0 2px 6px rgba(0,0,0,.3)}
+.pin.lit{background:var(--ink); color:var(--bg); transform:scale(1.15)}
+
+/* area groups */
+.area{margin-bottom:40px}
+.area-head{display:flex; align-items:center; gap:10px; margin-bottom:14px}
+.area-head h2{font-size:22px}
+.area-head .n{font-size:14px; color:var(--muted)}
+.grid{display:grid; grid-template-columns:repeat(auto-fill, minmax(min(100%,320px), 1fr)); gap:14px}
+
+/* card */
+.ex{display:flex; flex-direction:column; gap:6px; padding:16px 18px}
+.ex h3{font-size:17px; line-height:1.3; font-family:var(--font-body); font-weight:600; letter-spacing:0}
+.ex h3 a{text-decoration:none}
+.ex h3 a:hover{text-decoration:underline}
+.ex-artist{font-size:14px}
+.ex-where{font-size:14px; color:var(--muted)}
+.ex-where a{color:inherit; text-decoration-color:var(--line-strong)}
+.ex-dates{font-size:14px; color:var(--muted)}
+.ex-badge{align-self:flex-start; font-size:12px; font-weight:600; padding:3px 8px; border-radius:6px; background:var(--accent-soft); color:var(--ink)}
+.ex-badge.hot{background:var(--accent); color:var(--on-accent)}
+.ex-actions{display:flex; gap:8px; flex-wrap:wrap; margin-top:auto; padding-top:10px}
+.ex.closed{opacity:.7}
+.ex.lit{border-color:var(--accent); box-shadow:0 0 0 1px var(--accent)}
+
+/* add-to-calendar menu */
+.cal-menu{position:relative}
+.cal-menu summary{list-style:none}
+.cal-menu summary::-webkit-details-marker{display:none}
+.cal-menu[open] summary{background:var(--surface-2)}
+.cal-menu-list{position:absolute; left:0; top:calc(100% + 6px); z-index:20; min-width:210px; padding:6px;
+  background:var(--surface); border:1px solid var(--line-strong); border-radius:12px; box-shadow:0 12px 32px rgba(0,0,0,.18)}
+.cal-menu-list a,.cal-menu-list button{display:flex; align-items:center; width:100%; min-height:40px; padding:0 10px;
+  border:0; background:none; border-radius:8px; font-size:14px; text-decoration:none; cursor:pointer; text-align:left}
+.cal-menu-list a:hover,.cal-menu-list button:hover{background:var(--surface-2)}
+
+.agenda-head{display:flex; justify-content:space-between; padding:18px 2px 8px; font-weight:600; border-bottom:1px solid var(--line); margin-bottom:10px}
+.agenda-n{color:var(--muted); font-weight:400}
+.cal-agenda .ex{margin-bottom:10px}
+
+
+/* gallery picker in the filter sheet */
+.venue-list{margin-top:10px; max-height:260px; overflow-y:auto; display:grid; gap:2px}
+.venue-item{display:flex; justify-content:space-between; gap:8px; min-height:40px; align-items:center; padding:0 10px; border:0; border-radius:8px; background:none; cursor:pointer; text-align:left; font-size:14px}
+.venue-item:hover{background:var(--surface-2)}
+.venue-item[aria-pressed="true"]{background:var(--invert-bg); color:var(--invert-ink)}
+.venue-item .n{color:var(--muted); font-size:12px}

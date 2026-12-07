@@ -3,9 +3,13 @@
 import json
 import os
 from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
 
 from state import NO_END_DATE_DAYS, load_state
 from galleries import load_galleries, fuzzy_match_gallery
+from ics_feed import write_feed
+
+SYDNEY = ZoneInfo("Australia/Sydney")
 
 
 def build():
@@ -46,6 +50,9 @@ def build():
             "instagram": rec.get("instagram", ""),
             "description": rec.get("description", ""),
             "source": rec.get("source", ""),
+            # The page or Instagram post the listing came from, so the site can
+            # link to it ("Instagram post") rather than only the gallery's homepage.
+            "source_url": rec.get("source_url", ""),
             "status": status,
         })
 
@@ -56,7 +63,10 @@ def build():
 
     records.sort(key=sort_key)
 
-    today = datetime.now(tz=timezone.utc).strftime("%Y-%m-%d")
+    # Sydney's date, not UTC's: before 11am in Sydney UTC is still yesterday,
+    # so shows were kept "on" a day past their end date.
+    today_date = datetime.now(tz=SYDNEY).date()
+    today = today_date.isoformat()
 
     # Auto-close entries with no end_date once NO_END_DATE_DAYS past their start.
     # Without an end_date they'd stay "on now" forever.
@@ -75,8 +85,7 @@ def build():
             if not start:
                 continue
             try:
-                age = (datetime.now(tz=timezone.utc).date()
-                       - datetime.fromisoformat(start).date()).days
+                age = (today_date - datetime.fromisoformat(start).date()).days
                 if age > NO_END_DATE_DAYS:
                     rec["status"] = "closed"
             except (ValueError, TypeError):
@@ -108,6 +117,9 @@ def build():
         json.dump(output_current, f, indent=2, default=str)
 
     print(f"[build] Wrote {len(records)} exhibitions to docs/data.json ({len(current)} current)")
+
+    n = write_feed(records, today_date)
+    print(f"[build] Wrote {n} opening nights to docs/openings.ics")
 
 
 if __name__ == "__main__":

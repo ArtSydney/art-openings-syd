@@ -3,10 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Gallery Directory · Art Openings Sydney</title>
+<title>Galleries · ArtSydney</title>
+<meta name="theme-color" content="#F5F3EE">
+<script src="shared/theme.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared/artsydney.css">
 <style>
 /* ══ Gallery Directory — mobile-first mockup ══════════════════════════════════
    Shares the shell and tokens of the exhibitions mockup. The one addition is
@@ -14,19 +17,16 @@
    the most useful sort on a phone you are holding in Paddington.
    ═════════════════════════════════════════════════════════════════════════ */
 
-:root{
-  --peach:#F8B195; --coral:#F67280; --mauve:#C06C84; --purple:#6C5B7B; --navy:#355C7D;
-  --peach-dim:rgba(248,177,149,.18); --coral-dim:rgba(246,114,128,.15);
-  --mauve-dim:rgba(192,108,132,.12); --purple-dim:rgba(108,91,123,.12);
-  --snow:#FDF6F3; --snow-card:#FFFFFF;
-  --text:#2D2438; --text-muted:#7A6E85; --border:#E8DDE6;
-  --red:#E74C5E; --red-dim:rgba(231,76,94,.12);
-  --radius:8px; --radius-lg:12px;
-  --font-display:'Space Grotesk',system-ui,sans-serif;
-  --font-body:'Inter',system-ui,sans-serif;
-  --shadow-md:0 4px 12px rgba(53,92,125,.1);
-  --tap:44px; --bar:56px;
-  --dock:calc(60px + env(safe-area-inset-bottom));
+:root, body{
+  /* Old names, now mapped onto the shared ArtSydney colour scheme. */
+  --peach:var(--accent-soft); --coral:var(--accent); --mauve:var(--accent); --purple:var(--muted); --navy:var(--invert-bg);
+  --peach-dim:var(--accent-soft); --coral-dim:var(--accent-soft); --mauve-dim:var(--surface-2); --purple-dim:var(--surface-2);
+  --snow:var(--bg); --snow-card:var(--surface);
+  --text:var(--ink); --text-muted:var(--muted); --border:var(--line);
+  --red:var(--accent); --red-dim:var(--accent-soft);
+  --radius:8px; --radius-lg:14px;
+  --shadow-md:var(--shadow);
+  --tap:44px; --bar:56px; --dock:0px;
 }
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 [hidden]{display:none !important}
@@ -39,7 +39,7 @@ body{
 .wrap{max-width:1200px; margin-inline:auto; padding-inline:clamp(14px,4vw,32px)}
 :focus-visible{outline:2px solid var(--coral); outline-offset:2px; border-radius:6px}
 
-.mast{background:var(--navy); color:var(--snow); padding:14px 0 18px}
+.mast{background:var(--invert-bg); color:var(--invert-ink); padding:14px 0 18px}
 .site-title{font-family:var(--font-display); font-size:1.3rem; font-weight:700; letter-spacing:-.02em}
 .site-title .accent{color:var(--peach); margin-left:.15em}
 .site-tagline{font-size:.78rem; color:rgba(255,255,255,.55); margin-top:8px}
@@ -67,9 +67,9 @@ body{
   height:40px; padding:0 14px; flex:0 0 auto;
   display:inline-flex; align-items:center; gap:7px;
   font-family:var(--font-display); font-size:.8rem; font-weight:600;
-  background:var(--navy); color:var(--snow); border:none; border-radius:999px; cursor:pointer;
+  background:var(--invert-bg); color:var(--invert-ink); border:none; border-radius:999px; cursor:pointer;
 }
-.badge-n{background:var(--coral); color:#fff; border-radius:999px; min-width:18px; height:18px;
+.badge-n{background:var(--coral); color:var(--on-accent); border-radius:999px; min-width:18px; height:18px;
          display:grid; place-items:center; font-size:.62rem; padding:0 5px}
 
 .resultbar{display:flex; align-items:center; justify-content:space-between; gap:10px; padding:14px 0 2px}
@@ -97,12 +97,12 @@ body{
 .g-dist{font-family:var(--font-display); font-size:.72rem; font-weight:700; color:var(--coral); white-space:nowrap}
 .pill{display:inline-block; font-family:var(--font-display); font-size:.6rem; font-weight:700;
       letter-spacing:.04em; padding:3px 9px; border-radius:999px; margin-right:5px; margin-bottom:7px}
-.pill.commercial{background:var(--mauve-dim); color:var(--mauve)}
-.pill.ari{background:var(--coral-dim); color:var(--coral)}
-.pill.museum{background:var(--purple-dim); color:var(--purple)}
-.pill.university{background:var(--peach-dim); color:#9a6b3f}
-.pill.project_space{background:var(--red-dim); color:var(--red)}
-.pill.free{background:var(--peach-dim); color:#9a6b3f}
+.pill.commercial{background:var(--mauve-dim); color:var(--ink)}
+.pill.ari{background:var(--coral-dim); color:var(--ink)}
+.pill.museum{background:var(--purple-dim); color:var(--ink)}
+.pill.university{background:var(--peach-dim); color:var(--ink)}
+.pill.project_space{background:var(--red-dim); color:var(--ink)}
+.pill.free{background:var(--peach-dim); color:var(--ink)}
 .g-addr{font-size:.76rem; color:var(--text-muted); margin-bottom:5px}
 .g-hours{font-size:.74rem; color:var(--text-muted); margin-bottom:9px;
          display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden}
@@ -113,7 +113,7 @@ body{
   color:var(--text); cursor:pointer; text-decoration:none;
   font-family:var(--font-display); font-size:.7rem; font-weight:600;
 }
-.act.primary{background:var(--coral); border-color:var(--coral); color:#fff}
+.act.primary{background:var(--coral); border-color:var(--coral); color:var(--on-accent)}
 .act:hover{border-color:var(--mauve)}
 
 .no-results{text-align:center; padding:52px 0; color:var(--text-muted)}
@@ -125,12 +125,12 @@ body{
   background:var(--snow-card); color:var(--text); border:1px solid var(--border);
 }
 
-.sheet-backdrop{position:fixed; inset:0; background:rgba(45,36,56,.45); z-index:60}
+.sheet-backdrop{position:fixed; inset:0; background:rgba(0,0,0,.45); z-index:60}
 .sheet{
   position:fixed; left:0; right:0; bottom:0; z-index:61;
   background:var(--snow); border-top-left-radius:20px; border-top-right-radius:20px;
   max-height:88dvh; display:flex; flex-direction:column;
-  box-shadow:0 -8px 40px rgba(45,36,56,.25);
+  box-shadow:0 -8px 40px rgba(0,0,0,.25);
   animation:rise .22s cubic-bezier(.32,.72,0,1);
 }
 @keyframes rise{from{transform:translateY(100%)}to{transform:translateY(0)}}
@@ -152,7 +152,7 @@ body{
   background:var(--snow-card); color:var(--text-muted); border:1px solid var(--border);
 }
 .chip .n{font-size:.65rem; opacity:.7}
-.chip[aria-pressed="true"]{background:var(--navy); color:var(--snow); border-color:var(--navy)}
+.chip[aria-pressed="true"]{background:var(--navy); color:var(--invert-ink); border-color:var(--navy)}
 .chip.part[aria-pressed="false"]{border-color:var(--mauve); color:var(--mauve)}
 .link-btn{
   background:none; border:none; cursor:pointer; padding:8px 0; min-height:var(--tap);
@@ -165,7 +165,7 @@ body{
 .btn-primary{
   flex:1; min-height:var(--tap); border:none; border-radius:999px; cursor:pointer;
   font-family:var(--font-display); font-size:.82rem; font-weight:600;
-  background:var(--coral); color:#fff;
+  background:var(--coral); color:var(--on-accent);
 }
 
 .tabbar{
@@ -186,7 +186,7 @@ body{
 .to-top{
   position:fixed; right:14px; bottom:calc(var(--dock) + 12px); z-index:35;
   width:var(--tap); height:var(--tap); border-radius:50%; cursor:pointer;
-  background:var(--navy); color:var(--snow); border:none; font-size:16px; box-shadow:var(--shadow-md);
+  background:var(--invert-bg); color:var(--invert-ink); border:none; font-size:16px; box-shadow:var(--shadow-md);
 }
 @media (min-width:760px){
   .mast{padding:24px 0 26px}
@@ -200,29 +200,35 @@ body{
 @media (prefers-reduced-motion:reduce){
   *{animation-duration:.01ms !important; transition-duration:.01ms !important}
 }
+
+/* shared header replaces the old tab bar and masthead */
+.tabbar{display:none !important}
+.page-head{padding-top:36px; padding-bottom:8px}
+.page-head h1{font-size:clamp(32px,5vw,52px); line-height:1.05}
+.page-head .lede{margin-top:8px; color:var(--muted); font-size:15px}
+.filterbar{background:color-mix(in srgb, var(--bg) 94%, transparent) !important}
 </style>
 </head>
-<body>
+<body data-section="exhibitions">
 
-<nav class="tabbar" role="tablist">
-  <a class="tab" href="index.html">
-    <svg viewBox="0 0 18 18" fill="none"><rect x="1" y="2" width="16" height="3" rx="1" fill="currentColor"/><rect x="1" y="7.5" width="16" height="3" rx="1" fill="currentColor"/><rect x="1" y="13" width="16" height="3" rx="1" fill="currentColor"/></svg>
-    Exhibitions</a>
-  <a class="tab" href="index.html#calendar">
-    <svg viewBox="0 0 18 18" fill="none"><rect x="1" y="3" width="16" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/><line x1="1" y1="7" x2="17" y2="7" stroke="currentColor" stroke-width="1.5"/><line x1="6" y1="3" x2="6" y2="1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><line x1="12" y1="3" x2="12" y2="1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
-    Calendar</a>
-  <span class="tab" role="tab" aria-selected="true">
-    <svg viewBox="0 0 18 18" fill="none"><rect x="1" y="1" width="16" height="16" rx="1.5" stroke="currentColor" stroke-width="1.5"/><rect x="4" y="4" width="10" height="10" rx="1" stroke="currentColor" stroke-width="1.5"/></svg>
-    Galleries</span>
-</nav>
-
-<header class="mast">
-  <div class="wrap">
-    <h1 class="site-title">Gallery<span class="accent">Directory</span></h1>
-    <p class="site-tagline">Every art gallery in Sydney</p>
-    <p class="meta" id="meta">Loading…</p>
+<header class="as-header">
+  <div class="as-wrap as-header-inner">
+    <a class="as-brand" href="/art-openings-syd/week.html">Art<span>Sydney</span></a>
+    <nav class="as-nav" aria-label="ArtSydney sections">
+      <a href="/art-openings-syd/week.html">This week</a>
+      <a href="/art-openings-syd/">Exhibitions</a>
+      <a href="/art-grants-dashboard/">Open calls</a>
+      <a href="/sydney-theatre/">Theatre</a>
+      <a href="/art-openings-syd/galleries.html" aria-current="page">Galleries</a>
+    </nav>
+    <div data-as-theme></div>
   </div>
 </header>
+
+<div class="wrap page-head">
+  <h1>Gallery directory</h1>
+  <p class="lede" id="meta">Loading…</p>
+</div>
 
 <div class="filterbar">
   <div class="wrap filterbar-inner">
