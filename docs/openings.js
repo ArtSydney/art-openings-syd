@@ -539,7 +539,7 @@ async function ensureMap(){
   try{ await loadLeaflet(); }catch(e){ $("#map-note").textContent = "The map couldn't load. The list still works."; return; }
   map = L.map("map", {scrollWheelZoom:false, zoomControl:true}).setView([-33.885, 151.205], 13);
   L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
-    maxZoom:18, attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+    maxZoom:18, attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · Gallery locations: <a href="https://www.spatial.nsw.gov.au/">NSW Spatial Services</a> (CC BY 4.0)',
   }).addTo(map);
   updateMap(true);
 }

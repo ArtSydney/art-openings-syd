@@ -75,19 +75,29 @@ def parse_address(address: str):
 def _nsw(where: str):
     r = requests.get(NSW_URL, params={
         "where": where, "outFields": "address,housenumber", "outSR": 4326,
-        "f": "json", "resultRecordCount": 500}, timeout=30)
+        "f": "json", "resultRecordCount": 2000}, timeout=120)
     r.raise_for_status()
     return r.json().get("features", [])
 
 
 def _covers(housenumber: str, n: int, suffix: str) -> bool:
-    m = re.match(r"^(\d+)([A-Z]?)(?:-(\d+)[A-Z]?)?$", (housenumber or "").upper())
+    # "2/113A" is unit 2 of 113A: the building number is what we match on
+    hn = (housenumber or "").upper().replace(" ", "").split("/")[-1]
+    m = re.match(r"^(\d+)([A-Z]?)(?:-(\d+)[A-Z]?)?$", hn)
     if not m:
         return False
     lo, sfx, hi = int(m.group(1)), m.group(2), m.group(3)
     if hi:
         return lo <= n <= int(hi)
     return lo == n and (sfx == suffix or not suffix)
+
+
+def _range_rank(housenumber: str, n: int):
+    nums = [int(x) for x in re.findall(r"\d+", (housenumber or "").split("/")[-1])]
+    if not nums:
+        return (2, 0)
+    lo, hi = nums[0], nums[-1]
+    return (0 if lo % 2 == n % 2 else 1, hi - lo)
 
 
 def nsw_lookup(address: str, suburb: str):
@@ -104,6 +114,9 @@ def nsw_lookup(address: str, suburb: str):
             # ranges ("89-97 CAMPBELL STREET") and lettered numbers
             feats = [f for f in _nsw(f"address LIKE '%{st} {sub}'")
                      if _covers(f["attributes"].get("housenumber"), n, suffix)]
+            # Same side of the street first ("84-90" covers 87 on paper, but
+            # 87 is across the road), then the narrowest range.
+            feats.sort(key=lambda f: _range_rank(f["attributes"].get("housenumber"), n))
     except Exception as e:
         print(f"[geocode] NSW lookup failed for '{address}, {suburb}': {e}")
         return None
@@ -125,14 +138,15 @@ def _nominatim(params):
 
 
 def _norm(s: str) -> str:
-    s = re.sub(r"[^a-z0-9 ]", "", (s or "").lower().replace("&", "and"))
-    return re.sub(r"\b(the|gallery|galleries|art|space)\b", " ", s).split().__str__()
+    s = (s or "").lower().replace("&", "and").replace("new south wales", "nsw")
+    s = re.sub(r"[^a-z0-9 ]", "", s)
+    return " ".join(re.sub(r"\b(the|gallery|galleries|art|space)\b", " ", s).split())
 
 
 def _similar(a: str, b: str) -> bool:
     a2, b2 = _norm(a), _norm(b)
     return difflib.SequenceMatcher(None, a2, b2).ratio() >= 0.75 or \
-        (len(a2) > 6 and (a2 in b2 or b2 in a2))
+        (min(len(a2), len(b2)) > 6 and (a2 in b2 or b2 in a2))
 
 
 def osm_by_name(name: str, suburb: str):
@@ -158,6 +172,38 @@ def osm_by_address(address: str, suburb: str):
     return None
 
 
+def osm_named_place(place: str, name: str):
+    """A named building the seed says the gallery is in, e.g. 'National Trust Centre'."""
+    for r in _nominatim({"q": place, "viewbox": SYDNEY_VIEWBOX, "bounded": 1}):
+        if _similar(r.get("name") or "", place):
+            return float(r["lat"]), float(r["lon"])
+    return None
+
+
+def street_suburbs(address: str, suburb: str):
+    """Suburbs the register may file this street under.
+
+    Galleries use their postal suburb ("Rushcutters Bay"); the register uses
+    the official one (73-75 McLachlan Avenue is in Darlinghurst). OpenStreetMap
+    knows which suburb a street actually runs through.
+    """
+    parsed = parse_address(address or "")
+    if not parsed:
+        return []
+    street = parsed[2]
+    out = []
+    for r in _nominatim({"q": f"{street.title()}, {suburb}, NSW" if suburb else f"{street.title()}, NSW",
+                         "viewbox": SYDNEY_VIEWBOX, "bounded": 1}):
+        if r.get("class") != "highway":
+            continue
+        a = r.get("address") or {}
+        for k in ("suburb", "city_district", "neighbourhood", "town", "village"):
+            v = a.get(k)
+            if v and v.lower() != (suburb or "").lower() and v not in out:
+                out.append(v)
+    return out
+
+
 def locate(gallery: dict):
     """(lat, lng, method) for a gallery, or (None, None, '') if it cannot be placed exactly.
 
@@ -165,8 +211,16 @@ def locate(gallery: dict):
     """
     address, suburb, name = gallery.get("address", ""), gallery.get("suburb", ""), gallery.get("name", "")
     hit = nsw_lookup(address, suburb)
+    if not hit and parse_address(address or ""):
+        for other in street_suburbs(address, suburb):
+            hit = nsw_lookup(address, other)
+            if hit:
+                break
     if hit:
         return hit[0], hit[1], "nsw-address"
+    hit = osm_named_place(gallery["osm_place"], name) if gallery.get("osm_place") else None
+    if hit:
+        return hit[0], hit[1], "osm-place"
     hit = osm_by_name(name, suburb) if name else None
     if hit:
         return hit[0], hit[1], "osm-place"
