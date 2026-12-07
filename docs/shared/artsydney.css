@@ -83,11 +83,33 @@ button,input,select{font:inherit; color:inherit}
 .as-nav a:hover{background:var(--surface-2)}
 .as-nav a[aria-current="page"]{background:var(--accent); color:var(--on-accent)}
 body[data-section="home"] .as-nav a[aria-current="page"]{background:var(--invert-bg); color:var(--invert-ink)}
-@media (max-width:640px){
-  .as-header-inner{padding-block:10px}
-  .as-nav{order:3; flex-basis:100%; flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none; margin-inline:-4px}
-  .as-nav::-webkit-scrollbar{display:none}
-  .as-nav a{flex:0 0 auto}
+.as-nav svg{display:none}
+
+/* Phones: the sections become a tab bar along the bottom, where a thumb
+   reaches, and the header shrinks to one row. theme.js adds the icons. */
+@media (max-width:760px){
+  :root{--tabbar-h:60px}
+  body{padding-bottom:calc(var(--tabbar-h) + env(safe-area-inset-bottom))}
+  .as-header-inner{padding-block:8px; gap:8px; flex-wrap:nowrap}
+  .as-brand{font-size:19px}
+  .as-nav{
+    position:fixed; z-index:45; left:0; right:0; bottom:0; flex:none;
+    display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:0;
+    height:calc(var(--tabbar-h) + env(safe-area-inset-bottom)); padding:0 4px env(safe-area-inset-bottom);
+    background:color-mix(in srgb, var(--surface) 94%, transparent);
+    -webkit-backdrop-filter:saturate(1.4) blur(14px); backdrop-filter:saturate(1.4) blur(14px);
+    border-top:1px solid var(--line);
+  }
+  .as-nav a{
+    flex-direction:column; justify-content:center; gap:3px; min-height:0; height:var(--tabbar-h); padding:0 2px;
+    border-radius:0; font-size:10.5px; font-weight:600; letter-spacing:.01em; color:var(--muted);
+    text-align:center; line-height:1.1; white-space:nowrap; -webkit-tap-highlight-color:transparent;
+  }
+  .as-nav svg{display:block; width:23px; height:23px; stroke:currentColor; fill:none; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round}
+  .as-nav a:hover{background:none}
+  .as-nav a[aria-current="page"],
+  body[data-section="home"] .as-nav a[aria-current="page"]{background:none; color:var(--accent)}
+  .as-nav a[aria-current="page"] svg{stroke-width:2.2}
 }
 
 /* ── colour scheme picker ───────────────────────────────────────────────── */
@@ -150,3 +172,12 @@ body[data-section="home"] .as-nav a[aria-current="page"]{background:var(--invert
 .as-footer .as-wrap{display:flex; flex-wrap:wrap; gap:8px 24px; padding-block:24px; font-size:13px; color:var(--muted)}
 
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto !important; transition:none !important}}
+
+/* Phones, continued: after the base rules above so these win. */
+@media (max-width:760px){
+  .as-theme-btn{height:38px; padding:0 12px; gap:0}
+  .as-theme-btn .as-theme-label{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0)}
+  .as-theme-menu{position:fixed; left:12px; right:12px; top:58px; width:auto}
+  .as-footer{margin-top:32px}
+  .as-footer .as-wrap{padding-block:18px}
+}
