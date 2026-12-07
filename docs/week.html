@@ -69,6 +69,28 @@
 .band .acts{display:flex; gap:10px; flex-wrap:wrap}
 .band .as-btn{background:var(--invert-ink); color:var(--invert-bg); border-color:var(--invert-ink)}
 .band .as-btn.ghost{background:transparent; color:var(--invert-ink)}
+@media (max-width:760px){
+  .page{padding-top:18px}
+  .hero{gap:16px}
+  .hero h1{font-size:30px; letter-spacing:-.025em}
+  .hero .as-eyebrow{margin-bottom:6px}
+  .stats{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; width:100%}
+  .stat{min-width:0; padding:10px 12px}
+  .stat b{font-size:24px}
+  .stat span{font-size:11.5px; line-height:1.25; display:block}
+  .cols{margin-top:24px; gap:14px}
+  .col-head{padding:14px 16px}
+  .col-head h2{font-size:18px}
+  .col ul{padding:2px 16px 6px}
+  .col li{padding:10px 0}
+  .col-foot{padding:12px 16px}
+  .section{margin-top:40px}
+  .section-head h2{font-size:22px}
+  .majors{grid-auto-flow:column; grid-auto-columns:72%; grid-template-columns:none; overflow-x:auto; gap:12px;
+    margin-inline:calc(-1 * var(--pad)); padding:0 var(--pad) 6px; scroll-snap-type:x proximity; scrollbar-width:none}
+  .major{scroll-snap-align:start}
+  .major-tile .big{font-size:20px}
+}
 </style>
 </head>
 <body data-section="home">

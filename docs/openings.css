@@ -14,7 +14,12 @@
 .strip-when.soon{color:var(--accent)}
 .strip-title{font-weight:600; margin-top:4px; line-height:1.3}
 .strip-where{font-size:13px; color:var(--muted); margin-top:2px}
-@media (max-width:640px){ .strip{flex-direction:column; gap:8px} .strip-label{width:auto} }
+@media (max-width:760px){
+  .strip{flex-direction:column; gap:8px; margin-top:16px}
+  .strip-label{width:auto}
+  .strip-row{margin:0 calc(-1 * var(--pad)); padding:0 var(--pad) 4px; scroll-padding-inline:var(--pad)}
+  .strip-item{flex-basis:76%; padding:12px 14px}
+}
 
 /* list + map */
 .layout{margin-top:12px; display:grid; grid-template-columns:minmax(0,1fr); gap:32px; align-items:start}
@@ -26,7 +31,7 @@
 }
 body.show-map .map-col{display:block}
 body.show-map .list-col{display:none}
-.map-card{overflow:hidden}
+.map-card{overflow:hidden; isolation:isolate}   /* keeps Leaflet's panes under the tab bar */
 .map{height:min(70vh,620px); background:var(--surface-2)}
 body.show-map .map{height:70vh}
 .map-foot{display:flex; align-items:center; gap:12px; padding:12px 16px; border-top:1px solid var(--line); font-size:13px; color:var(--muted)}
@@ -85,3 +90,23 @@ body.show-map .map{height:70vh}
 .venue-item:hover{background:var(--surface-2)}
 .venue-item[aria-pressed="true"]{background:var(--invert-bg); color:var(--invert-ink)}
 .venue-item .n{color:var(--muted); font-size:12px}
+
+@media (max-width:760px){
+  .layout{margin-top:6px}
+  .area{margin-bottom:28px}
+  .area-head{margin-bottom:10px; position:sticky; top:59px; z-index:5; background:var(--bg); padding:8px 0; margin-inline:calc(-1 * var(--pad)); padding-inline:var(--pad)}
+  .area-head h2{font-size:19px}
+  .grid{gap:10px}
+  .ex{padding:14px 16px; gap:4px}
+  .ex h3{font-size:16px}
+  .ex-where,.ex-dates{font-size:13px}
+  .ex-actions{padding-top:8px; gap:6px}
+  .ex-actions .as-btn{min-height:36px; padding:0 12px; font-size:13px; font-weight:500}
+  /* Map view: the map fills the screen between the toolbar and the tab bar */
+  body.show-map .page-head, body.show-map .strip, body.show-map .subscribe,
+  body.show-map .result-count, body.show-map .as-footer{display:none !important}
+  body.show-map .map-card{margin:0 calc(-1 * var(--pad)); border-radius:0; border-inline:0}
+  body.show-map .map{height:calc(100dvh - 200px - var(--tabbar-h, 60px))}
+  body.show-map .page{padding-bottom:0}
+  .map-foot{padding:10px 16px 76px}
+}
