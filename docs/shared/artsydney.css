@@ -1,0 +1,152 @@
+/* ArtSydney shared kit: colour schemes, type, header, and the small set of
+   components every ArtSydney site uses. Served from
+   artsydney.github.io/art-openings-syd/shared/ and linked by all three sites,
+   which share one origin, so a scheme picked on one site follows to the others.
+
+   A scheme is a set of custom properties on <html data-theme="...">. Each
+   section (exhibitions, open calls, theatre) has its own accent; a page says
+   which section it is with <body data-section="...">, and components use
+   --accent so they pick the right one up. Every text colour below passes
+   WCAG AA (4.5:1) on the backgrounds it is used on. */
+
+:root,
+:root[data-theme="paper"]{
+  color-scheme: light;
+  --bg:#F5F3EE; --surface:#FFFFFF; --surface-2:#EFEBE3;
+  --ink:#17171B; --muted:#5B5850; --line:#E4DFD5; --line-strong:#CFC9BD;
+  --exhibitions:#C2410C; --calls:#2F55C9; --theatre:#0F766E;
+  --on-accent:#FFFFFF; --invert-bg:#17171B; --invert-ink:#F5F3EE;
+  --water:#CFDDE3; --shadow:0 1px 2px rgba(23,23,27,.05), 0 6px 20px rgba(23,23,27,.06);
+}
+:root[data-theme="gallery"]{
+  color-scheme: light;
+  --bg:#FFFFFF; --surface:#FFFFFF; --surface-2:#F2F2F2;
+  --ink:#000000; --muted:#3D3D3D; --line:#1A1A1A; --line-strong:#000000;
+  --exhibitions:#B3261E; --calls:#1D4ED8; --theatre:#046C5E;
+  --on-accent:#FFFFFF; --invert-bg:#000000; --invert-ink:#FFFFFF;
+  --water:#E3E3E3; --shadow:none;
+}
+:root[data-theme="night"]{
+  color-scheme: dark;
+  --bg:#121214; --surface:#1C1C20; --surface-2:#26262B;
+  --ink:#EDEBE6; --muted:#A8A49A; --line:#2E2E34; --line-strong:#45454D;
+  --exhibitions:#FB8A5C; --calls:#93ABFF; --theatre:#4FD1C1;
+  --on-accent:#121214; --invert-bg:#EDEBE6; --invert-ink:#121214;
+  --water:#1F2B33; --shadow:none;
+}
+:root[data-theme="harbour"]{
+  color-scheme: dark;
+  --bg:#0D1B26; --surface:#132634; --surface-2:#1A3142;
+  --ink:#E8EEF2; --muted:#9FB2C0; --line:#22394A; --line-strong:#33506A;
+  --exhibitions:#FFA37A; --calls:#A9BEFF; --theatre:#5FE0CF;
+  --on-accent:#0D1B26; --invert-bg:#E8EEF2; --invert-ink:#0D1B26;
+  --water:#0A2A3D; --shadow:none;
+}
+
+:root{
+  --font-display:'Space Grotesk', system-ui, sans-serif;
+  --font-body:'Inter', system-ui, sans-serif;
+  --radius:16px; --radius-sm:10px; --tap:44px;
+  --accent:var(--exhibitions);
+}
+body[data-section="calls"]{--accent:var(--calls)}
+body[data-section="theatre"]{--accent:var(--theatre)}
+body[data-section="home"]{--accent:var(--ink)}
+body{--accent-soft:color-mix(in srgb, var(--accent) 14%, var(--surface))}
+
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none !important}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:var(--font-body); font-size:16px; line-height:1.5;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3{font-family:var(--font-display); font-weight:600; letter-spacing:-.02em; margin:0}
+p{margin:0}
+a{color:inherit}
+button,input,select{font:inherit; color:inherit}
+:focus-visible{outline:2px solid var(--accent); outline-offset:2px; border-radius:6px}
+.as-wrap{max-width:1280px; margin-inline:auto; padding-inline:clamp(16px,4vw,32px)}
+.as-visually-hidden{position:absolute !important; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap}
+
+/* ── header ─────────────────────────────────────────────────────────────── */
+.as-header{border-bottom:1px solid var(--line); background:var(--bg); position:relative; z-index:30}
+.as-header-inner{display:flex; align-items:center; gap:12px 28px; flex-wrap:wrap; padding-block:14px}
+.as-brand{font-family:var(--font-display); font-weight:700; font-size:22px; letter-spacing:-.02em; text-decoration:none; white-space:nowrap}
+.as-brand span{color:var(--exhibitions)}
+.as-nav{display:flex; gap:4px; flex-wrap:wrap; flex:1}
+.as-nav a{
+  display:inline-flex; align-items:center; min-height:40px; padding:0 14px; border-radius:999px;
+  font-size:14px; font-weight:500; text-decoration:none; color:var(--ink);
+}
+.as-nav a:hover{background:var(--surface-2)}
+.as-nav a[aria-current="page"]{background:var(--accent); color:var(--on-accent)}
+body[data-section="home"] .as-nav a[aria-current="page"]{background:var(--invert-bg); color:var(--invert-ink)}
+@media (max-width:640px){
+  .as-header-inner{padding-block:10px}
+  .as-nav{order:3; flex-basis:100%; flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none; margin-inline:-4px}
+  .as-nav::-webkit-scrollbar{display:none}
+  .as-nav a{flex:0 0 auto}
+}
+
+/* ── colour scheme picker ───────────────────────────────────────────────── */
+.as-theme{position:relative; margin-left:auto}
+.as-theme-btn{
+  display:inline-flex; align-items:center; gap:8px; height:var(--tap); padding:0 14px;
+  border-radius:999px; border:1px solid var(--line-strong); background:var(--surface);
+  font-size:14px; font-weight:500; cursor:pointer;
+}
+.as-theme-dots{display:inline-flex}
+.as-theme-dots i{width:12px; height:12px; border-radius:50%; border:1.5px solid var(--surface); margin-left:-4px}
+.as-theme-dots i:first-child{margin-left:0}
+.as-theme-menu{
+  position:absolute; right:0; top:calc(100% + 8px); width:260px; padding:8px;
+  background:var(--surface); border:1px solid var(--line-strong); border-radius:var(--radius);
+  box-shadow:0 12px 40px rgba(0,0,0,.18); z-index:40;
+}
+.as-theme-menu p{font-size:12px; font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); padding:8px 10px 6px}
+.as-theme-opt{
+  display:flex; align-items:center; gap:12px; width:100%; min-height:var(--tap); padding:6px 10px;
+  border:0; background:none; border-radius:var(--radius-sm); cursor:pointer; text-align:left; font-size:15px;
+}
+.as-theme-opt:hover{background:var(--surface-2)}
+.as-theme-opt[aria-checked="true"]{background:var(--surface-2); font-weight:600}
+.as-theme-opt .sw{display:inline-flex; width:44px; height:24px; border-radius:6px; overflow:hidden; border:1px solid var(--line-strong); flex:0 0 auto}
+.as-theme-opt .sw i{flex:1}
+.as-theme-opt small{display:block; font-size:12px; font-weight:400; color:var(--muted)}
+
+/* ── shared components ─────────────────────────────────────────────────── */
+.as-chip{
+  display:inline-flex; align-items:center; gap:6px; min-height:40px; padding:0 14px; border-radius:999px;
+  border:1px solid var(--line-strong); background:var(--surface); font-size:14px; cursor:pointer; white-space:nowrap;
+}
+.as-chip .n{font-size:12px; color:var(--muted)}
+.as-chip[aria-pressed="true"]{background:var(--invert-bg); color:var(--invert-ink); border-color:var(--invert-bg)}
+.as-chip[aria-pressed="true"] .n{color:inherit; opacity:.75}
+.as-chip.part{border-color:var(--ink); border-style:dashed}
+
+.as-btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:var(--tap); padding:0 18px;
+  border-radius:999px; border:1px solid var(--line-strong); background:var(--surface);
+  font-size:14px; font-weight:600; text-decoration:none; cursor:pointer; white-space:nowrap;
+}
+.as-btn.primary{background:var(--accent); color:var(--on-accent); border-color:var(--accent)}
+.as-btn.small{min-height:36px; padding:0 12px; font-size:13px; font-weight:500}
+
+.as-card{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow)}
+.as-tag{display:inline-flex; align-items:center; font-size:12px; font-weight:600; padding:3px 8px; border-radius:6px; background:var(--surface-2); color:var(--ink)}
+.as-tag.accent{background:var(--accent-soft); color:var(--ink)}
+.as-eyebrow{font-size:12px; font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:var(--muted)}
+.as-accent-text{color:var(--accent); font-weight:600}
+
+.as-input{
+  height:var(--tap); border-radius:999px; border:1px solid var(--line-strong); background:var(--surface);
+  padding:0 16px; font-size:15px; width:100%;
+}
+.as-input::placeholder{color:var(--muted)}
+
+.as-footer{border-top:1px solid var(--line); margin-top:64px}
+.as-footer .as-wrap{display:flex; flex-wrap:wrap; gap:8px 24px; padding-block:24px; font-size:13px; color:var(--muted)}
+
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto !important; transition:none !important}}

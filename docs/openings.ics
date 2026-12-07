@@ -1,0 +1,1196 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ArtSydney//Opening nights//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sydney art opening nights
+X-WR-CALDESC:Exhibition openings at Sydney galleries\, from ArtSydney
+X-WR-TIMEZONE:Australia/Sydney
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:d7e4e1e591b5a506@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261010
+SUMMARY:Opening: Group Show: Landscapes Reimagined at CBD Gallery
+DESCRIPTION:Group Show\nOn until 2026-11-08\nhttps://www.instagram.com/p/D
+ PiJJwQkltc/
+LOCATION:CBD Gallery\, Sydney
+URL:https://www.instagram.com/p/DPiJJwQkltc/
+END:VEVENT
+BEGIN:VEVENT
+UID:d6e5df8a6b90c287@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261009T180000
+DTEND;TZID=Australia/Sydney:20261009T200000
+SUMMARY:Opening: Andy Ewing | Kirthana Selvaraj at 4A Centre for Contempor
+ ary Asian Art
+DESCRIPTION:On until 2026-12-13\nhttps://www.instagram.com/p/DeLGMVmktWH/
+LOCATION:4A Centre for Contemporary Asian Art\, Haymarket
+URL:https://www.instagram.com/p/DeLGMVmktWH/
+END:VEVENT
+BEGIN:VEVENT
+UID:00985f6bf0f035cf@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261009T180000
+DTEND;TZID=Australia/Sydney:20261009T200000
+SUMMARY:Opening: Renée Estée: One for Sorrow\, Two for Joy at COMA
+DESCRIPTION:Renée Estée\nOn until 2026-11-14\nhttps://www.instagram.com/
+ p/DeLGMVmktWH/
+LOCATION:COMA\, Marrickville
+URL:https://www.instagram.com/p/DeLGMVmktWH/
+END:VEVENT
+BEGIN:VEVENT
+UID:ae839935e31a5d39@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261009T180000
+DTEND;TZID=Australia/Sydney:20261009T200000
+SUMMARY:Opening: Jemima Lucas at Passage Gallery
+DESCRIPTION:On until 2026-12-18\nhttps://www.instagram.com/p/DeLGMVmktWH/
+LOCATION:Passage Gallery\, Haymarket
+URL:https://www.instagram.com/p/DeLGMVmktWH/
+END:VEVENT
+BEGIN:VEVENT
+UID:191b12a349d57ef8@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:Opening: Kyra Henley: Lost at Nasha
+DESCRIPTION:Kyra Henley\nOn until 2026-10-26\nhttps://www.instagram.com/p/
+ DPiJJwQkltc/
+LOCATION:Nasha\, Haymarket
+URL:https://www.instagram.com/p/DPiJJwQkltc/
+END:VEVENT
+BEGIN:VEVENT
+UID:f0abcc1b7167656f@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:Opening: MAKE Award 2025 at Australian Design Centre
+DESCRIPTION:On until 2026-11-19\nhttps://www.instagram.com/p/DPiJJwQkltc/
+LOCATION:Australian Design Centre\, Darlingurst
+URL:https://www.instagram.com/p/DPiJJwQkltc/
+END:VEVENT
+BEGIN:VEVENT
+UID:92caee4522c3b1cd@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261010T160000
+DTEND;TZID=Australia/Sydney:20261010T180000
+SUMMARY:Opening: Jelena Telecki: Kaput at 1301SW
+DESCRIPTION:Jelena Telecki\nOn until 2026-11-14\nhttps://www.instagram.com
+ /p/DeLGMVmktWH/
+LOCATION:1301SW\, Alexandria
+URL:https://www.instagram.com/p/DeLGMVmktWH/
+END:VEVENT
+BEGIN:VEVENT
+UID:0635cd0590b5fa5d@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261010T140000
+DTEND;TZID=Australia/Sydney:20261010T160000
+SUMMARY:Opening: West Papua is not an empty land at Cross Art Projects
+DESCRIPTION:On until 2026-11-07\nhttps://www.instagram.com/p/DeLGMVmktWH/
+LOCATION:Cross Art Projects\, Potts Point
+URL:https://www.instagram.com/p/DeLGMVmktWH/
+END:VEVENT
+BEGIN:VEVENT
+UID:d74402d42901f462@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261010T150000
+DTEND;TZID=Australia/Sydney:20261010T170000
+SUMMARY:Opening: Julien Playoust at Scieppan Gallery
+DESCRIPTION:On until 2026-11-10\nhttps://www.instagram.com/p/DeLGMVmktWH/
+LOCATION:Scieppan Gallery\, Darlinghurst
+URL:https://www.instagram.com/p/DeLGMVmktWH/
+END:VEVENT
+BEGIN:VEVENT
+UID:13270d30b9cf8522@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:Opening: Group Show: Am A.|. Human Yet? at Central Space
+DESCRIPTION:Group Show\nhttps://www.instagram.com/p/DPiJJwQkltc/
+LOCATION:Central Space\, Surry Hills
+URL:https://www.instagram.com/p/DPiJJwQkltc/
+END:VEVENT
+BEGIN:VEVENT
+UID:991679a633e49b63@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:Opening: Tim Buckovic at 1301SW
+DESCRIPTION:On until 2026-11-15\nhttps://www.instagram.com/p/DPiJJwQkltc/
+LOCATION:1301SW\, Alexandria
+URL:https://www.instagram.com/p/DPiJJwQkltc/
+END:VEVENT
+BEGIN:VEVENT
+UID:ce0dd437878f681e@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:Opening: Hugo Blomley: Wall Works at Mega
+DESCRIPTION:Hugo Blomley\nOn until 2026-11-08\nhttps://www.instagram.com/p
+ /DPiJJwQkltc/
+LOCATION:Mega\, Redfern
+URL:https://www.instagram.com/p/DPiJJwQkltc/
+END:VEVENT
+BEGIN:VEVENT
+UID:82ef01215c80a31b@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:Opening: Group Show: Way to Go at Minerva
+DESCRIPTION:Group Show\nOn until 2026-11-08\nhttps://www.instagram.com/p/D
+ PiJJwQkltc/
+LOCATION:Minerva\, Redfern
+URL:https://www.instagram.com/p/DPiJJwQkltc/
+END:VEVENT
+BEGIN:VEVENT
+UID:30966545ca30edab@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261013
+SUMMARY:Opening: Christine Druitt Preston: Ephemeral Beauty at Artsite Con
+ temporary
+DESCRIPTION:Christine Druitt Preston\nOn until 2026-11-02\nhttps://www.ins
+ tagram.com/p/DPiJJwQkltc/
+LOCATION:Artsite Contemporary\, Camperdown
+URL:https://www.instagram.com/p/DPiJJwQkltc/
+END:VEVENT
+BEGIN:VEVENT
+UID:a7e3563a3cfd6bf9@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261014T170000
+DTEND;TZID=Australia/Sydney:20261014T210000
+SUMMARY:Opening: GRIT at Goodspace
+DESCRIPTION:https://www.instagram.com/p/DedP5vBkkUB/
+LOCATION:Goodspace\, Chippendale
+URL:https://www.instagram.com/p/DedP5vBkkUB/
+END:VEVENT
+BEGIN:VEVENT
+UID:5c8421ea96487330@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261014T180000
+DTEND;TZID=Australia/Sydney:20261014T200000
+SUMMARY:Opening: Fiona Barrett-Clark: Where the Light Rests at Saint Cloch
+ e
+DESCRIPTION:Fiona Barrett-Clark\nOn until 2026-10-25\nhttps://www.instagra
+ m.com/p/DedP5vBkkUB/
+LOCATION:Saint Cloche\, Paddington
+URL:https://www.instagram.com/p/DedP5vBkkUB/
+END:VEVENT
+BEGIN:VEVENT
+UID:02e70501d3e94186@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261015T180000
+DTEND;TZID=Australia/Sydney:20261015T200000
+SUMMARY:Opening: Philjames | Yoshio Honjo at Nanda/Hobbs
+DESCRIPTION:On until 2026-10-31\nhttps://www.instagram.com/p/DedP5vBkkUB/
+LOCATION:Nanda/Hobbs\, Chippendale
+URL:https://www.instagram.com/p/DedP5vBkkUB/
+END:VEVENT
+BEGIN:VEVENT
+UID:4fd8a0d00eaf03d1@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:Opening: Emily Ferretti: Night and Day at Chalk Horse
+DESCRIPTION:Emily Ferretti\nOn until 2026-11-16\nhttps://www.instagram.com
+ /p/DP0NteckugE/
+LOCATION:Chalk Horse\, Darlinghurst
+URL:https://www.instagram.com/p/DP0NteckugE/
+END:VEVENT
+BEGIN:VEVENT
+UID:d9f47823c696a844@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:Opening: Phill Stallard: Road Trip at Wentworth Galleries
+DESCRIPTION:Phill Stallard\nOn until 2026-10-26\nhttps://www.instagram.com
+ /p/DP0NteckugE/
+LOCATION:Wentworth Galleries\, Sydney
+URL:https://www.instagram.com/p/DP0NteckugE/
+END:VEVENT
+BEGIN:VEVENT
+UID:299c0daee638d2b4@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:Opening: Danie Mellor: Dirran sd at Cassandra Bird
+DESCRIPTION:Danie Mellor\nhttps://www.instagram.com/p/DP0NteckugE/
+LOCATION:Cassandra Bird\, Potts Point
+URL:https://www.instagram.com/p/DP0NteckugE/
+END:VEVENT
+BEGIN:VEVENT
+UID:b612aae3c1f136b0@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:Opening: Group Show: Code Duello at DRAW Space
+DESCRIPTION:Group Show\nOn until 2026-11-09\nhttps://www.instagram.com/p/D
+ P0NteckugE/
+LOCATION:DRAW Space\, Newtown
+URL:https://www.instagram.com/p/DP0NteckugE/
+END:VEVENT
+BEGIN:VEVENT
+UID:45af8559d3ca2841@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:Opening: Dianne Gall | Matt Coyle at Nanda/Hobbs
+DESCRIPTION:On until 2026-11-01\nhttps://www.instagram.com/p/DP0NteckugE/
+LOCATION:Nanda/Hobbs\, Chippendale
+URL:https://www.instagram.com/p/DP0NteckugE/
+END:VEVENT
+BEGIN:VEVENT
+UID:22012ddd0034e0c2@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:Opening: Charlotte Thodey: Cleaner at Tiliqua Tiliqua
+DESCRIPTION:Charlotte Thodey\nOn until 2026-10-19\nhttps://www.instagram.c
+ om/p/DP0NteckugE/
+LOCATION:Tiliqua Tiliqua\, Enmore
+URL:https://www.instagram.com/p/DP0NteckugE/
+END:VEVENT
+BEGIN:VEVENT
+UID:e1420b32a5da5785@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261016T180000
+DTEND;TZID=Australia/Sydney:20261016T200000
+SUMMARY:Opening: Kevin White | Sergei Shatrov at Gallery LNL
+DESCRIPTION:On until 2026-11-14\nhttps://www.instagram.com/p/DedP5vBkkUB/
+LOCATION:Gallery LNL\, Newtown
+URL:https://www.instagram.com/p/DedP5vBkkUB/
+END:VEVENT
+BEGIN:VEVENT
+UID:f981675036efd605@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261016T180000
+DTEND;TZID=Australia/Sydney:20261016T200000
+SUMMARY:Opening: The Shape We Take at Night at China Heights Gallery
+DESCRIPTION:On until 2026-11-07\nhttps://www.instagram.com/p/DedP5vBkkUB/
+LOCATION:China Heights Gallery\, Surry Hills
+URL:https://www.instagram.com/p/DedP5vBkkUB/
+END:VEVENT
+BEGIN:VEVENT
+UID:29fcb2a5cbd61009@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:Opening: Sarah Contos: Vertical Hold at Station
+DESCRIPTION:Sarah Contos\nOn until 2026-11-15\nhttps://www.instagram.com/p
+ /DP0NteckugE/
+LOCATION:Station\, Surry Hills
+URL:https://www.instagram.com/p/DP0NteckugE/
+END:VEVENT
+BEGIN:VEVENT
+UID:770ab852f7cfac5a@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261017T160000
+DTEND;TZID=Australia/Sydney:20261017T180000
+SUMMARY:Opening: Allie Jonscher: Touching Grass at 1301SW
+DESCRIPTION:Allie Jonscher\nOn until 2026-11-14\nhttps://www.instagram.com
+ /p/DedP5vBkkUB/
+LOCATION:1301SW\, Alexandria
+URL:https://www.instagram.com/p/DedP5vBkkUB/
+END:VEVENT
+BEGIN:VEVENT
+UID:652b902b176e9a6b@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261017T160000
+DTEND;TZID=Australia/Sydney:20261017T180000
+SUMMARY:Opening: John Davis: 1970s & 1980s at SydneySydney
+DESCRIPTION:John Davis\nOn until 2026-11-21\nhttps://www.instagram.com/p/D
+ edP5vBkkUB/
+LOCATION:SydneySydney\, Potts Point
+URL:https://www.instagram.com/p/DedP5vBkkUB/
+END:VEVENT
+BEGIN:VEVENT
+UID:3eddbd9e5afa7fb5@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:Opening: Mika Utzon Popov: Made at Olsen Annexe
+DESCRIPTION:Mika Utzon Popov\nOn until 2026-11-08\nhttps://www.instagram.c
+ om/p/DP0NteckugE/
+LOCATION:Olsen Annexe\, Woollahra
+URL:https://www.instagram.com/p/DP0NteckugE/
+END:VEVENT
+BEGIN:VEVENT
+UID:b7ee868a0522920c@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:Opening: Group Show: ClayCrayonConcrete at The Shop Gallery
+DESCRIPTION:Group Show\nOn until 2026-10-22\nhttps://www.instagram.com/p/D
+ P0NteckugE/
+LOCATION:The Shop Gallery\, Glebe
+URL:https://www.instagram.com/p/DP0NteckugE/
+END:VEVENT
+BEGIN:VEVENT
+UID:5203191f2f586561@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:Opening: Dani Marti: Vermell Furids at Dominik Mersch Gallery
+DESCRIPTION:Dani Marti\nOn until 2026-11-15\nhttps://www.instagram.com/p/D
+ P0NteckugE/
+LOCATION:Dominik Mersch Gallery\, Rushcutters Bay
+URL:https://www.instagram.com/p/DP0NteckugE/
+END:VEVENT
+BEGIN:VEVENT
+UID:68e4767c6a8d10dd@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261021T173000
+DTEND;TZID=Australia/Sydney:20261021T200000
+SUMMARY:Opening: Melissa Boughey | Katarina Wells at Curatorial+Co.
+DESCRIPTION:On until 2026-11-07\nhttps://www.instagram.com/p/DevKdLmEvuh/
+LOCATION:Curatorial+Co.\, Woolloomooloo
+URL:https://www.instagram.com/p/DevKdLmEvuh/
+END:VEVENT
+BEGIN:VEVENT
+UID:ac3cbd1c36e635fc@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+SUMMARY:Opening: Hal Witney | Christina Zimpell at Olsen Gallery
+DESCRIPTION:On until 2026-11-15\nhttps://www.instagram.com/p/DQGKHrSD0gs/
+LOCATION:Olsen Gallery\, Woollahra
+URL:https://www.instagram.com/p/DQGKHrSD0gs/
+END:VEVENT
+BEGIN:VEVENT
+UID:d1a176d6fb10618c@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+SUMMARY:Opening: Charne Eade: Thread Through Nature at Scratch Art Space
+DESCRIPTION:Charne Eade\nOn until 2026-11-02\nhttps://www.instagram.com/p/
+ DQGKHrSD0gs/
+LOCATION:Scratch Art Space\, Marrickville
+URL:https://www.instagram.com/p/DQGKHrSD0gs/
+END:VEVENT
+BEGIN:VEVENT
+UID:6ef16994de320ae3@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261022T180000
+DTEND;TZID=Australia/Sydney:20261022T200000
+SUMMARY:Opening: Michael Simms: Soma at Eloise Cato Gallery
+DESCRIPTION:Michael Simms\nhttps://www.instagram.com/p/DevKdLmEvuh/
+LOCATION:Eloise Cato Gallery\, Surry Hills
+URL:https://www.instagram.com/p/DevKdLmEvuh/
+END:VEVENT
+BEGIN:VEVENT
+UID:e1f8ab991e813808@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261022T170000
+DTEND;TZID=Australia/Sydney:20261022T200000
+SUMMARY:Opening: Yenny Phan: Why | Love My Garden at M2 Gallery
+DESCRIPTION:Yenny Phan\nOn until 2026-10-27\nhttps://www.instagram.com/p/D
+ evKdLmEvuh/
+LOCATION:M2 Gallery\, Surry Hills
+URL:https://www.instagram.com/p/DevKdLmEvuh/
+END:VEVENT
+BEGIN:VEVENT
+UID:c4dba81647bdd419@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261022T180000
+DTEND;TZID=Australia/Sydney:20261022T200000
+SUMMARY:Opening: Chrystal Rimmer: Upwelling at Stanley Street Gallery
+DESCRIPTION:Chrystal Rimmer\nOn until 2026-11-14\nhttps://www.instagram.co
+ m/p/DevKdLmEvuh/
+LOCATION:Stanley Street Gallery\, Darlinghurst
+URL:https://www.instagram.com/p/DevKdLmEvuh/
+END:VEVENT
+BEGIN:VEVENT
+UID:ff67d2a210daa172@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261022T180000
+DTEND;TZID=Australia/Sydney:20261022T200000
+SUMMARY:Opening: Michael Lindeman | Sydney Ball at Sullivan+Strumpf
+DESCRIPTION:On until 2026-11-14\nhttps://www.instagram.com/p/DevKdLmEvuh/
+LOCATION:Sullivan+Strumpf\, Zetland
+URL:https://www.instagram.com/p/DevKdLmEvuh/
+END:VEVENT
+BEGIN:VEVENT
+UID:7f189e9d4f13768a@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:Opening: Group Show: Additional Assests at M2 Gallery
+DESCRIPTION:Group Show\nOn until 2026-10-26\nhttps://www.instagram.com/p/D
+ QGKHrSD0gs/
+LOCATION:M2 Gallery\, Surry Hills
+URL:https://www.instagram.com/p/DQGKHrSD0gs/
+END:VEVENT
+BEGIN:VEVENT
+UID:1c5266455cb3b667@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:Opening: Patricia Piccinini: From So Simple a Beginning 1 @& at Ro
+ slyn Oxley9 Gallery
+DESCRIPTION:Patricia Piccinini\nOn until 2026-11-15\nhttps://www.instagram
+ .com/p/DQGKHrSD0gs/
+LOCATION:Roslyn Oxley9 Gallery\, Paddington
+URL:https://www.instagram.com/p/DQGKHrSD0gs/
+END:VEVENT
+BEGIN:VEVENT
+UID:dee008ea2e903737@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261023T180000
+DTEND;TZID=Australia/Sydney:20261023T200000
+SUMMARY:Opening: Kyle Hoffmann: Lucky at 8 Wall Gallery
+DESCRIPTION:Kyle Hoffmann\nOn until 2026-11-22\nhttps://www.instagram.com/
+ p/DevKdLmEvuh/
+LOCATION:8 Wall Gallery\, Paddington
+URL:https://www.instagram.com/p/DevKdLmEvuh/
+END:VEVENT
+BEGIN:VEVENT
+UID:775f1fd3cb8f3490@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261023T170000
+DTEND;TZID=Australia/Sydney:20261023T190000
+SUMMARY:Opening: Tom Polo | Linda Marrinon at Roslyn Oxley9 Gallery
+DESCRIPTION:On until 2026-11-21\nhttps://www.instagram.com/p/DevKdLmEvuh/
+LOCATION:Roslyn Oxley9 Gallery\, Paddington
+URL:https://www.instagram.com/p/DevKdLmEvuh/
+END:VEVENT
+BEGIN:VEVENT
+UID:a40809045f1061a7@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261024T150000
+DTEND;TZID=Australia/Sydney:20261024T170000
+SUMMARY:Opening: Peter Godwin | Lea Ferris at Defiance Gallery
+DESCRIPTION:On until 2026-11-14\nhttps://www.instagram.com/p/DevKdLmEvuh/
+LOCATION:Defiance Gallery\, Paddington
+URL:https://www.instagram.com/p/DevKdLmEvuh/
+END:VEVENT
+BEGIN:VEVENT
+UID:586c6b7214e3d4a4@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:Opening: Adriane Strampp: The Architechture of Light at King Stree
+ t Gallery on William
+DESCRIPTION:Adriane Strampp\nOn until 2026-11-15\nhttps://www.instagram.co
+ m/p/DQGKHrSD0gs/
+LOCATION:King Street Gallery on William\, Darlinghurst
+URL:https://www.instagram.com/p/DQGKHrSD0gs/
+END:VEVENT
+BEGIN:VEVENT
+UID:9438bd364adb3d40@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:Opening: Chen Gelin: | Turned a Line Into a Beam of Light at Redba
+ se
+DESCRIPTION:Chen Gelin\nOn until 2026-11-29\nhttps://www.instagram.com/p/D
+ QGKHrSD0gs/
+LOCATION:Redbase\, Chippendale
+URL:https://www.instagram.com/p/DQGKHrSD0gs/
+END:VEVENT
+BEGIN:VEVENT
+UID:63dca00464b7cad0@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:Opening: Nazgol Rabiei: The Discovery at Local Edition
+DESCRIPTION:Nazgol Rabiei\nOn until 2026-11-12\nhttps://www.instagram.com/
+ p/DQGKHrSD0gs/
+LOCATION:Local Edition\, Glebe
+URL:https://www.instagram.com/p/DQGKHrSD0gs/
+END:VEVENT
+BEGIN:VEVENT
+UID:9c1dc1b16b7e349c@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261028T180000
+DTEND;TZID=Australia/Sydney:20261028T200000
+SUMMARY:Opening: Euan Macleod: In Darkness Let Me Dwell at King Street Gal
+ lery on William
+DESCRIPTION:Euan Macleod\nOn until 2026-11-21\nhttps://www.instagram.com/p
+ /De_Zx9qkrXL/
+LOCATION:King Street Gallery on William\, Darlinghurst
+URL:https://www.instagram.com/p/De_Zx9qkrXL/
+END:VEVENT
+BEGIN:VEVENT
+UID:cc5c2e7df58622ac@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261028T170000
+DTEND;TZID=Australia/Sydney:20261028T190000
+SUMMARY:Opening: Robert Fielding: Underbelly at N.Smith Gallery
+DESCRIPTION:Robert Fielding\nOn until 2026-11-14\nhttps://www.instagram.co
+ m/p/De_Zx9qkrXL/
+LOCATION:N.Smith Gallery\, Surry Hills
+URL:https://www.instagram.com/p/De_Zx9qkrXL/
+END:VEVENT
+BEGIN:VEVENT
+UID:4fdb3fc07c4eabdf@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261028T180000
+DTEND;TZID=Australia/Sydney:20261028T200000
+SUMMARY:Opening: Tracey Deep: Earth Song at Saint Cloche
+DESCRIPTION:Tracey Deep\nOn until 2026-11-15\nhttps://www.instagram.com/p/
+ De_Zx9qkrXL/
+LOCATION:Saint Cloche\, Paddington
+URL:https://www.instagram.com/p/De_Zx9qkrXL/
+END:VEVENT
+BEGIN:VEVENT
+UID:3df71bddbe041dcb@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261030T180000
+DTEND;TZID=Australia/Sydney:20261030T200000
+SUMMARY:Opening: Jade Townsend: Roots & Wings at Nasha
+DESCRIPTION:Jade Townsend\nOn until 2026-11-29\nhttps://www.instagram.com/
+ p/De_Zx9qkrXL/
+LOCATION:Nasha\, Haymarket
+URL:https://www.instagram.com/p/De_Zx9qkrXL/
+END:VEVENT
+BEGIN:VEVENT
+UID:61a3549288191afd@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:Opening: James Little: Drink Bleach at Nasha
+DESCRIPTION:James Little\nOn until 2026-11-16\nhttps://www.instagram.com/p
+ /DQYIvFREhxg/
+LOCATION:Nasha\, Haymarket
+URL:https://www.instagram.com/p/DQYIvFREhxg/
+END:VEVENT
+BEGIN:VEVENT
+UID:c1175cad32214a11@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:Opening: Open Studio Weekend at Lennox Street Studios
+DESCRIPTION:On until 2026-11-02\nhttps://www.instagram.com/p/DQYIvFREhxg/
+LOCATION:Lennox Street Studios\, Newtown
+URL:https://www.instagram.com/p/DQYIvFREhxg/
+END:VEVENT
+BEGIN:VEVENT
+UID:b23aaa99855f6dbd@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261031T140000
+DTEND;TZID=Australia/Sydney:20261031T160000
+SUMMARY:Opening: Mark Howson | Laura Kennedy at .M Contemporary
+DESCRIPTION:On until 2026-11-21\nhttps://www.instagram.com/p/De_Zx9qkrXL/
+LOCATION:.M Contemporary\, Darlinghurst
+URL:https://www.instagram.com/p/De_Zx9qkrXL/
+END:VEVENT
+BEGIN:VEVENT
+UID:8956557f472cf702@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261031T140000
+DTEND;TZID=Australia/Sydney:20261031T160000
+SUMMARY:Opening: Ebony Russell: Fortuna at Martin Browne Contemporary
+DESCRIPTION:Ebony Russell\nOn until 2026-11-21\nhttps://www.instagram.com/
+ p/De_Zx9qkrXL/
+LOCATION:Martin Browne Contemporary\, Paddington
+URL:https://www.instagram.com/p/De_Zx9qkrXL/
+END:VEVENT
+BEGIN:VEVENT
+UID:4b0382101ea440e9@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261031T150000
+DTEND;TZID=Australia/Sydney:20261031T170000
+SUMMARY:Opening: Gemma Topliss: Service at LAILA
+DESCRIPTION:Gemma Topliss\nOn until 2026-11-21\nhttps://www.instagram.com/
+ p/De_Zx9qkrXL/
+LOCATION:LAILA\, Marrickville
+URL:https://www.instagram.com/p/De_Zx9qkrXL/
+END:VEVENT
+BEGIN:VEVENT
+UID:ee8c33bd429fa22c@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Opening: Group Show: RE:IMAGE at Articulate Project Space
+DESCRIPTION:Group Show\nOn until 2026-11-23\nhttps://www.instagram.com/p/D
+ QYIvFREhxg/
+LOCATION:Articulate Project Space\, Leichhardt
+URL:https://www.instagram.com/p/DQYIvFREhxg/
+END:VEVENT
+BEGIN:VEVENT
+UID:bf4250da863ba8b3@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Opening: Christopher Hodges: Pulse at Utopia Art Sydney
+DESCRIPTION:Christopher Hodges\nOn until 2026-11-22\nhttps://www.instagram
+ .com/p/DQYIvFREhxg/
+LOCATION:Utopia Art Sydney\, Waterloo
+URL:https://www.instagram.com/p/DQYIvFREhxg/
+END:VEVENT
+BEGIN:VEVENT
+UID:ec7c5fde998e074b@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Opening: Group Show: WWWWWH at Tiles
+DESCRIPTION:Group Show\nhttps://www.instagram.com/p/DQYIvFREhxg/
+LOCATION:Tiles\, Lewisham
+URL:https://www.instagram.com/p/DQYIvFREhxg/
+END:VEVENT
+BEGIN:VEVENT
+UID:37b2ea2235c500e3@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:Opening: Oasis: Definitely Maybe at Behind the Gallery
+DESCRIPTION:Oasis\nOn until 2026-11-09\nhttps://www.instagram.com/p/DQqFm9
+ ckhtw/
+LOCATION:Behind the Gallery\, Paddington
+URL:https://www.instagram.com/p/DQqFm9ckhtw/
+END:VEVENT
+BEGIN:VEVENT
+UID:e2629727e340eff4@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261105T180000
+DTEND;TZID=Australia/Sydney:20261105T200000
+SUMMARY:Opening: David Fairbairn | Kirsty Neilson at Nanda/Hobbs
+DESCRIPTION:On until 2026-11-21\nhttps://www.instagram.com/p/DfVvs_7Es_u/
+LOCATION:Nanda/Hobbs\, Chippendale
+URL:https://www.instagram.com/p/DfVvs_7Es_u/
+END:VEVENT
+BEGIN:VEVENT
+UID:e434c279341e6f4d@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261105T170000
+DTEND;TZID=Australia/Sydney:20261105T190000
+SUMMARY:Opening: Peta Clancy | Katie West at Dominik Mersch Gallery
+DESCRIPTION:On until 2026-11-14\nhttps://www.instagram.com/p/DfVvs_7Es_u/
+LOCATION:Dominik Mersch Gallery\, Rushcutters Bay
+URL:https://www.instagram.com/p/DfVvs_7Es_u/
+END:VEVENT
+BEGIN:VEVENT
+UID:acb56cc8170ab6d5@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261105T170000
+DTEND;TZID=Australia/Sydney:20261105T190000
+SUMMARY:Opening: Kate Dorrough: Awakening Time at Arthouse Gallery
+DESCRIPTION:Kate Dorrough\nOn until 2026-11-08\nhttps://www.instagram.com/
+ p/DfVvs_7Es_u/
+LOCATION:Arthouse Gallery\, Darlinghurst
+URL:https://www.instagram.com/p/DfVvs_7Es_u/
+END:VEVENT
+BEGIN:VEVENT
+UID:b79f55e1b3f0e7a8@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:Opening: Anastasia Parmson: Lines of Belonging at Chauffeur
+DESCRIPTION:Anastasia Parmson\nOn until 2026-11-09\nhttps://www.instagram.
+ com/p/DQqFm9ckhtw/
+LOCATION:Chauffeur\, Darlinghurst
+URL:https://www.instagram.com/p/DQqFm9ckhtw/
+END:VEVENT
+BEGIN:VEVENT
+UID:dac49e5648598005@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:Opening: Group Show at Airspace Projects at Airspace Projects
+DESCRIPTION:On until 2026-11-23\nhttps://www.instagram.com/p/DQqFm9ckhtw/
+LOCATION:Airspace Projects\, Marrickville
+URL:https://www.instagram.com/p/DQqFm9ckhtw/
+END:VEVENT
+BEGIN:VEVENT
+UID:5100918ec9711a43@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261107T150000
+DTEND;TZID=Australia/Sydney:20261107T170000
+SUMMARY:Opening: Alan Constable | Julian Martin at Darren Knight Gallery
+DESCRIPTION:On until 2026-12-05\nhttps://www.instagram.com/p/DfVvs_7Es_u/
+LOCATION:Darren Knight Gallery\, Waterloo
+URL:https://www.instagram.com/p/DfVvs_7Es_u/
+END:VEVENT
+BEGIN:VEVENT
+UID:122d56b753db5af0@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:Opening: And Still | Rise at Art Gallery of New South Wales
+DESCRIPTION:https://www.instagram.com/p/DQqFm9ckhtw/
+LOCATION:Art Gallery of New South Wales\, Sydney
+URL:https://www.instagram.com/p/DQqFm9ckhtw/
+END:VEVENT
+BEGIN:VEVENT
+UID:bdb4844be4b430c8@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:Opening: Michael McHugh: Camouflage at Martin Browne Contemporary
+DESCRIPTION:Michael McHugh\nOn until 2026-11-29\nhttps://www.instagram.com
+ /p/DQqFm9ckhtw/
+LOCATION:Martin Browne Contemporary\, Paddington
+URL:https://www.instagram.com/p/DQqFm9ckhtw/
+END:VEVENT
+BEGIN:VEVENT
+UID:341f5dc9dc5a89c9@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:Opening: Fiona Connor: Rooms | Have Keys To at Fine Arts\, Sydney
+DESCRIPTION:Fiona Connor\nhttps://www.instagram.com/p/DQqFm9ckhtw/
+LOCATION:Fine Arts\, Sydney\, Paddington
+URL:https://www.instagram.com/p/DQqFm9ckhtw/
+END:VEVENT
+BEGIN:VEVENT
+UID:c0a16cb64f4b683d@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:Opening: Luke Brennan: Great Expectations at LAILA
+DESCRIPTION:Luke Brennan\nOn until 2026-11-29\nhttps://www.instagram.com/p
+ /DQqFm9ckhtw/
+LOCATION:LAILA\, Marrickville
+URL:https://www.instagram.com/p/DQqFm9ckhtw/
+END:VEVENT
+BEGIN:VEVENT
+UID:8e6a023cfe96c127@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:Opening: Kerwayne Berry: Texture\, Light\, Colour at Artsite Conte
+ mporary
+DESCRIPTION:Kerwayne Berry\nOn until 2026-11-30\nhttps://www.instagram.com
+ /p/DQqFm9ckhtw/
+LOCATION:Artsite Contemporary\, Camperdown
+URL:https://www.instagram.com/p/DQqFm9ckhtw/
+END:VEVENT
+BEGIN:VEVENT
+UID:f71c9958aca2e26b@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261111T170000
+DTEND;TZID=Australia/Sydney:20261111T210000
+SUMMARY:Opening: Portrait Bar at Goodspace
+DESCRIPTION:https://www.instagram.com/p/DflVNmBEhqJ/
+LOCATION:Goodspace\, Chippendale
+URL:https://www.instagram.com/p/DflVNmBEhqJ/
+END:VEVENT
+BEGIN:VEVENT
+UID:985d1681a6fd8c37@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:Opening: Julia Gutman: A Fine Line at Sullivan+Strumpf
+DESCRIPTION:Julia Gutman\nhttps://www.instagram.com/p/DRgLectkvyi/
+LOCATION:Sullivan+Strumpf\, Zetland
+URL:https://www.instagram.com/p/DRgLectkvyi/
+END:VEVENT
+BEGIN:VEVENT
+UID:21958aec8cfefd1d@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:Opening: Megan McKenzie: Inner Workings at CBD Gallery
+DESCRIPTION:Megan McKenzie\nOn until 2026-12-20\nhttps://www.instagram.com
+ /p/DQ8GVRnEv0T/
+LOCATION:CBD Gallery\, Sydney
+URL:https://www.instagram.com/p/DQ8GVRnEv0T/
+END:VEVENT
+BEGIN:VEVENT
+UID:d8dc217654a5db88@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+SUMMARY:Opening: Nicola Moss: Trees are the Answer at Arthouse Gallery
+DESCRIPTION:Nicola Moss\nOn until 2026-12-06\nhttps://www.instagram.com/p/
+ DQ8GVRnEv0T/
+LOCATION:Arthouse Gallery\, Darlinghurst
+URL:https://www.instagram.com/p/DQ8GVRnEv0T/
+END:VEVENT
+BEGIN:VEVENT
+UID:c3efd273a73ebf84@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+SUMMARY:Opening: Kim Spooner | Group Show at Nanda/Hobbs
+DESCRIPTION:On until 2026-11-22\nhttps://www.instagram.com/p/DQ8GVRnEv0T/
+LOCATION:Nanda/Hobbs\, Chippendale
+URL:https://www.instagram.com/p/DQ8GVRnEv0T/
+END:VEVENT
+BEGIN:VEVENT
+UID:c6ef71305a642eac@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261113T170000
+DTEND;TZID=Australia/Sydney:20261113T190000
+SUMMARY:Opening: Ground\, Air\, Light at day01.
+DESCRIPTION:On until 2026-12-19\nhttps://www.instagram.com/p/DflVNmBEhqJ/
+LOCATION:day01.\, Darlinghurst
+URL:https://www.instagram.com/p/DflVNmBEhqJ/
+END:VEVENT
+BEGIN:VEVENT
+UID:3b625d9452ff4b72@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261113T180000
+DTEND;TZID=Australia/Sydney:20261113T200000
+SUMMARY:Opening: Max Berry: Earthling at China Heights Gallery
+DESCRIPTION:Max Berry\nOn until 2026-12-05\nhttps://www.instagram.com/p/Df
+ lVNmBEhqJ/
+LOCATION:China Heights Gallery\, Surry Hills
+URL:https://www.instagram.com/p/DflVNmBEhqJ/
+END:VEVENT
+BEGIN:VEVENT
+UID:da3948853abd4ecd@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:Opening: Owen Rye: A Review at Gallery LNL
+DESCRIPTION:Owen Rye\nOn until 2026-12-13\nhttps://www.instagram.com/p/DQ8
+ GVRnEv0T/
+LOCATION:Gallery LNL\, Newtown
+URL:https://www.instagram.com/p/DQ8GVRnEv0T/
+END:VEVENT
+BEGIN:VEVENT
+UID:cf897d3644b71cfa@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261114T160000
+DTEND;TZID=Australia/Sydney:20261114T180000
+SUMMARY:Opening: Matthew de Moiser: Retro-prospective at Flinders Street G
+ allery
+DESCRIPTION:Matthew de Moiser\nOn until 2026-12-12\nhttps://www.instagram.
+ com/p/DflVNmBEhqJ/
+LOCATION:Flinders Street Gallery\, Surry Hills
+URL:https://www.instagram.com/p/DflVNmBEhqJ/
+END:VEVENT
+BEGIN:VEVENT
+UID:9ef1d894ff706e64@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261119T180000
+DTEND;TZID=Australia/Sydney:20261119T200000
+SUMMARY:Opening: Frankie L. Abroon: Disinheritance at Eloise Cato Gallery
+DESCRIPTION:Frankie L. Abroon\nOn until 2026-12-12\nhttps://www.instagram.
+ com/p/Df3O4xvDuPx/
+LOCATION:Eloise Cato Gallery\, Surry Hills
+URL:https://www.instagram.com/p/Df3O4xvDuPx/
+END:VEVENT
+BEGIN:VEVENT
+UID:9d330ff29332b80c@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261119T180000
+DTEND;TZID=Australia/Sydney:20261119T200000
+SUMMARY:Opening: Vipoo Srivilasa | Joshua Charadia at N.Smith Gallery
+DESCRIPTION:On until 2026-12-12\nhttps://www.instagram.com/p/Df3O4xvDuPx/
+LOCATION:N.Smith Gallery\, Surry Hills
+URL:https://www.instagram.com/p/Df3O4xvDuPx/
+END:VEVENT
+BEGIN:VEVENT
+UID:f4bf45371a692f1c@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261119T180000
+DTEND;TZID=Australia/Sydney:20261119T200000
+SUMMARY:Opening: Hannah Lange: Where We Once Were at Saint Cloche
+DESCRIPTION:Hannah Lange\nOn until 2026-12-06\nhttps://www.instagram.com/p
+ /Df3O4xvDuPx/
+LOCATION:Saint Cloche\, Paddington
+URL:https://www.instagram.com/p/Df3O4xvDuPx/
+END:VEVENT
+BEGIN:VEVENT
+UID:fc614cb4841a50a6@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261119T180000
+DTEND;TZID=Australia/Sydney:20261119T200000
+SUMMARY:Opening: Sis Cowie: The Garden of Earthly Delights at Sullivan+Str
+ umpf
+DESCRIPTION:Sis Cowie\nOn until 2026-12-19\nhttps://www.instagram.com/p/Df
+ 3O4xvDuPx/
+LOCATION:Sullivan+Strumpf\, Zetland
+URL:https://www.instagram.com/p/Df3O4xvDuPx/
+END:VEVENT
+BEGIN:VEVENT
+UID:2aa092cc062a87cd@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261120T180000
+DTEND;TZID=Australia/Sydney:20261120T200000
+SUMMARY:Opening: Michelle van Eimeren: Transmute at CBD Gallery
+DESCRIPTION:Michelle van Eimeren\nOn until 2026-12-18\nhttps://www.instagr
+ am.com/p/Df3O4xvDuPx/
+LOCATION:CBD Gallery\, Sydney
+URL:https://www.instagram.com/p/Df3O4xvDuPx/
+END:VEVENT
+BEGIN:VEVENT
+UID:04aba7aab3ff33d7@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261121T160000
+DTEND;TZID=Australia/Sydney:20261121T180000
+SUMMARY:Opening: Quiet precision\; dust in the wind at 1301SW
+DESCRIPTION:On until 2026-12-19\nhttps://www.instagram.com/p/Df3O4xvDuPx/
+LOCATION:1301SW\, Alexandria
+URL:https://www.instagram.com/p/Df3O4xvDuPx/
+END:VEVENT
+BEGIN:VEVENT
+UID:f2cc28b3e1ab3b1f@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:Opening: Daniel Boyd: I'm Going at Roslyn Oxley9 Gallery
+DESCRIPTION:Daniel Boyd\nOn until 2026-12-19\nhttps://www.instagram.com/p/
+ DROEWh-EvIK/
+LOCATION:Roslyn Oxley9 Gallery\, Paddington
+URL:https://www.instagram.com/p/DROEWh-EvIK/
+END:VEVENT
+BEGIN:VEVENT
+UID:43e0b2867e6978d4@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:Opening: Gregg Penn: Cosmic Wonder at Saint Cloche
+DESCRIPTION:Gregg Penn\nOn until 2026-11-30\nhttps://www.instagram.com/p/D
+ ROEWh-EvIK/
+LOCATION:Saint Cloche\, Paddington
+URL:https://www.instagram.com/p/DROEWh-EvIK/
+END:VEVENT
+BEGIN:VEVENT
+UID:6353a4fd0d768101@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:Opening: Shiraz Sadikeen: Common Man at SydneySydney
+DESCRIPTION:Shiraz Sadikeen\nhttps://www.instagram.com/p/DROEWh-EvIK/
+LOCATION:SydneySydney\, Potts Point
+URL:https://www.instagram.com/p/DROEWh-EvIK/
+END:VEVENT
+BEGIN:VEVENT
+UID:7992c0c0ff303840@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261125T170000
+DTEND;TZID=Australia/Sydney:20261125T210000
+SUMMARY:Opening: Blood at Goodspace
+DESCRIPTION:https://www.instagram.com/p/DgJVz-YkvYl/
+LOCATION:Goodspace\, Chippendale
+URL:https://www.instagram.com/p/DgJVz-YkvYl/
+END:VEVENT
+BEGIN:VEVENT
+UID:89a9f265b9e1d446@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261126T180000
+DTEND;TZID=Australia/Sydney:20261126T200000
+SUMMARY:Opening: James Drinkwater: Cornucopia at Nanda/Hobbs
+DESCRIPTION:James Drinkwater\nOn until 2026-12-19\nhttps://www.instagram.c
+ om/p/DgJVz-YkvYl/
+LOCATION:Nanda/Hobbs\, Chippendale
+URL:https://www.instagram.com/p/DgJVz-YkvYl/
+END:VEVENT
+BEGIN:VEVENT
+UID:aa0fd7a7da290077@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261126T180000
+DTEND;TZID=Australia/Sydney:20261126T200000
+SUMMARY:Opening: Robyn Sweaney | Scott Duncan at Arthouse Gallery
+DESCRIPTION:On until 2026-12-12\nhttps://www.instagram.com/p/DgJVz-YkvYl/
+LOCATION:Arthouse Gallery\, Rushcutters Bay
+URL:https://www.instagram.com/p/DgJVz-YkvYl/
+END:VEVENT
+BEGIN:VEVENT
+UID:f7aa0ac3c5d33ac8@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261126T180000
+DTEND;TZID=Australia/Sydney:20261126T200000
+SUMMARY:Opening: William Potanin: Total Station at Schmick Contemporary
+DESCRIPTION:William Potanin\nOn until 2026-12-06\nhttps://www.instagram.co
+ m/p/DgJVz-YkvYl/
+LOCATION:Schmick Contemporary\, Haymarket
+URL:https://www.instagram.com/p/DgJVz-YkvYl/
+END:VEVENT
+BEGIN:VEVENT
+UID:bcc0de01d334cea5@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Opening: Laura Jones: Rooms y at Chalk Horse
+DESCRIPTION:Laura Jones\nOn until 2026-12-20\nhttps://www.instagram.com/p/
+ DRgLectkvyi/
+LOCATION:Chalk Horse\, Darlinghurst
+URL:https://www.instagram.com/p/DRgLectkvyi/
+END:VEVENT
+BEGIN:VEVENT
+UID:64fccc63b9184623@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Opening: James Drinkwater: Anchored by the Sun at Nanda/Hobbs
+DESCRIPTION:James Drinkwater\nOn until 2026-12-19\nhttps://www.instagram.c
+ om/p/DRgLectkvyi/
+LOCATION:Nanda/Hobbs\, Chippendale
+URL:https://www.instagram.com/p/DRgLectkvyi/
+END:VEVENT
+BEGIN:VEVENT
+UID:a9d0643c85987bff@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261127T170000
+DTEND;TZID=Australia/Sydney:20261127T190000
+SUMMARY:Opening: Kaylene Whiskey: Coat of Many Colours at Roslyn Oxley9 Ga
+ llery
+DESCRIPTION:Kaylene Whiskey\nOn until 2026-12-18\nhttps://www.instagram.co
+ m/p/DgJVz-YkvYl/
+LOCATION:Roslyn Oxley9 Gallery\, Paddington
+URL:https://www.instagram.com/p/DgJVz-YkvYl/
+END:VEVENT
+BEGIN:VEVENT
+UID:2eda6fd6da392c14@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261127T180000
+DTEND;TZID=Australia/Sydney:20261127T200000
+SUMMARY:Opening: OFFLINE at 8 Wall Gallery
+DESCRIPTION:On until 2026-12-19\nhttps://www.instagram.com/p/DgJVz-YkvYl/
+LOCATION:8 Wall Gallery\, Paddington
+URL:https://www.instagram.com/p/DgJVz-YkvYl/
+END:VEVENT
+BEGIN:VEVENT
+UID:881c43d4bff1694f@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261128T180000
+DTEND;TZID=Australia/Sydney:20261128T200000
+SUMMARY:Opening: The Time Between Us at Cassandra Bird
+DESCRIPTION:https://www.instagram.com/p/DgJVz-YkvYl/
+LOCATION:Cassandra Bird\, Potts Point
+URL:https://www.instagram.com/p/DgJVz-YkvYl/
+END:VEVENT
+BEGIN:VEVENT
+UID:16e930c89f7d3305@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261128T150000
+DTEND;TZID=Australia/Sydney:20261128T170000
+SUMMARY:Opening: Nathan Hawkes: Radius\; its pictures at Chalk Horse
+DESCRIPTION:Nathan Hawkes\nOn until 2026-12-19\nhttps://www.instagram.com/
+ p/DgJVz-YkvYl/
+LOCATION:Chalk Horse\, Darlinghurst
+URL:https://www.instagram.com/p/DgJVz-YkvYl/
+END:VEVENT
+BEGIN:VEVENT
+UID:848f9be92d179ace@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261128T140000
+DTEND;TZID=Australia/Sydney:20261128T160000
+SUMMARY:Opening: Asterologic at The Commercial Gallery
+DESCRIPTION:On until 2026-12-19\nhttps://www.instagram.com/p/DgJVz-YkvYl/
+LOCATION:The Commercial Gallery\, Marrickville
+URL:https://www.instagram.com/p/DgJVz-YkvYl/
+END:VEVENT
+BEGIN:VEVENT
+UID:51e3d608ad43d0a1@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261128T160000
+DTEND;TZID=Australia/Sydney:20261128T180000
+SUMMARY:Opening: The Skin of Things at Stanley Street Gallery
+DESCRIPTION:On until 2026-12-12\nhttps://www.instagram.com/p/DgJVz-YkvYl/
+LOCATION:Stanley Street Gallery\, Darlinghurst
+URL:https://www.instagram.com/p/DgJVz-YkvYl/
+END:VEVENT
+BEGIN:VEVENT
+UID:a540c8cdb0c19596@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261128T140000
+DTEND;TZID=Australia/Sydney:20261128T160000
+SUMMARY:Opening: Martin King: Early Days of Ornithology at King Street Gal
+ lery on William
+DESCRIPTION:Martin King\nOn until 2026-12-19\nhttps://www.instagram.com/p/
+ DgJVz-YkvYl/
+LOCATION:King Street Gallery on William\, Darlinghurst
+URL:https://www.instagram.com/p/DgJVz-YkvYl/
+END:VEVENT
+BEGIN:VEVENT
+UID:fc6e3ed647dfb259@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261128T140000
+DTEND;TZID=Australia/Sydney:20261128T160000
+SUMMARY:Opening: Jane Guthleben: Daisy Chains at .M Contemporary
+DESCRIPTION:Jane Guthleben\nOn until 2026-12-16\nhttps://www.instagram.com
+ /p/DgJVz-YkvYl/
+LOCATION:.M Contemporary\, Darlinghurst
+URL:https://www.instagram.com/p/DgJVz-YkvYl/
+END:VEVENT
+BEGIN:VEVENT
+UID:093c14ddcc207be7@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Opening: Group Show: AT15 at Articulate Project Space
+DESCRIPTION:Group Show\nhttps://www.instagram.com/p/DRgLectkvyi/
+LOCATION:Articulate Project Space\, Leichhardt
+URL:https://www.instagram.com/p/DRgLectkvyi/
+END:VEVENT
+BEGIN:VEVENT
+UID:a37108463a07b60d@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261202T170000
+DTEND;TZID=Australia/Sydney:20261202T190000
+SUMMARY:Opening: Holly Greenwood: Fever Dream at Olsen Gallery
+DESCRIPTION:Holly Greenwood\nOn until 2026-12-23\nhttps://www.instagram.co
+ m/p/DgbfPSfErgV/
+LOCATION:Olsen Gallery\, Woollahra
+URL:https://www.instagram.com/p/DgbfPSfErgV/
+END:VEVENT
+BEGIN:VEVENT
+UID:46784e599cbcaad7@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261202T180000
+DTEND;TZID=Australia/Sydney:20261202T200000
+SUMMARY:Opening: Convergence at Tiliqua Tiliqua
+DESCRIPTION:On until 2026-12-06\nhttps://www.instagram.com/p/DgbfPSfErgV/
+LOCATION:Tiliqua Tiliqua\, Enmore
+URL:https://www.instagram.com/p/DgbfPSfErgV/
+END:VEVENT
+BEGIN:VEVENT
+UID:f9d8bd07313baf81@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Opening: Group Show: Layer By Layer at Curatorial+Co.
+DESCRIPTION:Group Show\nOn until 2026-12-20\nhttps://www.instagram.com/p/D
+ RyKVPikr1s/
+LOCATION:Curatorial+Co.\, Woolloomooloo
+URL:https://www.instagram.com/p/DRyKVPikr1s/
+END:VEVENT
+BEGIN:VEVENT
+UID:b20b087d62ff2365@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Opening: Group Show: Whiteout at day01.
+DESCRIPTION:Group Show\nhttps://www.instagram.com/p/DRyKVPikr1s/
+LOCATION:day01.\, Darlinghurst
+URL:https://www.instagram.com/p/DRyKVPikr1s/
+END:VEVENT
+BEGIN:VEVENT
+UID:297efa75ccfd9759@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Opening: Group Show: Blind at Liverpool Street Gallery
+DESCRIPTION:Group Show\nhttps://www.instagram.com/p/DRyKVPikr1s/
+LOCATION:Liverpool Street Gallery\, Darlinghurst
+URL:https://www.instagram.com/p/DRyKVPikr1s/
+END:VEVENT
+BEGIN:VEVENT
+UID:809e74e596879a08@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261204T180000
+DTEND;TZID=Australia/Sydney:20261204T200000
+SUMMARY:Opening: Pipsqueak Choir at Tiles
+DESCRIPTION:https://www.instagram.com/p/DgbfPSfErgV/
+LOCATION:Tiles\, Lewisham
+URL:https://www.instagram.com/p/DgbfPSfErgV/
+END:VEVENT
+BEGIN:VEVENT
+UID:7c4d5f18c147bf03@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261205T140000
+DTEND;TZID=Australia/Sydney:20261205T160000
+SUMMARY:Opening: Daring 2026 at Curatorial+Co.
+DESCRIPTION:On until 2026-12-19\nhttps://www.instagram.com/p/DgbfPSfErgV/
+LOCATION:Curatorial+Co.\, Woolloomooloo
+URL:https://www.instagram.com/p/DgbfPSfErgV/
+END:VEVENT
+BEGIN:VEVENT
+UID:bdc498e59c56a699@artsydney
+DTSTAMP:20261207T204145Z
+DTSTART;TZID=Australia/Sydney:20261205T150000
+DTEND;TZID=Australia/Sydney:20261205T170000
+SUMMARY:Opening: Ed Bats: Three For All at LAILA
+DESCRIPTION:Ed Bats\nhttps://www.instagram.com/p/DgbfPSfErgV/
+LOCATION:LAILA\, Marrickville
+URL:https://www.instagram.com/p/DgbfPSfErgV/
+END:VEVENT
+END:VCALENDAR
