@@ -41,8 +41,23 @@ def set_record(state, record_id, record):
         state["__dedup_index__"][ckey] = record_id
 
 
+# An exhibition with no end date closes this many days after it starts (or,
+# with no dates at all, after it was first seen). Without an end date there is
+# no way to know it is still on, and a week-old "on now" listing that has
+# finished is worse than a short one that is missing.
+NO_END_DATE_DAYS = 7
+
+
+def _day(value):
+    try:
+        return datetime.fromisoformat(str(value)[:10]).date()
+    except (TypeError, ValueError):
+        return None
+
+
 def sweep_closed(state):
-    """Mark past-end-date active records as closed."""
+    """Close active records whose end date has passed, or that have no end
+    date and are more than NO_END_DATE_DAYS past their start."""
     today = datetime.now(tz=timezone.utc).date()
     count = 0
     for key, rec in state.items():
@@ -50,13 +65,15 @@ def sweep_closed(state):
             continue
         if rec.get("status") != "active":
             continue
-        end = rec.get("end_date")
+        end = _day(rec.get("end_date"))
         if end:
-            try:
-                end_dt = datetime.strptime(end, "%Y-%m-%d").date()
-                if end_dt < today:
-                    rec["status"] = "closed"
-                    count += 1
-            except ValueError:
-                pass
+            if end < today:
+                rec["status"] = "closed"
+                count += 1
+            continue
+        start = (_day(rec.get("start_date")) or _day(rec.get("opening_date"))
+                 or _day(rec.get("first_seen")))
+        if start and (today - start).days > NO_END_DATE_DAYS:
+            rec["status"] = "closed"
+            count += 1
     return count

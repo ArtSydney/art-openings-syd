@@ -10,6 +10,8 @@ import urllib3
 from datetime import datetime, timedelta
 from bs4 import BeautifulSoup
 
+import health
+
 # Suppress SSL warning for art-almanac (their cert is misconfigured)
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
@@ -93,6 +95,7 @@ def fetch_serper():
             time.sleep(0.5)
         except Exception as e:
             print(f"[serper] Error on query '{query}': {e}")
+            health.report("serper", e)
 
     print(f"[serper] Fetched {len(all_results)} results")
     return all_results
@@ -182,6 +185,7 @@ def fetch_art_almanac():
 
     except Exception as e:
         print(f"[art_almanac] Error: {e}")
+        health.report("art_almanac", e)
 
     print(f"[art_almanac] Fetched {len(results)} results")
     return results
@@ -191,99 +195,79 @@ def fetch_art_almanac():
 # Art Guide Australia
 # ---------------------------------------------------------------------------
 
+COS_API_URL = "https://whatson.cityofsydney.nsw.gov.au/api/v1/events/eventsearch"
+COS_ART_CATEGORY = "Art & exhibitions"      # the API filters on display name
+
+
+def _cos_local_day(stamp):
+    """'2026-11-03T13:00:00.0000000Z' -> '2026-11-04' (Sydney date)."""
+    try:
+        from datetime import datetime, timezone
+        from zoneinfo import ZoneInfo
+        dt = datetime.fromisoformat(stamp[:19]).replace(tzinfo=timezone.utc)
+        return dt.astimezone(ZoneInfo("Australia/Sydney")).date().isoformat()
+    except (TypeError, ValueError):
+        return ""
+
+
 def fetch_city_of_sydney():
-    """Scrape City of Sydney What's On exhibitions."""
-    url = "https://whatson.cityofsydney.nsw.gov.au/categories/exhibitions"
-    results = []
+    """City of Sydney What's On exhibitions, from the site's own search API.
 
-    # Categories that indicate non-exhibition content
-    REJECT_CATEGORIES = [
-        "shopping, markets",
-        "tours & experiences",
-        "music",
-        "children & family",
-        "sport",
-        "food & drink",
-        "talks & workshops",
-    ]
-
-    # Title keywords that indicate non-exhibition content
+    The site moved to a client-rendered front end in late Oct 2026: the old
+    /categories/exhibitions page 404s and the new pages carry no listings in
+    their HTML. The JSON API behind them is structured (dates, venue, suburb,
+    coordinates, website, Instagram), so nothing has to be guessed from text.
+    """
+    # Activities that share the art category but are not exhibitions
+    REJECT_CATEGORIES = {"courses-and-workshops", "talks-and-meetups",
+                         "tours-and-experiences", "sport-and-fitness"}
     REJECT_TITLE_KEYWORDS = [
         "market", "showcase", "workshop", "walking tour",
         "talk", "lecture", "class", "course",
     ]
-
+    results, events, page = [], [], 1
     try:
-        resp = requests.get(url, headers=HEADERS, timeout=15)
-        resp.raise_for_status()
-        soup = BeautifulSoup(resp.text, "html.parser")
-
-        for card in soup.select("article, .card, .event-card, .listing, .search-result, [class*='event']"):
-            title_el = card.select_one("h2, h3, h4, .title, .card-title, .event-title")
-            link_el = card.select_one("a[href]")
-            if not title_el:
-                continue
-            title = title_el.get_text(strip=True)
-            link = link_el["href"] if link_el else ""
-            if link and not link.startswith("http"):
-                link = "https://whatson.cityofsydney.nsw.gov.au" + link
-
-            text = card.get_text(" ", strip=True)
-            text_lower = text.lower()
-
-            # Reject cards with non-exhibition categories
-            if any(cat in text_lower for cat in REJECT_CATEGORIES):
-                continue
-
-            # Reject junk titles
-            title_lower = title.lower()
-            if any(kw in title_lower for kw in REJECT_TITLE_KEYWORDS):
-                continue
-
-            # Extract venue: City of Sydney cards follow the pattern
-            # "Title VenueName Category Title Description..."
-            # The venue appears between the title and a category keyword
-            venue_hint = ""
-            CATEGORIES = ["exhibitions", "community", "arts", "events",
-                          "causes", "festivals"]
-            stripped = text
-            if title and stripped.startswith(title):
-                stripped = stripped[len(title):].strip()
-            import re as _re
-            cat_pattern = "|".join(CATEGORIES)
-            m = _re.match(rf"^(.+?)\s+(?:{cat_pattern})\b", stripped, _re.IGNORECASE)
-            if m:
-                candidate = m.group(1).strip()
-                SUBURB_ONLY = {
-                    "sydney", "darlinghurst", "surry hills", "newtown",
-                    "paddington", "waterloo", "redfern", "woollahra",
-                    "chippendale", "haymarket", "ultimo", "glebe",
-                    "balmain", "kensington", "rushcutters bay",
-                    "potts point", "kings cross", "mosman", "manly",
-                    "parramatta", "liverpool", "bankstown", "leichhardt",
-                    "marrickville", "newtown", "erskineville", "alexandria",
-                }
-                candidate_lower = candidate.lower()
-                title_leaked = (
-                    len(title_lower) > 10
-                    and title_lower[:20] in candidate_lower
-                )
-                if (len(candidate) > 5
-                    and len(candidate) <= 60
-                    and candidate_lower not in SUBURB_ONLY
-                    and not title_leaked):
-                    venue_hint = candidate
-
-            results.append({
-                "source": "city_of_sydney",
-                "url": link,
-                "title": title,
-                "snippet": "",
-                "domain": "whatson.cityofsydney.nsw.gov.au",
-                "venue_hint": venue_hint,
-            })
+        while True:
+            resp = requests.get(COS_API_URL, headers=HEADERS, timeout=20, params={
+                "category": COS_ART_CATEGORY, "resultsPerPage": 100, "pageNo": page})
+            resp.raise_for_status()
+            body = resp.json()
+            batch = body.get("events") or []
+            events.extend(batch)
+            if not batch or len(events) >= int(body.get("totalResults") or 0) or page >= 10:
+                break
+            page += 1
     except Exception as e:
         print(f"[city_of_sydney] Error: {e}")
+        health.report("city_of_sydney", e)
+
+    for ev in events:
+        title = (ev.get("name") or "").strip()
+        cats = {c.get("slug") for c in (ev.get("categories") or [])}
+        if not title or cats & REJECT_CATEGORIES:
+            continue
+        if any(kw in title.lower() for kw in REJECT_TITLE_KEYWORDS):
+            continue
+        loc = ev.get("location") or {}
+        starts = sorted(d for d in (ev.get("dateDays") or []) +
+                        [_cos_local_day(x) for x in (ev.get("dates") or [])] if d)
+        ends = sorted(d for d in [_cos_local_day(x) for x in (ev.get("dateEnds") or [])] if d)
+        desc = BeautifulSoup(ev.get("description") or "", "html.parser").get_text(" ", strip=True)
+        slug = ev.get("slug") or ""
+        results.append({
+            "source": "city_of_sydney",
+            "url": f"https://whatson.cityofsydney.nsw.gov.au/events/{slug}" if slug else "",
+            "title": title,
+            "snippet": " ".join(x for x in (ev.get("strapline"), desc) if x)[:1500],
+            "domain": "whatson.cityofsydney.nsw.gov.au",
+            "venue_hint": loc.get("venueName") or "",
+            "suburb_hint": loc.get("suburbName") or "",
+            "address_hint": loc.get("address") or "",
+            "start_date_hint": starts[0] if starts else "",
+            "end_date_hint": ends[-1] if ends else "",
+            "website_hint": ev.get("website") or "",
+            "instagram_hint": ("@" + ev["instagramUsername"].lstrip("@")) if ev.get("instagramUsername") else "",
+        })
 
     print(f"[city_of_sydney] Fetched {len(results)} results")
     return results
@@ -322,6 +306,7 @@ def fetch_timeout():
             })
     except Exception as e:
         print(f"[timeout] Error: {e}")
+        health.report("timeout", e)
 
     print(f"[timeout] Fetched {len(results)} results")
     return results
@@ -360,6 +345,7 @@ def fetch_broadsheet():
             })
     except Exception as e:
         print(f"[broadsheet] Error: {e}")
+        health.report("broadsheet", e)
 
     print(f"[broadsheet] Fetched {len(results)} results")
     return results
@@ -430,14 +416,22 @@ def scrape_exhibition_page(url):
 # Master fetch
 # ---------------------------------------------------------------------------
 
+# Sources that always have something; zero from them means broken, not quiet.
+EXPECT_RESULTS = {"serper", "city_of_sydney", "art_almanac"}
+
+
 def fetch_all():
     """Run all fetch sources and return combined raw results."""
     results = []
-    results.extend(fetch_serper())
-    results.extend(fetch_art_almanac())
-    results.extend(fetch_city_of_sydney())
-    results.extend(fetch_timeout())
-    results.extend(fetch_broadsheet())
+    for name, fn in [("serper", fetch_serper), ("art_almanac", fetch_art_almanac),
+                     ("city_of_sydney", fetch_city_of_sydney), ("timeout", fetch_timeout),
+                     ("broadsheet", fetch_broadsheet)]:
+        got = fn()
+        # Zero with no error is how the City of Sydney redesign showed up:
+        # a page that loaded fine and had nothing on it.
+        if not got and name in EXPECT_RESULTS and name not in health.problems():
+            health.report(name, "returned 0 results")
+        results.extend(got)
     # Ocula removed: returns 403
     print(f"[fetch] Total raw results: {len(results)}")
     return results

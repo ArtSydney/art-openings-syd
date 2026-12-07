@@ -31,6 +31,8 @@ import time
 import requests
 from datetime import datetime, timezone
 
+import health
+
 GALLERIES_FILE = "galleries.json"
 NOMINATIM_URL = "https://nominatim.openstreetmap.org/search"
 USER_AGENT = "art-openings-syd/1.0 (github.com/SurlyKM/art-openings-syd)"
@@ -674,35 +676,58 @@ def fuzzy_match_gallery(galleries, name, threshold=0.85):
 # Geocoding via Nominatim
 # ---------------------------------------------------------------------------
 
-def geocode(address, suburb):
-    """Geocode an address to lat/lng using Nominatim. Returns (lat, lng, postcode)."""
-    query_parts = []
-    if address:
-        query_parts.append(address)
-    if suburb:
-        query_parts.append(suburb)
-    query_parts.append("NSW")
-    query_parts.append("Australia")
-    query = ", ".join(query_parts)
+class GeocodeBlocked(Exception):
+    """Nominatim answered with something other than JSON (throttled/blocked)."""
 
-    try:
-        resp = requests.get(
-            NOMINATIM_URL,
-            params={"q": query, "format": "json", "limit": 1, "addressdetails": 1},
-            headers={"User-Agent": USER_AGENT},
-            timeout=15,
-        )
-        resp.raise_for_status()
-        results = resp.json()
+
+# "Shop 2, ", "Level 1, ", "G04/", "Upper Level, 3/", "Building 24, " ...
+# Nominatim matches street addresses, not the unit in front of them.
+_UNIT_PREFIX = re.compile(
+    r"^\s*(?:(?:shop|suite|unit|level|ground floor|upper level|lower level|building|floor)"
+    r"\s*[\w-]*\s*,?\s*)+|^\s*[A-Z]?\d+[A-Z]?\s*/\s*", re.I)
+
+
+def _nominatim(query):
+    resp = requests.get(
+        NOMINATIM_URL,
+        params={"q": query, "format": "json", "limit": 1, "addressdetails": 1},
+        headers={"User-Agent": USER_AGENT},
+        timeout=15,
+    )
+    # Usage policy: at most one request per second, failures included.
+    time.sleep(1.1)
+    if resp.status_code in (403, 429) or "json" not in resp.headers.get("Content-Type", ""):
+        raise GeocodeBlocked(f"HTTP {resp.status_code} {resp.headers.get('Content-Type', '')}")
+    resp.raise_for_status()
+    return resp.json()
+
+
+def geocode(address, suburb):
+    """Geocode an address to lat/lng using Nominatim. Returns (lat, lng, postcode).
+
+    Tries the address as given, then without a unit prefix. Raises
+    GeocodeBlocked when Nominatim stops answering with JSON, so the caller
+    can stop for this run instead of hammering it with the rest of the list.
+    """
+    tail = [p for p in (suburb, "NSW", "Australia") if p]
+    queries = [", ".join([address] + tail) if address else ", ".join(tail)]
+    stripped = address or ""
+    for _ in range(3):              # "Upper Level, 3/81 Scott St" needs two passes
+        stripped = _UNIT_PREFIX.sub("", stripped).strip(" ,")
+    if stripped and stripped != address:
+        queries.append(", ".join([stripped] + tail))
+
+    for query in queries:
+        try:
+            results = _nominatim(query)
+        except GeocodeBlocked:
+            raise
+        except Exception as e:
+            print(f"[galleries] Geocode error for '{query}': {e}")
+            continue
         if results:
             r = results[0]
-            lat = float(r["lat"])
-            lng = float(r["lon"])
-            postcode = r.get("address", {}).get("postcode", "")
-            return lat, lng, postcode
-    except Exception as e:
-        print(f"[galleries] Geocode error for '{query}': {e}")
-
+            return float(r["lat"]), float(r["lon"]), r.get("address", {}).get("postcode", "")
     return None, None, ""
 
 # ---------------------------------------------------------------------------
@@ -902,29 +927,54 @@ def enrich_from_exhibitions(galleries, state):
     print(f"[galleries] Enriched {added} new galleries from exhibitions")
     return added
 
+GEOCODE_RETRY_DAYS = 30
+
+
 def geocode_missing(galleries, max_geocodes=20):
-    """Geocode galleries that have an address/suburb but no coordinates."""
-    geocoded = 0
+    """Geocode galleries that have an address/suburb but no coordinates.
+
+    An address Nominatim cannot place is stamped `geocode_failed` and left
+    alone for GEOCODE_RETRY_DAYS, instead of being retried (and failing)
+    every day. If Nominatim starts refusing requests, stop for this run.
+    """
+    geocoded, missed = 0, 0
+    today = datetime.now(timezone.utc).date()
 
     for key, g in galleries.items():
-        if geocoded >= max_geocodes:
+        if geocoded + missed >= max_geocodes:
             break
         if g.get("latitude") is not None:
             continue
         if not g.get("address") and not g.get("suburb"):
             continue
+        failed = g.get("geocode_failed")
+        if failed:
+            try:
+                if (today - datetime.fromisoformat(failed).date()).days < GEOCODE_RETRY_DAYS:
+                    continue
+            except ValueError:
+                pass
 
-        lat, lng, postcode = geocode(g.get("address", ""), g.get("suburb", ""))
+        try:
+            lat, lng, postcode = geocode(g.get("address", ""), g.get("suburb", ""))
+        except GeocodeBlocked as e:
+            print(f"[galleries] Nominatim refused requests ({e}); stopping geocoding for this run")
+            health.report("geocoding", f"Nominatim refused requests ({e})")
+            break
         if lat is not None:
             g["latitude"] = lat
             g["longitude"] = lng
             if postcode and not g.get("postcode"):
                 g["postcode"] = postcode
+            g.pop("geocode_failed", None)
             geocoded += 1
-            time.sleep(1.1)
+        else:
+            g["geocode_failed"] = today.isoformat()
+            missed += 1
 
-    if geocoded:
-        print(f"[galleries] Geocoded {geocoded} galleries")
+    if geocoded or missed:
+        print(f"[galleries] Geocoded {geocoded} galleries, {missed} not found "
+              f"(retry in {GEOCODE_RETRY_DAYS} days)")
 
     return geocoded
 
