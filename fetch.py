@@ -417,15 +417,23 @@ def scrape_exhibition_page(url):
 # ---------------------------------------------------------------------------
 
 # Sources that always have something; zero from them means broken, not quiet.
-EXPECT_RESULTS = {"serper", "city_of_sydney", "art_almanac"}
+EXPECT_RESULTS = {"serper", "city_of_sydney", "art_almanac"}  # serper only when enabled
 
 
 def fetch_all():
     """Run all fetch sources and return combined raw results."""
     results = []
-    for name, fn in [("serper", fetch_serper), ("art_almanac", fetch_art_almanac),
-                     ("city_of_sydney", fetch_city_of_sydney), ("timeout", fetch_timeout),
-                     ("broadsheet", fetch_broadsheet)]:
+    # Serper is off by default here: in Dec 2026 six of its seven live records
+    # were page titles, profiles or non-gallery events, at 12 searches a day
+    # from a one-off free allowance shared with the grants scraper. City of
+    # Sydney's API now covers the same ground with structured data. Set
+    # OPENINGS_USE_SERPER=1 to turn it back on.
+    sources = [("art_almanac", fetch_art_almanac),
+               ("city_of_sydney", fetch_city_of_sydney), ("timeout", fetch_timeout),
+               ("broadsheet", fetch_broadsheet)]
+    if os.environ.get("OPENINGS_USE_SERPER") == "1":
+        sources.insert(0, ("serper", fetch_serper))
+    for name, fn in sources:
         got = fn()
         # Zero with no error is how the City of Sydney redesign showed up:
         # a page that loaded fine and had nothing on it.
