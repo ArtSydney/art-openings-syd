@@ -82,8 +82,7 @@ SEED_GALLERIES = [
      "address": "University of Sydney, University Place", "website": "https://www.sydney.edu.au/museum",
      "instagram": "@chauchakwingmuseum", "entry": "free"},
     {"name": "S.H. Ervin Gallery", "type": "museum", "suburb": "Millers Point",
-     "address": "National Trust Centre, Watson Rd, Observatory Hill",
-     "osm_place": "National Trust Centre", "website": "https://www.shervingallery.com.au",
+     "address": "Watson Rd, Observatory Hill", "website": "https://www.shervingallery.com.au",
      "instagram": "@shervingallery", "entry": "paid"},
     {"name": "Brett Whiteley Studio", "type": "museum", "suburb": "Surry Hills",
      "address": "2 Raper St", "website": "https://www.artgallery.nsw.gov.au/visit/brett-whiteley-studio/",
@@ -333,8 +332,8 @@ SEED_GALLERIES = [
     {"name": "Comber Street Studios", "type": "commercial", "suburb": "Paddington",
      "address": "5 Comber St", "website": "https://www.comberstreetstudios.com.au/",
      "instagram": "", "entry": "free"},
-    {"name": "Vermilion Art", "type": "commercial", "suburb": "Dawes Point",
-     "address": "5/16 Hickson Rd", "website": "https://vermilionart.com.au/",
+    {"name": "Vermilion Art", "type": "commercial", "suburb": "Walsh Bay",
+     "address": "16 Hickson Rd", "website": "https://vermilionart.com.au/",
      "instagram": "", "entry": "free"},
     {"name": "Passage Gallery", "type": "commercial", "suburb": "Haymarket",
      "address": "Level 1, 102/8 Quay St", "website": "https://www.passagegallery.com/",
@@ -348,11 +347,6 @@ SEED_GALLERIES = [
     # shows are by appointment. Address and suburb stay empty on purpose; do
     # not backfill them from the artists' posts or a maps lookup.
     # The ".3" seen on posts is the show number, not part of the name.
-    # Season: artist-run initiative in the Joynton Avenue Creative Centre
-    # (season-season.org); the building has no street number of its own.
-    {"name": "Season", "type": "ari", "suburb": "Zetland",
-     "address": "Joynton Avenue Creative Centre", "osm_place": "Joynton Avenue Creative Centre",
-     "website": "https://season-season.org/", "instagram": "@season___season", "entry": "free"},
     {"name": "B E LL", "type": "ari", "suburb": "",
      "address": "", "website": "",
      "instagram": "@bbbbbelllllllllllllll",
@@ -810,10 +804,15 @@ def seed_galleries(galleries):
             for field in ("address", "suburb", "osm_place"):
                 if seed.get(field):
                     g[field] = seed[field]
+            # The seed owns this gallery's address: nothing later in the run
+            # (exhibition enrichment, scrapes) may change it.
+            g["address_source"] = "seed"
             if moved:
                 g.pop("geocode_failed", None)
                 g.pop("geocoded_by", None)
                 g["latitude"] = g["longitude"] = None
+                # The old postcode belonged to the old address.
+                g["postcode"] = ""
             for field in ("website", "entry", "type", "email", "hours"):
                 if seed.get(field) and not g.get(field):
                     g[field] = seed[field]
@@ -838,6 +837,7 @@ def seed_galleries(galleries):
             "entry": seed.get("entry", "unknown"),
             "accessibility": "",
             **({"osm_place": seed["osm_place"]} if seed.get("osm_place") else {}),
+            "address_source": "seed",
             "source": "seed",
             "last_verified": datetime.now(tz=timezone.utc).strftime("%Y-%m-%d"),
         }
@@ -895,10 +895,13 @@ def enrich_from_exhibitions(galleries, state):
         matched_key = fuzzy_match_gallery(galleries, venue)
         if matched_key:
             g = galleries[matched_key]
-            if not g.get("suburb") and rec.get("suburb"):
-                g["suburb"] = rec["suburb"]
-            if not g.get("address") and rec.get("address"):
-                g["address"] = rec["address"]
+            # A seed gallery's address and suburb are hand-verified; a blank
+            # one is blank on purpose (B E LL gives no address).
+            if g.get("address_source") != "seed":
+                if not g.get("suburb") and rec.get("suburb"):
+                    g["suburb"] = rec["suburb"]
+                if not g.get("address") and rec.get("address"):
+                    g["address"] = rec["address"]
             if not g.get("website") and rec.get("website"):
                 web = rec["website"]
                 if not any(d in web for d in ["timeout", "broadsheet", "artalmanac",
