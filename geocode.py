@@ -15,6 +15,7 @@ wrong pin.
 from __future__ import annotations
 
 import difflib
+import math
 import re
 import time
 
@@ -54,7 +55,7 @@ def parse_address(address: str):
     """'Level 1, 48 Alfred St South' -> (48, '', 'ALFRED STREET SOUTH'). None if no number."""
     a = address.split(",")
     for part in a:
-        part = _UNIT.sub("", part).strip()
+        part = _UNIT.sub("", part).strip().lstrip("/ ")   # "Shop 4/450 Elizabeth St"
         m = _STREET.match(part)
         if not m:
             continue
@@ -165,6 +166,26 @@ def osm_named_place(place: str, name: str):
     return None
 
 
+def _metres(lat1, lng1, lat2, lng2):
+    p1, p2 = math.radians(lat1), math.radians(lat2)
+    h = (math.sin((p2 - p1) / 2) ** 2 +
+         math.cos(p1) * math.cos(p2) * math.sin(math.radians(lng2 - lng1) / 2) ** 2)
+    return 2 * 6371000 * math.asin(math.sqrt(h))
+
+
+# A register match found under a neighbouring suburb must still be this close
+# to the suburb the gallery gives, or it is some other street of the same name.
+NEIGHBOUR_LIMIT_M = 1500
+
+
+def suburb_centre(suburb: str):
+    """Where OpenStreetMap puts a Sydney suburb, or None."""
+    for r in _nominatim({"q": f"{suburb}, NSW", "viewbox": SYDNEY_VIEWBOX, "bounded": 1}):
+        if r.get("class") in ("place", "boundary"):
+            return float(r["lat"]), float(r["lon"])
+    return None
+
+
 def street_suburbs(address: str, suburb: str):
     """Suburbs the register may file this street under.
 
@@ -173,18 +194,18 @@ def street_suburbs(address: str, suburb: str):
     knows which suburb a street actually runs through.
     """
     parsed = parse_address(address or "")
-    if not parsed:
+    if not parsed or not suburb:
         return []
     street = parsed[2]
     out = []
-    for r in _nominatim({"q": f"{street.title()}, {suburb}, NSW" if suburb else f"{street.title()}, NSW",
+    for r in _nominatim({"q": f"{street.title()}, {suburb}, NSW",
                          "viewbox": SYDNEY_VIEWBOX, "bounded": 1}):
         if r.get("class") != "highway":
             continue
         a = r.get("address") or {}
         for k in ("suburb", "city_district", "neighbourhood", "town", "village"):
             v = a.get(k)
-            if v and v.lower() != (suburb or "").lower() and v not in out:
+            if v and v.lower() != suburb.lower() and v not in out:
                 out.append(v)
     return out
 
@@ -196,10 +217,13 @@ def locate(gallery: dict):
     """
     address, suburb, name = gallery.get("address", ""), gallery.get("suburb", ""), gallery.get("name", "")
     hit = nsw_lookup(address, suburb)
-    if not hit and parse_address(address or ""):
-        for other in street_suburbs(address, suburb):
-            hit = nsw_lookup(address, other)
-            if hit:
+    if not hit and suburb and parse_address(address or ""):
+        others = street_suburbs(address, suburb)
+        centre = suburb_centre(suburb) if others else None
+        for other in others if centre else []:
+            near = nsw_lookup(address, other)
+            if near and _metres(centre[0], centre[1], near[0], near[1]) <= NEIGHBOUR_LIMIT_M:
+                hit = near
                 break
     if hit:
         return hit[0], hit[1], "nsw-address"
