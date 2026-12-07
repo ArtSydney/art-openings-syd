@@ -55,7 +55,8 @@
     btn.setAttribute("aria-haspopup","true"); btn.setAttribute("aria-expanded","false");
     btn.innerHTML = '<span class="as-theme-dots" aria-hidden="true">' +
       '<i style="background:var(--exhibitions)"></i><i style="background:var(--calls)"></i><i style="background:var(--theatre)"></i>' +
-      '</span>Colours';
+      '</span><span class="as-theme-label">Colours</span>';
+    btn.setAttribute("aria-label", "Colour scheme");
     menu = document.createElement("div");
     menu.className = "as-theme-menu"; menu.hidden = true;
     menu.setAttribute("role","radiogroup"); menu.setAttribute("aria-label","Colour scheme");
@@ -96,9 +97,30 @@
   function ready(){
     document.querySelectorAll("[data-as-theme]").forEach(build);
     // On phones the section nav scrolls sideways; start it on the current page.
+    addNavIcons();
     // Run again on load, once web fonts have set the final widths.
     centreNav();
     window.addEventListener("load", centreNav);
+  }
+  // Icons for the phone tab bar (hidden on wider screens by artsydney.css).
+  var ICONS = {
+    week: '<rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4M8 14h3"/>',
+    exhibitions: '<rect x="4" y="3" width="16" height="18" rx="1.5"/><rect x="8" y="7" width="8" height="8"/><path d="M8 18h8"/>',
+    calls: '<path d="M4 10v4a1 1 0 0 0 1 1h3l6 4V5L8 9H5a1 1 0 0 0-1 1z"/><path d="M18 9a4 4 0 0 1 0 6"/>',
+    theatre: '<path d="M4 4h16v6a8 8 0 0 1-16 0z"/><path d="M8.5 9h.01M15.5 9h.01M9 13a4 4 0 0 0 6 0"/>',
+    galleries: '<path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/>'
+  };
+  function addNavIcons(){
+    document.querySelectorAll(".as-nav a").forEach(function(a){
+      if(a.querySelector("svg")) return;
+      var h = a.getAttribute("href") || "", k =
+        /week/.test(h) ? "week" : /galleries/.test(h) ? "galleries" : /grants/.test(h) ? "calls" :
+        /theatre/.test(h) ? "theatre" : "exhibitions";
+      var span = document.createElement("span");
+      span.textContent = a.textContent.trim();
+      a.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true">' + ICONS[k] + '</svg>';
+      a.appendChild(span);
+    });
   }
   function centreNav(){
     var nav = document.querySelector(".as-nav"), cur = nav && nav.querySelector('[aria-current="page"]');

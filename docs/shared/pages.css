@@ -79,3 +79,59 @@
 .to-top{position:fixed; right:16px; bottom:calc(16px + env(safe-area-inset-bottom)); z-index:20; width:var(--tap); padding:0; box-shadow:var(--shadow)}
 .fsub{font-size:13px; color:var(--muted); margin:-4px 0 10px}
 .fine{margin-top:40px; font-size:13px; color:var(--muted); max-width:70ch}
+
+/* ── phones ────────────────────────────────────────────────────────────────
+   Content first. The search, sort and filter row stays pinned while the list
+   scrolls; List / Map / Calendar float above the tab bar so the map is one
+   tap away from anywhere in the list. */
+.ico{display:none; width:20px; height:20px; stroke:currentColor; fill:none; stroke-width:2; stroke-linecap:round; stroke-linejoin:round}
+@media (max-width:760px){
+  :root{--pad:clamp(16px,4vw,32px)}
+  .page{padding-top:16px}
+  .page-head{gap:10px}
+  .page-head h1{font-size:28px; letter-spacing:-.025em}
+  .lede{font-size:14px; margin-top:4px}
+
+  .toolbar{position:sticky; top:0; z-index:25; flex-wrap:nowrap; gap:8px;
+    margin:12px calc(-1 * var(--pad)) 0; padding:8px var(--pad);
+    background:var(--bg); border-bottom:1px solid var(--line)}
+  .search{flex:1 1 auto; min-width:0; height:42px; padding:0 14px}
+  .search input{font-size:16px}           /* 16px stops iOS zooming on focus */
+  .sort,#open-filters{position:relative; flex:0 0 42px; width:42px; height:42px; min-height:0; padding:0;
+    display:grid; place-items:center; border:1px solid var(--line-strong); border-radius:999px; background:var(--surface); color:var(--ink)}
+  .sort select{position:absolute; inset:0; opacity:0; width:100%; height:100%; cursor:pointer}
+  .ico{display:block}
+  #open-filters .lbl{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0)}
+  #open-filters .badge-n{position:absolute; top:-4px; right:-4px; min-width:18px; height:18px; font-size:11px; padding:0 5px}
+
+  .views{position:fixed; z-index:44; left:50%; transform:translateX(-50%);
+    bottom:calc(var(--tabbar-h, 60px) + env(safe-area-inset-bottom) + 12px);
+    padding:4px; background:var(--invert-bg); box-shadow:0 6px 24px rgba(0,0,0,.28)}
+  .view-btn{min-height:38px; padding:0 16px; color:var(--invert-ink); font-weight:600}
+  .view-btn[aria-selected="true"]{background:var(--invert-ink); color:var(--invert-bg); box-shadow:none}
+
+  .chiprow{margin:10px calc(-1 * var(--pad)) 0; padding:0 var(--pad) 2px;
+    -webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent);
+            mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent)}
+  .chiprow .as-chip,.chips .as-chip{min-height:36px; padding:0 12px; font-size:13px}
+  .result-count{margin-top:10px; font-size:13px}
+
+  .cal-toolbar{margin:12px 0}
+  .cal-title{font-size:19px; min-width:0; flex:1}
+  .subscribe{margin-top:32px; padding:20px; gap:16px}
+  .subscribe h2{font-size:19px}
+  .subscribe p{font-size:14px}
+  .subscribe-actions{width:100%}
+  .subscribe-actions .as-btn{flex:1}
+  .fine{margin-top:24px}
+  .empty{padding:32px 0}
+
+  /* day popup becomes a bottom sheet */
+  .popup{place-items:end stretch; padding:0}
+  .popup-content{width:100%; max-height:85vh; border-radius:20px 20px 0 0; border:0;
+    padding:20px 18px calc(20px + env(safe-area-inset-bottom))}
+  .sheet{max-height:88vh}
+  /* clear the floating view switch and the tab bar */
+  .page{padding-bottom:84px}
+  .to-top{bottom:calc(var(--tabbar-h, 60px) + env(safe-area-inset-bottom) + 12px); right:12px; width:42px; min-height:42px}
+}
