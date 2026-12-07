@@ -13,7 +13,8 @@ suburb        - Sydney suburb
 postcode      - Postcode
 latitude      - Decimal degrees (from geocoding)
 longitude     - Decimal degrees (from geocoding)
-geocoded_by   - How the pin was placed: nsw-address | osm-place | osm-address | legacy
+geocoded_by   - How the pin was placed: nsw-address | osm-place (shown on the map)
+                or unconfirmed (coordinates kept, not shown on the map)
 geocoded_address - The "address|suburb" the pin was placed for; a pin follows its address
 address_source - "seed" when the address comes from SEED_GALLERIES; nothing else may change it
 website       - Gallery website URL
@@ -908,26 +909,31 @@ def _metres(lat1, lng1, lat2, lng2):
     return 2 * 6371000 * math.asin(math.sqrt(h))
 
 
-def geocode_missing(galleries, max_geocodes=20, max_rechecks=20):
-    """Pin galleries that have no coordinates, then re-check old pins.
+CONFIDENT_PINS = {"nsw-address", "osm-place"}
 
-    Pins made before geocode.py (no `geocoded_by`) may sit in the middle of
-    the street, so up to max_rechecks of them are looked up again each run.
-    A re-check that finds the exact address moves the pin; one that cannot
-    leaves the old pin and marks it `legacy` so it is not checked again.
 
-    An address that cannot be placed is stamped `geocode_failed` and left
-    alone for GEOCODE_RETRY_DAYS. If Nominatim starts refusing requests,
+def geocode_missing(galleries, max_geocodes=20, max_rechecks=None):
+    """Find a confident map location for each gallery.
+
+    Only two answers count as confident: the gallery's own property in the
+    NSW address register, or an OpenStreetMap place tagged as an art venue
+    whose name matches the gallery. Anything else is left off the map.
+
+    Coordinates are never deleted. A pin that cannot be confirmed (made by
+    the old geocoder, or placed for an address that has since been corrected)
+    keeps its coordinates, is marked `unconfirmed` and is not shown on the
+    map. The Directions link reads the coordinates, so it does not change.
+
+    A gallery that cannot be confirmed is stamped `geocode_failed` and tried
+    again after GEOCODE_RETRY_DAYS. If Nominatim starts refusing requests,
     stop for this run.
     """
     today = datetime.now(timezone.utc).date()
-    placed = missed = rechecked = moved = 0
+    placed = missed = confirmed = unconfirmed = moved = 0
 
     def due(g):
         failed = g.get("geocode_failed")
-        if not failed:
-            return True
-        if failed < GEOCODER_SINCE:
+        if not failed or failed < GEOCODER_SINCE:
             return True
         try:
             return (today - datetime.fromisoformat(failed).date()).days >= GEOCODE_RETRY_DAYS
@@ -938,19 +944,18 @@ def geocode_missing(galleries, max_geocodes=20, max_rechecks=20):
         return f"{g.get('address') or ''}|{g.get('suburb') or ''}"
 
     # A pin belongs to the address it was placed for. If the address has
-    # since been corrected by hand, the old pin is wrong: place it again.
+    # since been corrected by hand, the pin is no longer confirmed.
     for g in galleries.values():
-        if g.get("geocoded_by") and g.get("geocoded_by") != "legacy" \
-                and g.get("geocoded_address") not in (None, where(g)):
-            g["latitude"] = g["longitude"] = None
-            g.pop("geocoded_by", None)
+        if g.get("geocoded_by") in CONFIDENT_PINS and g.get("geocoded_address") != where(g):
+            g["geocoded_by"] = "unconfirmed"
             g.pop("geocode_failed", None)
 
     missing = [g for g in galleries.values()
                if g.get("latitude") is None
                and (g.get("address") or g.get("osm_place")) and due(g)][:max_geocodes]
-    legacy = [g for g in galleries.values()
-              if g.get("latitude") is not None and not g.get("geocoded_by")][:max_rechecks]
+    recheck = [g for g in galleries.values()
+               if g.get("latitude") is not None
+               and g.get("geocoded_by") not in CONFIDENT_PINS and due(g)][:max_rechecks]
 
     try:
         for g in missing:
@@ -962,31 +967,28 @@ def geocode_missing(galleries, max_geocodes=20, max_rechecks=20):
             else:
                 g["geocode_failed"] = today.isoformat()
                 missed += 1
-        for g in legacy:
+        for g in recheck:
             lat, lng, how = geocoder.locate(g)
-            rechecked += 1
             if lat is None:
-                if not geocoder.parse_address(g.get("address") or ""):
-                    # No street number and no named place: the old pin can
-                    # only have been the middle of the suburb. Drop it.
-                    print(f"[galleries] Removed suburb-centre pin for {g.get('name')}")
-                    g["latitude"] = g["longitude"] = None
-                    g["geocode_failed"] = today.isoformat()
-                else:
-                    g["geocoded_by"] = "legacy"
+                g["geocoded_by"] = "unconfirmed"
+                g["geocode_failed"] = today.isoformat()
+                unconfirmed += 1
                 continue
             d = _metres(g["latitude"], g["longitude"], lat, lng)
             if d > 150:
                 moved += 1
                 print(f"[galleries] Moved {g.get('name')} {d:.0f} m to its {how} location")
             g.update(latitude=lat, longitude=lng, geocoded_by=how, geocoded_address=where(g))
+            g.pop("geocode_failed", None)
+            confirmed += 1
     except geocoder.GeocodeBlocked as e:
         print(f"[galleries] Nominatim refused requests ({e}); stopping geocoding for this run")
         health.report("geocoding", f"Nominatim refused requests ({e})")
 
-    if placed or missed or rechecked:
-        print(f"[galleries] Placed {placed} galleries, {missed} not found (retry in "
-              f"{GEOCODE_RETRY_DAYS} days); re-checked {rechecked} old pins, moved {moved}")
+    if placed or missed or confirmed or unconfirmed:
+        print(f"[galleries] Placed {placed} new, {missed} not found; re-checked old pins: "
+              f"{confirmed} confirmed ({moved} moved), {unconfirmed} left off the map "
+              f"(retry in {GEOCODE_RETRY_DAYS} days)")
     return placed
 
 
@@ -1008,6 +1010,7 @@ def build_galleries_json(galleries):
             "postcode": g.get("postcode", ""),
             "latitude": g.get("latitude"),
             "longitude": g.get("longitude"),
+            "pinned": g.get("geocoded_by") in CONFIDENT_PINS,
             "website": g.get("website", ""),
             "instagram": g.get("instagram", ""),
             "email": g.get("email", ""),

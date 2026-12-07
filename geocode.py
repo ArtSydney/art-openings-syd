@@ -6,12 +6,11 @@ Tried in order:
 2. OpenStreetMap (Nominatim) by gallery name, accepted only when the match
    is tagged as a gallery, museum, arts centre or library, inside Greater
    Sydney, and its name resembles ours.
-3. OpenStreetMap by address, accepted only when the match has the house
-   number we asked for.
 
-Nominatim answers an address it cannot place exactly with the middle of the
-street, which on Pacific Highway can be kilometres from the gallery. That
-answer is never accepted: no pin is better than a wrong pin.
+Nothing else is accepted. An address search on OpenStreetMap answers an
+address it cannot place exactly with the middle of the street, which on
+Pacific Highway can be kilometres from the gallery: no pin is better than a
+wrong pin.
 """
 from __future__ import annotations
 
@@ -158,20 +157,6 @@ def osm_by_name(name: str, suburb: str):
     return None
 
 
-def osm_by_address(address: str, suburb: str):
-    """An OpenStreetMap match carrying the house number we asked for, or None."""
-    parsed = parse_address(address or "")
-    if not parsed:
-        return None
-    n, suffix, street = parsed
-    q = ", ".join(p for p in (f"{n}{suffix} {street.title()}", suburb, "NSW") if p)
-    for r in _nominatim({"q": q}):
-        hn = (r.get("address") or {}).get("house_number", "")
-        if _covers(hn.replace(" ", ""), n, suffix):
-            return float(r["lat"]), float(r["lon"])
-    return None
-
-
 def osm_named_place(place: str, name: str):
     """A named building the seed says the gallery is in, e.g. 'National Trust Centre'."""
     for r in _nominatim({"q": place, "viewbox": SYDNEY_VIEWBOX, "bounded": 1}):
@@ -224,7 +209,4 @@ def locate(gallery: dict):
     hit = osm_by_name(name, suburb) if name else None
     if hit:
         return hit[0], hit[1], "osm-place"
-    hit = osm_by_address(address, suburb)
-    if hit:
-        return hit[0], hit[1], "osm-address"
     return None, None, ""

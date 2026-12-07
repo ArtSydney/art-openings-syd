@@ -472,7 +472,7 @@ function createCard(g){
       (g.type ? '<span class="pill ' + esc(g.type) + '">' + esc(TYPE_LABELS[g.type] || g.type) + '</span>' : "") +
       (g.entry === "free" ? '<span class="pill free">Free entry</span>' : "") +
     '</div>' +
-    (addr ? '<div class="g-addr">' + esc(addr) + '</div>' : "") +
+    (g.suburb ? '<div class="g-addr">' + esc(g.suburb) + '</div>' : "") +
     (g.hours ? '<div class="g-hours">' + esc(g.hours) + '</div>' : "") +
     '<div class="g-actions">' +
       '<a class="act primary" href="https://maps.google.com/?q=' + mapQ + '" target="_blank" rel="noopener">Directions</a>' +
