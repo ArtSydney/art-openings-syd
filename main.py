@@ -13,6 +13,7 @@ from state import load_state, save_state, set_record, sweep_closed
 from dedup import is_duplicate
 from notify import notify_new_exhibition, check_alerts, flush_new_exhibitions, send_alert
 from galleries import load_galleries, fuzzy_match_gallery
+from cleanup import cleanup_state, junk_title
 import health
 from build_data import build
 
@@ -90,10 +91,6 @@ def run():
 
     state = load_state()
 
-    # 1. Sweep closed exhibitions
-    closed_count = sweep_closed(state)
-    if closed_count:
-        print(f"[sweep] Marked {closed_count} exhibitions as closed")
 
     # 2. Fetch from all sources
     raw_results = fetch_all()
@@ -108,6 +105,14 @@ def run():
     # Reload state after instagram fetch -- fetch_instagram saves the checkpoint
     # internally and we must not overwrite it with the stale pre-fetch state
     state = load_state()
+
+    # Hold stored records to the current publishing rules, then sweep. This
+    # has to run on the reloaded state: done before the reload (as the sweep
+    # used to be), every change was discarded and re-made on the next run.
+    cleanup_state(state, load_galleries(), fuzzy_match_gallery)
+    closed_count = sweep_closed(state)
+    if closed_count:
+        print(f"[sweep] Marked {closed_count} exhibitions as closed")
 
     # 4. Filter and parse
     new_count = 0
@@ -127,8 +132,8 @@ def run():
         venue = record["venue"]
         url = raw.get("url", "")
 
-        # Skip if no title
-        if not title or title == "Untitled":
+        # Skip if no title, or a page/profile title rather than a show
+        if not title or title == "Untitled" or junk_title(title, venue):
             continue
 
         # Skip records with no venue from non-curated sources -- these are
