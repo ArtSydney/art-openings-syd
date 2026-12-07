@@ -93,7 +93,19 @@
     sync();
   }
 
-  function ready(){ document.querySelectorAll("[data-as-theme]").forEach(build); }
+  function ready(){
+    document.querySelectorAll("[data-as-theme]").forEach(build);
+    // On phones the section nav scrolls sideways; start it on the current page.
+    // Run again on load, once web fonts have set the final widths.
+    centreNav();
+    window.addEventListener("load", centreNav);
+  }
+  function centreNav(){
+    var nav = document.querySelector(".as-nav"), cur = nav && nav.querySelector('[aria-current="page"]');
+    if(!cur || nav.scrollWidth <= nav.clientWidth) return;
+    var n = nav.getBoundingClientRect(), c = cur.getBoundingClientRect();
+    nav.scrollLeft += (c.left - n.left) - (n.width - c.width) / 2;
+  }
   if(document.readyState === "loading") document.addEventListener("DOMContentLoaded", ready);
   else ready();
 
