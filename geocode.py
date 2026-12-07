@@ -1,0 +1,176 @@
+"""Place a gallery on the map, accurately or not at all.
+
+Tried in order:
+1. NSW Spatial Services address points (the state's official address
+   register, CC BY 4.0, free, no key). Exact to the property.
+2. OpenStreetMap (Nominatim) by gallery name, accepted only when the match
+   is tagged as a gallery, museum, arts centre or library, inside Greater
+   Sydney, and its name resembles ours.
+3. OpenStreetMap by address, accepted only when the match has the house
+   number we asked for.
+
+Nominatim answers an address it cannot place exactly with the middle of the
+street, which on Pacific Highway can be kilometres from the gallery. That
+answer is never accepted: no pin is better than a wrong pin.
+"""
+from __future__ import annotations
+
+import difflib
+import re
+import time
+
+import requests
+
+NSW_URL = ("https://portal.spatial.nsw.gov.au/server/rest/services/"
+           "NSW_Geocoded_Addressing_Theme/FeatureServer/1/query")
+NOMINATIM_URL = "https://nominatim.openstreetmap.org/search"
+USER_AGENT = "art-openings-syd/1.0 (github.com/SurlyKM/art-openings-syd)"
+SYDNEY_VIEWBOX = "150.5,-33.4,151.4,-34.2"   # lon/lat corners of Greater Sydney
+
+ART_PLACE_TYPES = {"gallery", "art_gallery", "museum", "arts_centre", "library",
+                   "exhibition_centre"}
+
+STREET_TYPES = {
+    "st": "STREET", "street": "STREET", "rd": "ROAD", "road": "ROAD",
+    "ave": "AVENUE", "av": "AVENUE", "avenue": "AVENUE", "pl": "PLACE", "place": "PLACE",
+    "ln": "LANE", "la": "LANE", "lane": "LANE", "hwy": "HIGHWAY", "highway": "HIGHWAY",
+    "pde": "PARADE", "parade": "PARADE", "cres": "CRESCENT", "crescent": "CRESCENT",
+    "dr": "DRIVE", "drive": "DRIVE", "tce": "TERRACE", "terrace": "TERRACE",
+    "cct": "CIRCUIT", "circuit": "CIRCUIT", "sq": "SQUARE", "square": "SQUARE",
+    "bvd": "BOULEVARD", "blvd": "BOULEVARD", "boulevard": "BOULEVARD", "way": "WAY",
+    "cl": "CLOSE", "close": "CLOSE", "wharf": "WHARF", "row": "ROW", "walk": "WALK",
+    "plaza": "PLAZA", "esp": "ESPLANADE", "esplanade": "ESPLANADE",
+}
+_UNIT = re.compile(r"^\s*(?:(?:shop|suite|unit|level|lvl|ground floor|upper level|lower ground|"
+                   r"lower level|first floor|floor|building|gate)\s*[\w-]*\s*,?\s*)+", re.I)
+# "12/85 McLachlan Ave", "5/4 Jabez St", "177-185 William St", "243a Liverpool St"
+_STREET = re.compile(r"^(?:[A-Z]?\d+[A-Z]?\s*/\s*)?(\d+)([A-Z]?)(?:\s*-\s*\d+[A-Z]?)?\s+(.+)$", re.I)
+
+
+class GeocodeBlocked(Exception):
+    """Nominatim stopped answering; stop geocoding for this run."""
+
+
+def parse_address(address: str):
+    """'Level 1, 48 Alfred St South' -> (48, '', 'ALFRED STREET SOUTH'). None if no number."""
+    a = address.split(",")
+    for part in a:
+        part = _UNIT.sub("", part).strip()
+        m = _STREET.match(part)
+        if not m:
+            continue
+        words = m.group(3).split()
+        out = []
+        for i, w in enumerate(words):
+            key = w.lower().rstrip(".")
+            # only the street-type word expands ("St" in "St Johns Rd" is Saint)
+            if i > 0 and key in STREET_TYPES and not out[-1] in STREET_TYPES.values():
+                out.append(STREET_TYPES[key])
+            else:
+                out.append(w.upper().rstrip("."))
+        return int(m.group(1)), m.group(2).upper(), " ".join(out)
+    return None
+
+
+def _nsw(where: str):
+    r = requests.get(NSW_URL, params={
+        "where": where, "outFields": "address,housenumber", "outSR": 4326,
+        "f": "json", "resultRecordCount": 500}, timeout=30)
+    r.raise_for_status()
+    return r.json().get("features", [])
+
+
+def _covers(housenumber: str, n: int, suffix: str) -> bool:
+    m = re.match(r"^(\d+)([A-Z]?)(?:-(\d+)[A-Z]?)?$", (housenumber or "").upper())
+    if not m:
+        return False
+    lo, sfx, hi = int(m.group(1)), m.group(2), m.group(3)
+    if hi:
+        return lo <= n <= int(hi)
+    return lo == n and (sfx == suffix or not suffix)
+
+
+def nsw_lookup(address: str, suburb: str):
+    """Official NSW address point for a street address, or None."""
+    parsed = parse_address(address or "")
+    if not parsed or not suburb:
+        return None
+    n, suffix, street = parsed
+    sub = suburb.upper().replace("'", "''")
+    st = street.replace("'", "''")
+    try:
+        feats = _nsw(f"address = '{n}{suffix} {st} {sub}'")
+        if not feats:
+            # ranges ("89-97 CAMPBELL STREET") and lettered numbers
+            feats = [f for f in _nsw(f"address LIKE '%{st} {sub}'")
+                     if _covers(f["attributes"].get("housenumber"), n, suffix)]
+    except Exception as e:
+        print(f"[geocode] NSW lookup failed for '{address}, {suburb}': {e}")
+        return None
+    if not feats:
+        return None
+    g = feats[0]["geometry"]
+    return g["y"], g["x"]
+
+
+def _nominatim(params):
+    resp = requests.get(NOMINATIM_URL, params={**params, "format": "json", "limit": 3,
+                                               "addressdetails": 1, "countrycodes": "au"},
+                        headers={"User-Agent": USER_AGENT}, timeout=15)
+    time.sleep(1.1)   # usage policy: one request a second, failures included
+    if resp.status_code in (403, 429) or "json" not in resp.headers.get("Content-Type", ""):
+        raise GeocodeBlocked(f"HTTP {resp.status_code} {resp.headers.get('Content-Type', '')}")
+    resp.raise_for_status()
+    return resp.json()
+
+
+def _norm(s: str) -> str:
+    s = re.sub(r"[^a-z0-9 ]", "", (s or "").lower().replace("&", "and"))
+    return re.sub(r"\b(the|gallery|galleries|art|space)\b", " ", s).split().__str__()
+
+
+def _similar(a: str, b: str) -> bool:
+    a2, b2 = _norm(a), _norm(b)
+    return difflib.SequenceMatcher(None, a2, b2).ratio() >= 0.75 or \
+        (len(a2) > 6 and (a2 in b2 or b2 in a2))
+
+
+def osm_by_name(name: str, suburb: str):
+    """An OpenStreetMap place with this name tagged as an art venue, or None."""
+    for q in dict.fromkeys(x for x in (f"{name}, {suburb}" if suburb else "", name) if x):
+        for r in _nominatim({"q": q, "viewbox": SYDNEY_VIEWBOX, "bounded": 1}):
+            if r.get("type") in ART_PLACE_TYPES and _similar(r.get("name") or "", name):
+                return float(r["lat"]), float(r["lon"])
+    return None
+
+
+def osm_by_address(address: str, suburb: str):
+    """An OpenStreetMap match carrying the house number we asked for, or None."""
+    parsed = parse_address(address or "")
+    if not parsed:
+        return None
+    n, suffix, street = parsed
+    q = ", ".join(p for p in (f"{n}{suffix} {street.title()}", suburb, "NSW") if p)
+    for r in _nominatim({"q": q}):
+        hn = (r.get("address") or {}).get("house_number", "")
+        if _covers(hn.replace(" ", ""), n, suffix):
+            return float(r["lat"]), float(r["lon"])
+    return None
+
+
+def locate(gallery: dict):
+    """(lat, lng, method) for a gallery, or (None, None, '') if it cannot be placed exactly.
+
+    Raises GeocodeBlocked when Nominatim refuses requests.
+    """
+    address, suburb, name = gallery.get("address", ""), gallery.get("suburb", ""), gallery.get("name", "")
+    hit = nsw_lookup(address, suburb)
+    if hit:
+        return hit[0], hit[1], "nsw-address"
+    hit = osm_by_name(name, suburb) if name else None
+    if hit:
+        return hit[0], hit[1], "osm-place"
+    hit = osm_by_address(address, suburb)
+    if hit:
+        return hit[0], hit[1], "osm-address"
+    return None, None, ""
