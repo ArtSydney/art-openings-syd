@@ -11,7 +11,9 @@ from instagram import fetch_instagram
 from parse import parse_result, is_exhibition, is_current
 from state import load_state, save_state, set_record, sweep_closed
 from dedup import is_duplicate
-from notify import notify_new_exhibition, check_alerts
+from notify import notify_new_exhibition, check_alerts, flush_new_exhibitions, send_alert
+from galleries import load_galleries, fuzzy_match_gallery
+import health
 from build_data import build
 
 
@@ -110,6 +112,8 @@ def run():
     # 4. Filter and parse
     new_count = 0
     updated_count = 0
+    unmatched_count = 0
+    galleries = load_galleries()
 
     for raw in raw_results:
         # Quick relevance filter (skip for pre-curated sources)
@@ -152,8 +156,21 @@ def run():
         if record_id in state:
             continue
 
+        # Only exhibitions at a gallery on the curated list go live. In Dec
+        # 2026, 97% of Instagram records matched one; the rest were mostly
+        # scraping debris posing as venues ("Opening Hours Free admission",
+        # "Shopping,", bare suburbs). Unmatched records are kept, hidden, as
+        # needs_review: a real new venue is added to galleries.json by review
+        # (ArtsReviewer's discover task proposes them), never invented here.
+        gallery_key = fuzzy_match_gallery(galleries, venue) if venue else None
+        if gallery_key:
+            record["gallery_id"] = gallery_key
+
         # Determine status
-        if not record["start_date"] and not record["opening_date"]:
+        if not gallery_key:
+            record["status"] = "needs_review"
+            unmatched_count += 1
+        elif not record["start_date"] and not record["opening_date"]:
             record["status"] = "needs_review"
         else:
             # Mark already-ended exhibitions as closed immediately
@@ -174,7 +191,9 @@ def run():
         if record["status"] == "active":
             notify_new_exhibition(record)
 
-    print(f"\n[pipeline] {new_count} new exhibitions added")
+    print(f"\n[pipeline] {new_count} new exhibitions added"
+          f"{f' ({unmatched_count} held for review: venue not a known gallery)' if unmatched_count else ''}")
+    flush_new_exhibitions()
 
     # 5. Merge hand-entered exhibitions
     merge_manual(state)
@@ -191,6 +210,9 @@ def run():
     # 9. Update gallery database
     from galleries import update_galleries
     update_galleries(state)
+
+    # 10. Say so, loudly, if any source failed this run
+    health.flush(send_alert)
 
     print(f"\n[done] Pipeline complete")
 

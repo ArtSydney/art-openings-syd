@@ -15,6 +15,8 @@ import os
 import re
 import time
 import requests
+
+import health
 from datetime import datetime, timezone
 from PIL import Image
 import pytesseract
@@ -339,13 +341,23 @@ def check_token_expiry():
             params={"input_token": IG_ACCESS_TOKEN, "access_token": IG_ACCESS_TOKEN},
             timeout=15,
         )
-        if resp.status_code != 200:
+        body = resp.json() if resp.content else {}
+        data = body.get("data", {})
+        if resp.status_code != 200 or "error" in body or not data.get("is_valid", True):
+            # A dead token used to return here silently, the one case where
+            # the warning matters most.
+            err = (body.get("error") or data.get("error") or {}).get("message", f"HTTP {resp.status_code}")
+            health.report("instagram", f"access token rejected: {err}. "
+                          "Renew it (ArtsReviewer tools/ig_token.py)")
             return
 
-        data = resp.json().get("data", {})
-        expires_at = data.get("data_access_expires_at") or data.get("expires_at")
-        if not expires_at:
+        # The token stops working at expires_at (60 days for a long-lived user
+        # token). data_access_expires_at is the 90-day data-access window and
+        # comes later; preferring it made this warn ~30 days after death.
+        stamps = [t for t in (data.get("expires_at"), data.get("data_access_expires_at")) if t]
+        if not stamps:
             return
+        expires_at = min(stamps)
 
         expiry = datetime.fromtimestamp(expires_at, tz=timezone.utc)
         days_left = (expiry - datetime.now(tz=timezone.utc)).days
@@ -410,6 +422,7 @@ def fetch_instagram():
 
             if resp.status_code != 200:
                 print(f"[instagram] API error: {resp.status_code} {resp.text[:200]}")
+                health.report("instagram", f"API error {resp.status_code}: {resp.text[:150]}")
                 return results
 
             data = resp.json()
@@ -501,5 +514,6 @@ def fetch_instagram():
 
     except Exception as e:
         print(f"[instagram] Error: {e}")
+        health.report("instagram", e)
 
     return results

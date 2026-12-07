@@ -4,7 +4,7 @@ import json
 import os
 from datetime import datetime, timezone
 
-from state import load_state
+from state import NO_END_DATE_DAYS, load_state
 from galleries import load_galleries, fuzzy_match_gallery
 
 
@@ -58,7 +58,7 @@ def build():
 
     today = datetime.now(tz=timezone.utc).strftime("%Y-%m-%d")
 
-    # Auto-close entries with no end_date that are older than 14 days.
+    # Auto-close entries with no end_date once NO_END_DATE_DAYS past their start.
     # Without an end_date they'd stay "on now" forever.
     # Also close entries whose end_date is in the past.
     for rec in records:
@@ -68,15 +68,16 @@ def build():
         if rec.get("end_date") and rec["end_date"] < today:
             rec["status"] = "closed"
             continue
-        # No end_date and older than 14 days = closed
+        # No end_date and more than NO_END_DATE_DAYS past start = closed
         if not rec.get("end_date"):
-            start = rec.get("start_date") or rec.get("opening_date")
+            start = (rec.get("start_date") or rec.get("opening_date")
+                     or (rec.get("first_seen") or "")[:10])
             if not start:
                 continue
             try:
                 age = (datetime.now(tz=timezone.utc).date()
                        - datetime.fromisoformat(start).date()).days
-                if age > 14:
+                if age > NO_END_DATE_DAYS:
                     rec["status"] = "closed"
             except (ValueError, TypeError):
                 pass

@@ -288,7 +288,7 @@ def parse_result(raw):
     # Extract location info
     venue = raw.get("venue_hint", "") or extract_venue(combined_text, title)
     suburb = raw.get("suburb_hint", "") or extract_suburb(combined_text)
-    address = extract_address(combined_text)
+    address = raw.get("address_hint", "") or extract_address(combined_text)
 
     # Use date hints from Instagram OCR if available
     if raw.get("start_date_hint"):
@@ -309,8 +309,8 @@ def parse_result(raw):
 
     # Extract people and links
     artist = raw.get("artist_hint", "") or extract_artist(combined_text, title)
-    website = extract_website(combined_text, url)
-    instagram = extract_instagram(combined_text)
+    website = raw.get("website_hint", "") or extract_website(combined_text, url)
+    instagram = raw.get("instagram_hint", "") or extract_instagram(combined_text)
 
     # Build description from snippet, cleaned up
     description = snippet[:300].strip()

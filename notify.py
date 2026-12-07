@@ -2,6 +2,8 @@
 
 import json
 import os
+import time
+
 import requests
 from datetime import datetime, timezone
 
@@ -16,27 +18,76 @@ COLOR_DIGEST = 0x355C7D    # Navy - weekly digest
 _webhook_warned = False
 
 
-def send_embed(embed):
-    """Send a single embed to Discord."""
+def send_embed(embed, content=None):
+    """Send a single embed to Discord, paced and retried on rate limits.
+
+    Discord allows a webhook about 5 posts per 2 seconds. A run that finds
+    dozens of new exhibitions used to post them back to back and lose the
+    tail to HTTP 429 (Dec 2026: 55 new, 5 dropped). Now: a short pause after
+    every post, and on 429 wait as long as Discord asks, up to 3 tries.
+    """
     global _webhook_warned
     if not DISCORD_WEBHOOK_URL or not DISCORD_WEBHOOK_URL.startswith("https://"):
         if not _webhook_warned:
             print("[notify] No valid webhook URL, notifications disabled")
             _webhook_warned = True
         return
-    try:
-        resp = requests.post(
-            DISCORD_WEBHOOK_URL,
-            json={"embeds": [embed]},
-            timeout=10,
-        )
-        resp.raise_for_status()
-    except Exception as e:
-        print(f"[notify] Error: {e}")
+    payload = {"embeds": [embed]} if embed else {}
+    if content:
+        payload["content"] = content
+    for attempt in range(3):
+        try:
+            resp = requests.post(DISCORD_WEBHOOK_URL, json=payload, timeout=10)
+            if resp.status_code == 429:
+                try:
+                    wait = float(resp.json().get("retry_after", 2))
+                except ValueError:
+                    wait = float(resp.headers.get("Retry-After", 2))
+                time.sleep(min(wait, 30) + 0.25)
+                continue
+            resp.raise_for_status()
+            time.sleep(0.5)
+            return
+        except Exception as e:
+            print(f"[notify] Error: {e}")
+            return
+    print("[notify] Error: still rate-limited after 3 tries, message dropped")
+
+
+# One run can discover far more than anyone wants pinged about individually
+# (e.g. a source coming back after an outage). Past this many, the rest are
+# folded into one summary message by flush_new_exhibitions().
+MAX_NEW_NOTICES = 15
+_overflow = []
+_sent_new = 0
+
+
+def flush_new_exhibitions():
+    """Post one summary for new exhibitions beyond MAX_NEW_NOTICES."""
+    if not _overflow:
+        return
+    names = ", ".join(t[:40] for t in _overflow[:10])
+    more = f" and {len(_overflow) - 10} more" if len(_overflow) > 10 else ""
+    send_embed({
+        "title": f"+{len(_overflow)} more new exhibitions",
+        "description": f"{names}{more}",
+        "color": COLOR_DIGEST,
+    })
+    _overflow.clear()
+
+
+def send_alert(text):
+    """A plain-text warning about the pipeline itself (a source is broken)."""
+    send_embed(None, content=f"\u26a0\ufe0f **art-openings-syd**: {text}")
 
 
 def notify_new_exhibition(record):
     """Send notification for a newly discovered exhibition."""
+    global _sent_new
+    if _sent_new >= MAX_NEW_NOTICES:
+        _overflow.append(record.get("title", "Untitled"))
+        return
+    _sent_new += 1
     title = record.get("title", "Untitled")
     venue = record.get("venue", "")
     suburb = record.get("suburb", "")
