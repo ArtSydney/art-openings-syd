@@ -5,8 +5,8 @@
     "address": "Art Gallery Rd, The Domain",
     "suburb": "Sydney",
     "postcode": "2000",
-    "latitude": null,
-    "longitude": null,
+    "latitude": -33.8686067,
+    "longitude": 151.2174176,
     "website": "https://www.artgallery.nsw.gov.au",
     "instagram": "@artgalleryofnsw",
     "email": "ticketing@ag.nsw.gov.au",
@@ -16,7 +16,9 @@
     "accessibility": "The lift to lower level 3 in the Naala Nura building is temporarily out of service.",
     "source": "seed",
     "last_verified": "2026-08-16",
-    "geocode_failed": "2026-12-07"
+    "address_source": "seed",
+    "geocoded_by": "osm-place",
+    "geocoded_address": "Art Gallery Rd, The Domain|Sydney"
   },
   "museum_of_contemporary_art_australia": {
     "name": "Museum of Contemporary Art Australia",
@@ -24,8 +26,8 @@
     "address": "140 George St",
     "suburb": "The Rocks",
     "postcode": "2000",
-    "latitude": -33.8599007,
-    "longitude": 151.2088286,
+    "latitude": -33.85995291131519,
+    "longitude": 151.20903689776037,
     "website": "https://www.mca.com.au",
     "instagram": "@mca_australia",
     "email": "",
@@ -34,7 +36,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "140 George St|The Rocks"
   },
   "white_rabbit": {
     "name": "White Rabbit Gallery",
@@ -42,8 +47,8 @@
     "address": "30 Balfour St",
     "suburb": "Chippendale",
     "postcode": "2008",
-    "latitude": -33.8864969,
-    "longitude": 151.2002609,
+    "latitude": -33.88653623839142,
+    "longitude": 151.20025987144598,
     "website": "https://www.whiterabbitcollection.org",
     "instagram": "@whiterabbitgallery",
     "email": "info@whiterabbitcollection.org",
@@ -52,7 +57,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "30 Balfour St|Chippendale"
   },
   "artspace": {
     "name": "Artspace",
@@ -60,8 +68,8 @@
     "address": "43-51 Cowper Wharf Roadway",
     "suburb": "Woolloomooloo",
     "postcode": "2000",
-    "latitude": -33.8686199,
-    "longitude": 151.2190531,
+    "latitude": -33.86953706360181,
+    "longitude": 151.22069268050564,
     "website": "https://www.artspace.org.au",
     "instagram": "@artspacesydney",
     "email": "",
@@ -70,7 +78,10 @@
     "entry": "free",
     "accessibility": "Artspace is universally accessible. The entrance to Artspace is easily accessible for wheelchairs, prams and buggies due to the ground-floor location. There is lift access from the ground floor to the first and second floors in The Gunnery building.",
     "source": "seed",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "43-51 Cowper Wharf Roadway|Woolloomooloo"
   },
   "carriageworks": {
     "name": "Carriageworks",
@@ -78,8 +89,8 @@
     "address": "245 Wilson St",
     "suburb": "Eveleigh",
     "postcode": "2008",
-    "latitude": -33.8941553,
-    "longitude": 151.1916021,
+    "latitude": -33.89543200229598,
+    "longitude": 151.1940862616396,
     "website": "https://www.carriageworks.com.au",
     "instagram": "@carriageworks",
     "email": "",
@@ -88,7 +99,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "245 Wilson St|Eveleigh"
   },
   "national_art_school": {
     "name": "National Art School Gallery",
@@ -96,8 +110,8 @@
     "address": "156 Forbes St",
     "suburb": "Darlinghurst",
     "postcode": "2010",
-    "latitude": -33.8792507,
-    "longitude": 151.2180245,
+    "latitude": -33.879770782675386,
+    "longitude": 151.21865898633058,
     "website": "https://www.nas.edu.au",
     "instagram": "@nas_au",
     "email": "enquiries@nas.edu.au",
@@ -106,7 +120,10 @@
     "entry": "free",
     "accessibility": "Should you require accessible parking, please contact us at enquiries@nas.edu.au or on +61 2 9339 8744 for us to arrange prior to your visit.",
     "source": "seed",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "156 Forbes St|Darlinghurst"
   },
   "unsw": {
     "name": "UNSW Galleries",
@@ -114,8 +131,8 @@
     "address": "Cnr Oxford St & Greens Rd",
     "suburb": "Paddington",
     "postcode": "",
-    "latitude": null,
-    "longitude": null,
+    "latitude": -33.8836122,
+    "longitude": 151.2204888,
     "website": "https://www.unsw.edu.au/unsw-galleries",
     "instagram": "@unswgalleries",
     "email": "",
@@ -125,16 +142,18 @@
     "accessibility": "",
     "source": "seed",
     "last_verified": "2026-08-16",
-    "geocode_failed": "2026-12-07"
+    "address_source": "seed",
+    "geocoded_by": "osm-place",
+    "geocoded_address": "Cnr Oxford St & Greens Rd|Paddington"
   },
   "uts": {
     "name": "UTS Gallery",
     "type": "university",
-    "address": "702 Harris St",
+    "address": "Level 4, 702 Harris St",
     "suburb": "Ultimo",
     "postcode": "2007",
-    "latitude": -33.8830695,
-    "longitude": 151.2021652,
+    "latitude": -33.88308841380398,
+    "longitude": 151.20219315912513,
     "website": "https://www.uts.edu.au/uts-art",
     "instagram": "@utsengage",
     "email": "",
@@ -143,16 +162,19 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "Level 4, 702 Harris St|Ultimo"
   },
   "chau_chak_wing_museum": {
     "name": "Chau Chak Wing Museum",
     "type": "university",
-    "address": "University of Sydney",
+    "address": "University of Sydney, University Place",
     "suburb": "Camperdown",
     "postcode": "2050",
-    "latitude": -33.8889072,
-    "longitude": 151.1894111,
+    "latitude": -33.8852882,
+    "longitude": 151.190496,
     "website": "https://www.sydney.edu.au/museum",
     "instagram": "@chauchakwingmuseum",
     "email": "ccwm.info@sydney.edu.au",
@@ -161,7 +183,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "osm-place",
+    "geocoded_address": "University of Sydney, University Place|Camperdown"
   },
   "sh_ervin": {
     "name": "S.H. Ervin Gallery",
@@ -180,7 +205,8 @@
     "accessibility": "",
     "source": "seed",
     "last_verified": "2026-08-16",
-    "geocode_failed": "2026-12-07"
+    "geocode_failed": "2026-12-08",
+    "address_source": "seed"
   },
   "roslyn_oxley9": {
     "name": "Roslyn Oxley9 Gallery",
@@ -188,8 +214,8 @@
     "address": "8 Soudan Ln",
     "suburb": "Paddington",
     "postcode": "2021",
-    "latitude": -33.8824872,
-    "longitude": 151.2341065,
+    "latitude": -33.88269865158987,
+    "longitude": 151.23414622479808,
     "website": "https://www.roslynoxley9.com.au",
     "instagram": "@roslynoxley9",
     "email": "",
@@ -198,7 +224,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "8 Soudan Ln|Paddington"
   },
   "sullivan_and_strumpf": {
     "name": "Sullivan+Strumpf",
@@ -206,8 +235,8 @@
     "address": "799 Elizabeth St",
     "suburb": "Zetland",
     "postcode": "2017",
-    "latitude": -33.9064697,
-    "longitude": 151.206626,
+    "latitude": -33.90645244510183,
+    "longitude": 151.20665417396143,
     "website": "https://sullivanstrumpf.com",
     "instagram": "@sullivanstrumpf",
     "email": "",
@@ -216,7 +245,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "799 Elizabeth St|Zetland"
   },
   "martin_browne_contemporary": {
     "name": "Martin Browne Contemporary",
@@ -224,8 +256,8 @@
     "address": "15 Hampden St",
     "suburb": "Paddington",
     "postcode": "2021",
-    "latitude": -33.8818994,
-    "longitude": 151.2337593,
+    "latitude": -33.88135846440954,
+    "longitude": 151.2329050180784,
     "website": "https://www.martinbrownecontemporary.com",
     "instagram": "@martinbrownecontemporary",
     "email": "gallery@martinbrownecontemporary.com",
@@ -234,7 +266,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "15 Hampden St|Paddington"
   },
   "olsen": {
     "name": "Olsen Gallery",
@@ -242,8 +277,8 @@
     "address": "63 Jersey Rd",
     "suburb": "Woollahra",
     "postcode": "2025",
-    "latitude": -33.8837942,
-    "longitude": 151.2381052,
+    "latitude": -33.88818802202889,
+    "longitude": 151.23532186887508,
     "website": "https://www.olsengallery.com",
     "instagram": "@olsengallery",
     "email": "",
@@ -252,35 +287,19 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-16"
-  },
-  "sarah_cottier": {
-    "name": "Sarah Cottier Gallery",
-    "type": "commercial",
-    "address": "6 MacDonald St",
-    "suburb": "Alexandria",
-    "postcode": "",
-    "latitude": null,
-    "longitude": null,
-    "website": "https://www.sarahcottiergallery.com",
-    "instagram": "@sarahcottiergallery",
-    "email": "mail@sarahcottiergallery.com",
-    "phone": "",
-    "hours": "",
-    "entry": "free",
-    "accessibility": "",
-    "source": "seed",
     "last_verified": "2026-08-16",
-    "geocode_failed": "2026-12-07"
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "63 Jersey Rd|Woollahra"
   },
   "darren_knight": {
     "name": "Darren Knight Gallery",
     "type": "commercial",
     "address": "840 Elizabeth St",
-    "suburb": "Redfern",
-    "postcode": "2016",
-    "latitude": -33.8945273,
-    "longitude": 151.2070909,
+    "suburb": "Waterloo",
+    "postcode": "2017",
+    "latitude": -33.9028140907765,
+    "longitude": 151.20580339303055,
     "website": "https://www.darrenknightgallery.com",
     "instagram": "@darrenknightgallery",
     "email": "info@darrenknightgallery.com",
@@ -289,16 +308,19 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "840 Elizabeth St|Waterloo"
   },
   "michael_reid_sydney": {
     "name": "Michael Reid Sydney",
     "type": "commercial",
-    "address": "44 Roylston St",
+    "address": "109 Shepherd St",
     "suburb": "Chippendale",
     "postcode": "2008",
-    "latitude": null,
-    "longitude": null,
+    "latitude": -33.88765397509999,
+    "longitude": 151.19510188971333,
     "website": "https://www.michaelreid.com.au",
     "instagram": "@michaelreidsydney",
     "email": "info@michaelreid.com.au",
@@ -308,16 +330,18 @@
     "accessibility": "",
     "source": "seed",
     "last_verified": "2026-08-16",
-    "geocode_failed": "2026-12-07"
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "109 Shepherd St|Chippendale"
   },
   "king_street_gallery_on_william": {
     "name": "King Street Gallery on William",
     "type": "commercial",
-    "address": "177 William St",
+    "address": "177-185 William St",
     "suburb": "Darlinghurst",
     "postcode": "2010",
-    "latitude": -33.8750811,
-    "longitude": 151.2196333,
+    "latitude": -33.87507871249362,
+    "longitude": 151.2196249986545,
     "website": "https://www.kingstreetgallery.com.au",
     "instagram": "@kingstreetgallery",
     "email": "art@kingstreetgallery.com",
@@ -326,16 +350,19 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "177-185 William St|Darlinghurst"
   },
   "dominik_mersch": {
     "name": "Dominik Mersch Gallery",
     "type": "commercial",
-    "address": "2 Danks St",
+    "address": "1/75 McLachlan Ave",
     "suburb": "Rushcutters Bay",
     "postcode": "",
-    "latitude": null,
-    "longitude": null,
+    "latitude": -33.87818469575967,
+    "longitude": 151.22638824105377,
     "website": "https://www.dmgart.com.au",
     "instagram": "@dominikmerschgallery",
     "email": "",
@@ -345,7 +372,9 @@
     "accessibility": "",
     "source": "seed",
     "last_verified": "2026-08-16",
-    "geocode_failed": "2026-12-07"
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "1/75 McLachlan Ave|Rushcutters Bay"
   },
   "nanda/hobbs": {
     "name": "Nanda/Hobbs",
@@ -353,8 +382,8 @@
     "address": "12-14 Meagher St",
     "suburb": "Chippendale",
     "postcode": "2008",
-    "latitude": -33.8872863,
-    "longitude": 151.1995553,
+    "latitude": -33.88728761741023,
+    "longitude": 151.19955582223187,
     "website": "https://www.nandahobbs.com",
     "instagram": "@nandahobbs",
     "email": "info@nandahobbs.com",
@@ -363,16 +392,19 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "12-14 Meagher St|Chippendale"
   },
   "china_heights": {
     "name": "China Heights Gallery",
     "type": "commercial",
-    "address": "16-28 Foster St",
+    "address": "Level 3, 16-28 Foster St",
     "suburb": "Surry Hills",
     "postcode": "2010",
-    "latitude": -33.8799065,
-    "longitude": 151.2103795,
+    "latitude": -33.87990571753024,
+    "longitude": 151.2103612094236,
     "website": "https://chinaheights.com",
     "instagram": "@chinaheights",
     "email": "",
@@ -381,16 +413,19 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "Level 3, 16-28 Foster St|Surry Hills"
   },
   "ames_yavuz": {
     "name": "Ames Yavuz",
     "type": "commercial",
-    "address": "56-64 Foster St",
+    "address": "114 Commonwealth St",
     "suburb": "Surry Hills",
     "postcode": "2010",
-    "latitude": -33.8797985,
-    "longitude": 151.2102246,
+    "latitude": -33.880719897546804,
+    "longitude": 151.21112386472677,
     "website": "https://www.amesyavuz.com",
     "instagram": "@amesyavuz",
     "email": "",
@@ -399,16 +434,19 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "114 Commonwealth St|Surry Hills"
   },
   "curatorial_and_co": {
     "name": "Curatorial+Co.",
     "type": "commercial",
-    "address": "12/85 McLachlan Ave",
+    "address": "Shop G01/02, 80 William St",
     "suburb": "Woolloomooloo",
     "postcode": "2010",
-    "latitude": -33.8768446,
-    "longitude": 151.2284332,
+    "latitude": -33.874005679294385,
+    "longitude": 151.21589760557134,
     "website": "https://www.curatorialandco.com",
     "instagram": "@curatorialandco",
     "email": "",
@@ -417,16 +455,19 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "Shop G01/02, 80 William St|Woolloomooloo"
   },
   "piermarq": {
     "name": "Piermarq",
     "type": "commercial",
-    "address": "148 Queen St",
-    "suburb": "Woollahra",
-    "postcode": "2025",
-    "latitude": -33.8876361,
-    "longitude": 151.2414475,
+    "address": "23 Foster St",
+    "suburb": "Surry Hills",
+    "postcode": "2010",
+    "latitude": -33.87978338577244,
+    "longitude": 151.2099244036167,
     "website": "https://www.piermarq.com",
     "instagram": "@piermarqart",
     "email": "",
@@ -435,16 +476,19 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "23 Foster St|Surry Hills"
   },
   "the_commercial": {
     "name": "The Commercial Gallery",
     "type": "commercial",
-    "address": "2/4 Wells St",
+    "address": "5/4 Jabez St",
     "suburb": "Marrickville",
     "postcode": "2024",
-    "latitude": null,
-    "longitude": null,
+    "latitude": -33.90413887723009,
+    "longitude": 151.16435743808483,
     "website": "https://thecommercialgallery.com",
     "instagram": "@thecommercialgallery",
     "email": "",
@@ -454,13 +498,15 @@
     "accessibility": "",
     "source": "seed",
     "last_verified": "2026-08-16",
-    "geocode_failed": "2026-12-07"
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "5/4 Jabez St|Marrickville"
   },
   "station_sydney": {
     "name": "STATION Sydney",
     "type": "commercial",
-    "address": "7 Short St",
-    "suburb": "Alexandria",
+    "address": "91 Campbell St",
+    "suburb": "Surry Hills",
     "postcode": "2010",
     "latitude": null,
     "longitude": null,
@@ -473,7 +519,8 @@
     "accessibility": "",
     "source": "seed",
     "last_verified": "2026-08-16",
-    "geocode_failed": "2026-12-07"
+    "geocode_failed": "2026-12-08",
+    "address_source": "seed"
   },
   "schmick_contemporary": {
     "name": "Schmick Contemporary",
@@ -481,8 +528,8 @@
     "address": "Level 1/2-16 Quay St",
     "suburb": "Haymarket",
     "postcode": "2000",
-    "latitude": -33.8817953,
-    "longitude": 151.2034315,
+    "latitude": -33.88016855905778,
+    "longitude": 151.20323065937933,
     "website": "",
     "instagram": "@schmickcontemporary",
     "email": "",
@@ -491,13 +538,16 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "Level 1/2-16 Quay St|Haymarket"
   },
   "nsmith": {
     "name": "N.Smith Gallery",
     "type": "commercial",
-    "address": "68 Riley St",
-    "suburb": "Darlinghurst",
+    "address": "15 Foster St",
+    "suburb": "Surry Hills",
     "postcode": "2010",
     "latitude": -33.8790464,
     "longitude": 151.2140717,
@@ -509,7 +559,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "unconfirmed",
+    "geocode_failed": "2026-12-08"
   },
   "firstdraft": {
     "name": "Firstdraft",
@@ -517,8 +570,8 @@
     "address": "13-17 Riley St",
     "suburb": "Woolloomooloo",
     "postcode": "2000",
-    "latitude": -33.8724302,
-    "longitude": 151.2157804,
+    "latitude": -33.872643074010185,
+    "longitude": 151.21556204798185,
     "website": "https://firstdraft.org.au",
     "instagram": "@firstdraft_",
     "email": "",
@@ -527,16 +580,19 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "13-17 Riley St|Woolloomooloo"
   },
   "verge": {
     "name": "Verge Gallery",
     "type": "university",
-    "address": "Jane Foss Russell Building, City Rd",
-    "suburb": "Camperdown",
-    "postcode": "",
-    "latitude": null,
-    "longitude": null,
+    "address": "Jane Foss Russell Plaza, City Rd",
+    "suburb": "Darlington",
+    "postcode": "2008",
+    "latitude": -33.8890049,
+    "longitude": 151.1913429,
     "website": "https://www.vergegallery.net",
     "instagram": "@vergegallery",
     "email": "",
@@ -546,7 +602,9 @@
     "accessibility": "",
     "source": "seed",
     "last_verified": "2026-08-16",
-    "geocode_failed": "2026-12-07"
+    "address_source": "seed",
+    "geocoded_by": "osm-place",
+    "geocoded_address": "Jane Foss Russell Plaza, City Rd|Darlington"
   },
   "4a_centre_for_contemporary_asian_art": {
     "name": "4A Centre for Contemporary Asian Art",
@@ -554,8 +612,8 @@
     "address": "181-187 Hay St",
     "suburb": "Haymarket",
     "postcode": "2000",
-    "latitude": -33.8799978,
-    "longitude": 151.2065087,
+    "latitude": -33.87998324667325,
+    "longitude": 151.20583650672856,
     "website": "https://www.4a.com.au",
     "instagram": "@4a_aus",
     "email": "hello@4a.com.au",
@@ -564,7 +622,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "181-187 Hay St|Haymarket"
   },
   "cement_fondu": {
     "name": "Cement Fondu",
@@ -572,8 +633,8 @@
     "address": "36 Gosbell St",
     "suburb": "Paddington",
     "postcode": "2021",
-    "latitude": -33.8792991,
-    "longitude": 151.2264488,
+    "latitude": -33.8793237485226,
+    "longitude": 151.2258258408887,
     "website": "https://cementfondu.org",
     "instagram": "@cementfondu",
     "email": "hello@cementfondu.com",
@@ -582,7 +643,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "36 Gosbell St|Paddington"
   },
   "airspace_projects": {
     "name": "Airspace Projects",
@@ -590,8 +654,8 @@
     "address": "10 Junction St",
     "suburb": "Marrickville",
     "postcode": "2204",
-    "latitude": -33.9175162,
-    "longitude": 151.156083,
+    "latitude": -33.91747727944053,
+    "longitude": 151.15641218794312,
     "website": "https://www.airspaceprojects.com",
     "instagram": "@airspaceprojects",
     "email": "",
@@ -600,7 +664,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "10 Junction St|Marrickville"
   },
   "articulate_project_space": {
     "name": "Articulate Project Space",
@@ -608,8 +675,8 @@
     "address": "497 Parramatta Rd",
     "suburb": "Leichhardt",
     "postcode": "2040",
-    "latitude": -33.8878628,
-    "longitude": 151.159195,
+    "latitude": -33.888618723384425,
+    "longitude": 151.15401958447268,
     "website": "https://articulate497.blogspot.com",
     "instagram": "@articulateprojectspace",
     "email": "",
@@ -618,16 +685,19 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "497 Parramatta Rd|Leichhardt"
   },
   "cross_art_projects": {
     "name": "Cross Art Projects",
     "type": "project_space",
-    "address": "8 Llankelly Pl",
+    "address": "8 Llankelly Place",
     "suburb": "Kings Cross",
     "postcode": "2011",
-    "latitude": null,
-    "longitude": null,
+    "latitude": -33.8723375,
+    "longitude": 151.2245132,
     "website": "https://www.crossart.com.au",
     "instagram": "@thecrossartprojects",
     "email": "info@crossart.com.au",
@@ -637,7 +707,9 @@
     "accessibility": "",
     "source": "seed",
     "last_verified": "2026-08-16",
-    "geocode_failed": "2026-12-07"
+    "address_source": "seed",
+    "geocoded_by": "osm-place",
+    "geocoded_address": "8 Llankelly Place|Kings Cross"
   },
   "gaffa": {
     "name": "Gaffa Gallery",
@@ -645,8 +717,8 @@
     "address": "281 Clarence St",
     "suburb": "Sydney",
     "postcode": "2000",
-    "latitude": -33.8723742,
-    "longitude": 151.2054804,
+    "latitude": -33.87240348442577,
+    "longitude": 151.2054749977088,
     "website": "https://gaffa.com.au",
     "instagram": "@gaffagallery",
     "email": "gallery@gaffa.com.au",
@@ -655,7 +727,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "281 Clarence St|Sydney"
   },
   "tin_sheds": {
     "name": "Tin Sheds Gallery",
@@ -663,8 +738,8 @@
     "address": "148 City Rd",
     "suburb": "Darlington",
     "postcode": "2008",
-    "latitude": -33.8885642,
-    "longitude": 151.1920263,
+    "latitude": -33.89027758885716,
+    "longitude": 151.19148578441914,
     "website": "https://www.sydney.edu.au/architecture",
     "instagram": "@tinshedsgallery",
     "email": "",
@@ -673,7 +748,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "148 City Rd|Darlington"
   },
   "woollahra_gallery_at_redleaf": {
     "name": "Woollahra Gallery at Redleaf",
@@ -681,8 +759,8 @@
     "address": "548 New South Head Rd",
     "suburb": "Double Bay",
     "postcode": "2028",
-    "latitude": -33.8724903,
-    "longitude": 151.2485294,
+    "latitude": -33.8724845,
+    "longitude": 151.2485277,
     "website": "https://www.woollahra.nsw.gov.au",
     "instagram": "@woollahragallery",
     "email": "",
@@ -691,7 +769,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "osm-place",
+    "geocoded_address": "548 New South Head Rd|Double Bay"
   },
   "m2": {
     "name": "M2 Gallery",
@@ -699,8 +780,8 @@
     "address": "Shop 4/450 Elizabeth St",
     "suburb": "Surry Hills",
     "postcode": "2010",
-    "latitude": -33.8874389,
-    "longitude": 151.2083468,
+    "latitude": -33.88744587627424,
+    "longitude": 151.2084940036134,
     "website": "https://m2gallery.com.au",
     "instagram": "@m2gallery",
     "email": "",
@@ -709,7 +790,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "Shop 4/450 Elizabeth St|Surry Hills"
   },
   "tap": {
     "name": "Tap Gallery",
@@ -717,8 +801,8 @@
     "address": "259 Riley St",
     "suburb": "Darlinghurst",
     "postcode": "2010",
-    "latitude": -33.8756068,
-    "longitude": 151.2150724,
+    "latitude": -33.88142786403022,
+    "longitude": 151.21325923741225,
     "website": "https://tapgallery.org.au",
     "instagram": "@tapgallery",
     "email": "info@tapgallery.org.au",
@@ -727,7 +811,10 @@
     "entry": "paid",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "259 Riley St|Darlinghurst"
   },
   "the_commons": {
     "name": "The Commons",
@@ -745,16 +832,18 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:serper",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "geocoded_by": "unconfirmed",
+    "geocode_failed": "2026-12-08"
   },
   "audrey_fine": {
     "name": "Audrey Fine Art Gallery",
     "type": "commercial",
-    "address": "50 Bridge Street",
-    "suburb": "",
+    "address": "50 Bridge St",
+    "suburb": "Sydney",
     "postcode": "2000",
-    "latitude": -33.8629958,
-    "longitude": 151.2115076,
+    "latitude": -33.86278700796931,
+    "longitude": 151.21150481598423,
     "website": "https://audreyfineart.com.au/",
     "instagram": "@audreyfineart",
     "email": "info@audreyfineart.com.au",
@@ -763,16 +852,19 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:art_almanac",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "50 Bridge St|Sydney"
   },
   "the_ken_done": {
     "name": "The Ken Done Gallery",
     "type": "commercial",
-    "address": "1 Hickson Road",
+    "address": "1 Hickson Rd",
     "suburb": "The Rocks",
     "postcode": "2000",
-    "latitude": -33.8578703,
-    "longitude": 151.2094566,
+    "latitude": -33.85785108172902,
+    "longitude": 151.20944276019898,
     "website": "https://kendone.com.au/",
     "instagram": "@kendonegallery",
     "email": "gallery@done.com.au",
@@ -781,16 +873,19 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:art_almanac",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "1 Hickson Rd|The Rocks"
   },
   "arthouse": {
     "name": "Arthouse Gallery",
     "type": "commercial",
     "address": "66 McLachlan Ave",
-    "suburb": "Darlinghurst",
-    "postcode": "2010",
-    "latitude": -33.8783381,
-    "longitude": 151.219225,
+    "suburb": "Rushcutters Bay",
+    "postcode": "",
+    "latitude": -33.87829464799756,
+    "longitude": 151.22702911175386,
     "website": "https://arthousegallery.com.au/",
     "instagram": "@arthousegallery",
     "email": "",
@@ -799,16 +894,19 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:art_almanac",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "66 McLachlan Ave|Rushcutters Bay"
   },
   "liverpool_street": {
     "name": "Liverpool Street Gallery",
     "type": "commercial",
-    "address": "243a Liverpool Street",
+    "address": "243a Liverpool St",
     "suburb": "Darlinghurst",
     "postcode": "2010",
-    "latitude": -33.877604,
-    "longitude": 151.2169285,
+    "latitude": -33.8775375678696,
+    "longitude": 151.21511306012135,
     "website": "https://www.liverpoolstgallery.com.au/",
     "instagram": "@liverpoolstreetgallery",
     "email": "info@liverpoolstgallery.com.au",
@@ -817,16 +915,19 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:art_almanac",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "243a Liverpool St|Darlinghurst"
   },
   "stanley_street": {
     "name": "Stanley Street Gallery",
     "type": "commercial",
-    "address": "54 Stanley Street",
+    "address": "1/52-54 Stanley St",
     "suburb": "Darlinghurst",
     "postcode": "2010",
-    "latitude": -33.8755187,
-    "longitude": 151.2145845,
+    "latitude": -33.87547661516317,
+    "longitude": 151.2146029562788,
     "website": "https://stanleystreetgallery.com.au/",
     "instagram": "@stanley_street_gallery",
     "email": "",
@@ -835,16 +936,19 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:art_almanac",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "1/52-54 Stanley St|Darlinghurst"
   },
   "brett_whiteley_studio": {
     "name": "Brett Whiteley Studio",
     "type": "commercial",
-    "address": "2 Raper Street",
+    "address": "2 Raper St",
     "suburb": "Surry Hills",
     "postcode": "2010",
-    "latitude": -33.8887491,
-    "longitude": 151.2146601,
+    "latitude": -33.88874066067007,
+    "longitude": 151.21467283891974,
     "website": "https://www.artgallery.nsw.gov.au/visit/brett-whiteley-studio/",
     "instagram": "@brettwhiteleystudio",
     "email": "brettwhiteleystudio@ag.nsw.gov.au",
@@ -853,16 +957,19 @@
     "entry": "unknown",
     "accessibility": "There is a step 100mm at the entry door to the Brett Whiteley Studio. During the interim period, wheelchair users can access the studio via a portable ramp. Assistance animals are welcome to the Brett Whiteley Studio. An internal lift provides access between public levels of the Brett Whiteley Studio.",
     "source": "exhibition:art_almanac",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "2 Raper St|Surry Hills"
   },
   "utopia_art_sydney": {
     "name": "Utopia Art Sydney",
     "type": "commercial",
-    "address": "983 Bourke Street",
+    "address": "983 Bourke St",
     "suburb": "Waterloo",
     "postcode": "2017",
-    "latitude": -33.9004968,
-    "longitude": 151.2100497,
+    "latitude": -33.90306464305679,
+    "longitude": 151.20693786552144,
     "website": "https://utopiaartsydney.com.au/",
     "instagram": "@utopiaartsydney",
     "email": "art@utopiaartsydney.com.au",
@@ -871,16 +978,19 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:art_almanac",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "983 Bourke St|Waterloo"
   },
   "boomalli_aboriginal_artists_cooperative": {
     "name": "Boomalli Aboriginal Artists Co-operative",
     "type": "commercial",
-    "address": "59 Flood Street",
+    "address": "55-59 Flood St",
     "suburb": "Leichhardt",
     "postcode": "2040",
-    "latitude": -33.8855327,
-    "longitude": 151.1498862,
+    "latitude": -33.88572672850111,
+    "longitude": 151.15035725187403,
     "website": "https://boomalli.com.au/",
     "instagram": "@boomalli_aboriginal_art",
     "email": "boomalliartgallery@gmail.com",
@@ -889,16 +999,19 @@
     "entry": "unknown",
     "accessibility": "All areas of our gallery are physically accessible. We have stairs at the front entrance of the gallery, which are fitted with a mobility lift. The gallery spaces have smooth transition throughout with no stairs or obstacles. Wheelchair-accessible toilets are located at the rear of the gallery. If you require assisted entry or an accessible parking space please contact the gallery before your arri",
     "source": "exhibition:art_almanac",
-    "last_verified": "2026-08-18"
+    "last_verified": "2026-08-18",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "55-59 Flood St|Leichhardt"
   },
   "art_space_gallery_the_concourse": {
     "name": "Art Space Gallery \u2013 The Concourse",
     "type": "commercial",
-    "address": "409 Victoria Avenue",
+    "address": "409 Victoria Ave",
     "suburb": "Chatswood",
     "postcode": "2067",
-    "latitude": -33.7956816,
-    "longitude": 151.1843622,
+    "latitude": -33.79557516827154,
+    "longitude": 151.18376115512132,
     "website": "https://www.willoughby.nsw.gov.au/Community/Arts-and-culture/Visual-arts/Art-Space-Gallery-%E2%80%93-The-Concourse",
     "instagram": "@theconcoursechatswood",
     "email": "",
@@ -907,7 +1020,10 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:art_almanac",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "409 Victoria Ave|Chatswood"
   },
   "manly_art_gallery_and_museum": {
     "name": "Manly Art Gallery & Museum",
@@ -915,8 +1031,8 @@
     "address": "West Esplanade Reserve",
     "suburb": "Manly",
     "postcode": "2095",
-    "latitude": -33.7971937,
-    "longitude": 151.2879845,
+    "latitude": -33.7984816,
+    "longitude": 151.2813039,
     "website": "https://www.northernbeaches.nsw.gov.au/things-to-do/arts-and-culture/manly-art-gallery-museum",
     "instagram": "@beachescouncil",
     "email": "",
@@ -925,16 +1041,19 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:art_almanac",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "osm-place",
+    "geocoded_address": "West Esplanade Reserve|Manly"
   },
   "annette_larkin_fine_art": {
     "name": "Annette Larkin Fine Art",
     "type": "commercial",
-    "address": "8 Soudan Lane",
+    "address": "Suite 4, 8 Soudan Lane",
     "suburb": "Paddington",
     "postcode": "2021",
-    "latitude": -33.8824872,
-    "longitude": 151.2341065,
+    "latitude": -33.88269865158987,
+    "longitude": 151.23414622479808,
     "website": "https://annettelarkin.com/",
     "instagram": "@annettelarkinfineart",
     "email": "",
@@ -943,16 +1062,19 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:art_almanac",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "Suite 4, 8 Soudan Lane|Paddington"
   },
   "australian": {
     "name": "Australian Galleries",
     "type": "commercial",
-    "address": "15 Roylston Street",
+    "address": "15 Roylston St",
     "suburb": "Paddington",
     "postcode": "2021",
-    "latitude": -33.881447,
-    "longitude": 151.2332943,
+    "latitude": -33.88139103093642,
+    "longitude": 151.23369753248332,
     "website": "https://australiangalleries.com.au/",
     "instagram": "@australiangalleries",
     "email": "",
@@ -961,7 +1083,10 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:art_almanac",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "15 Roylston St|Paddington"
   },
   "defiance": {
     "name": "Defiance Gallery",
@@ -969,8 +1094,8 @@
     "address": "12 Mary Place",
     "suburb": "Paddington",
     "postcode": "2021",
-    "latitude": -33.8825875,
-    "longitude": 151.2232451,
+    "latitude": -33.88215986225936,
+    "longitude": 151.22432550344723,
     "website": "https://defiancegallery.com/",
     "instagram": "@defiancegallery",
     "email": "enquiry@defiancegallery.com",
@@ -979,16 +1104,19 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:art_almanac",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "12 Mary Place|Paddington"
   },
   "fellia_melas": {
     "name": "Fellia Melas Gallery",
     "type": "commercial",
-    "address": "2 Moncur Street",
+    "address": "2 Moncur St",
     "suburb": "Woollahra",
     "postcode": "2025",
-    "latitude": -33.8898477,
-    "longitude": 151.2375424,
+    "latitude": -33.89020783104309,
+    "longitude": 151.23743164855807,
     "website": "https://www.felliamelasgallery.com.au/",
     "instagram": "@fellia_melas_gallery",
     "email": "art@fmelasgallery.com.au",
@@ -997,7 +1125,10 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:art_almanac",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "2 Moncur St|Woollahra"
   },
   "hazelhurst_arts_centre": {
     "name": "Hazelhurst Arts Centre",
@@ -1005,8 +1136,8 @@
     "address": "782 Kingsway",
     "suburb": "Gymea",
     "postcode": "2227",
-    "latitude": -34.0341447,
-    "longitude": 151.085653,
+    "latitude": -34.032855253520346,
+    "longitude": 151.0823443823752,
     "website": "https://hazelhurst.sutherlandshire.nsw.gov.au/",
     "instagram": "@hazelhurstartscentre",
     "email": "",
@@ -1015,16 +1146,19 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:art_almanac",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "782 Kingsway|Gymea"
   },
   "macquarie_university": {
     "name": "Macquarie University Art Gallery",
     "type": "commercial",
-    "address": "19 Eastern Road",
-    "suburb": "",
+    "address": "19 Eastern Rd, Macquarie University",
+    "suburb": "North Ryde",
     "postcode": "2113",
-    "latitude": -33.7724134,
-    "longitude": 151.114862,
+    "latitude": -33.7725373,
+    "longitude": 151.1151231,
     "website": "https://www.mq.edu.au/about/facilities/museums-collections/macquarie-university-art-gallery",
     "instagram": "@macquarieuni",
     "email": "",
@@ -1033,16 +1167,19 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:art_almanac",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "osm-place",
+    "geocoded_address": "19 Eastern Rd, Macquarie University|North Ryde"
   },
   "grace_cossington_smith": {
     "name": "Grace Cossington Smith Gallery",
     "type": "commercial",
     "address": "Gate 7, 1666 Pacific Highway",
-    "suburb": "",
+    "suburb": "Wahroonga",
     "postcode": "2076",
-    "latitude": null,
-    "longitude": null,
+    "latitude": -33.720217813457985,
+    "longitude": 151.11383279087417,
     "website": "https://www.abbotsleigh.nsw.edu.au/grace-cossington-smith-gallery/",
     "instagram": "@gcsgallery",
     "email": "",
@@ -1052,16 +1189,18 @@
     "accessibility": "",
     "source": "exhibition:art_almanac",
     "last_verified": "2026-08-16",
-    "geocode_failed": "2026-12-07"
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "Gate 7, 1666 Pacific Highway|Wahroonga"
   },
   "state_library_of_nsw": {
     "name": "State Library of NSW",
     "type": "commercial",
     "address": "Cnr Shakespeare Place and Macquarie Street",
-    "suburb": "",
-    "postcode": "",
-    "latitude": null,
-    "longitude": null,
+    "suburb": "Sydney",
+    "postcode": "2000",
+    "latitude": -33.866874,
+    "longitude": 151.2128494,
     "website": "https://www.sl.nsw.gov.au/",
     "instagram": "@statelibrarynsw",
     "email": "",
@@ -1071,16 +1210,18 @@
     "accessibility": "The Library is for people of all abilities to access and engage with its facilities and services.",
     "source": "exhibition:city_of_sydney",
     "last_verified": "2026-08-16",
-    "geocode_failed": "2026-12-07"
+    "address_source": "seed",
+    "geocoded_by": "osm-place",
+    "geocoded_address": "Cnr Shakespeare Place and Macquarie Street|Sydney"
   },
   "nasha": {
     "name": "Nasha",
     "type": "commercial",
-    "address": "",
+    "address": "Level 1, 215 Thomas St",
     "suburb": "Haymarket",
     "postcode": "2000",
-    "latitude": -33.8814408,
-    "longitude": 151.2044524,
+    "latitude": -33.880403451523215,
+    "longitude": 151.2042686258592,
     "website": "",
     "instagram": "@nasha.au",
     "email": "",
@@ -1089,7 +1230,10 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "Level 1, 215 Thomas St|Haymarket"
   },
   "king_street": {
     "name": "King Street Gallery",
@@ -1107,7 +1251,9 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "geocoded_by": "unconfirmed",
+    "geocode_failed": "2026-12-08"
   },
   "annandale": {
     "name": "Annandale Galleries",
@@ -1115,8 +1261,8 @@
     "address": "110 Trafalgar St",
     "suburb": "Annandale",
     "postcode": "2038",
-    "latitude": -33.881224,
-    "longitude": 151.1709976,
+    "latitude": -33.88256576007366,
+    "longitude": 151.1715511567615,
     "website": "https://www.annandalegalleries.com.au/",
     "instagram": "@annandalegalleries",
     "email": "info@annandalegalleries.com.au",
@@ -1125,7 +1271,10 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "110 Trafalgar St|Annandale"
   },
   "sca": {
     "name": "SCA Gallery",
@@ -1143,7 +1292,10 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "unconfirmed",
+    "geocode_failed": "2026-12-08"
   },
   "m_contemporary": {
     "name": ".M Contemporary",
@@ -1151,8 +1303,8 @@
     "address": "8/15-19 Boundary St",
     "suburb": "Darlinghurst",
     "postcode": "2010",
-    "latitude": -33.8783381,
-    "longitude": 151.219225,
+    "latitude": -33.87860029296579,
+    "longitude": 151.22518080200567,
     "website": "https://mcontemp.com/",
     "instagram": "@.mcontemporary",
     "email": "",
@@ -1161,16 +1313,19 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "8/15-19 Boundary St|Darlinghurst"
   },
   "gallery_sally_dancuthbert": {
     "name": "Gallery Sally Dan-Cuthbert",
     "type": "commercial",
     "address": "20 McLachlan Ave",
-    "suburb": "Darlinghurst",
-    "postcode": "2010",
-    "latitude": -33.8783381,
-    "longitude": 151.219225,
+    "suburb": "Rushcutters Bay",
+    "postcode": "",
+    "latitude": -33.87755018024617,
+    "longitude": 151.22836629537682,
     "website": "https://gallerysallydancuthbert.com/",
     "instagram": "@gallerysallydancuthbert",
     "email": "gallery@sallydancuthbert.com",
@@ -1179,7 +1334,10 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "20 McLachlan Ave|Rushcutters Bay"
   },
   "cassandra_bird": {
     "name": "Cassandra Bird",
@@ -1187,8 +1345,8 @@
     "address": "54 Kellett St",
     "suburb": "Potts Point",
     "postcode": "2011",
-    "latitude": -33.867522,
-    "longitude": 151.2243115,
+    "latitude": -33.87417444406357,
+    "longitude": 151.22439293997562,
     "website": "https://www.cassandrabird.com/",
     "instagram": "@cassandrabirdgallery",
     "email": "gallery@cassandrabird.com",
@@ -1197,7 +1355,10 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "54 Kellett St|Potts Point"
   },
   "laila": {
     "name": "LAILA",
@@ -1205,8 +1366,8 @@
     "address": "Level 1, 158 Edinburgh Rd",
     "suburb": "Marrickville",
     "postcode": "2204",
-    "latitude": -33.9104,
-    "longitude": 151.1560775,
+    "latitude": -33.905834252931314,
+    "longitude": 151.167083599495,
     "website": "https://www.laila.sydney/",
     "instagram": "@laila__sydney",
     "email": "",
@@ -1215,16 +1376,19 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "Level 1, 158 Edinburgh Rd|Marrickville"
   },
   "goodspace": {
     "name": "Goodspace",
     "type": "commercial",
-    "address": "",
+    "address": "Level 2, 115-119 Regent St",
     "suburb": "Chippendale",
     "postcode": "2008",
-    "latitude": -33.8863291,
-    "longitude": 151.1998211,
+    "latitude": -33.887803261535176,
+    "longitude": 151.20129961209855,
     "website": "",
     "instagram": "@goodspacegallery",
     "email": "",
@@ -1233,7 +1397,10 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "Level 2, 115-119 Regent St|Chippendale"
   },
   "art_leven": {
     "name": "Art Leven",
@@ -1241,8 +1408,8 @@
     "address": "104 Cathedral St",
     "suburb": "Woolloomooloo",
     "postcode": "2011",
-    "latitude": -33.8726172,
-    "longitude": 151.2182292,
+    "latitude": -33.872034939289556,
+    "longitude": 151.21640061901132,
     "website": "https://artleven.com/",
     "instagram": "@art.leven",
     "email": "",
@@ -1251,7 +1418,10 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "104 Cathedral St|Woolloomooloo"
   },
   "velvet_lobster": {
     "name": "VELVET LOBSTER",
@@ -1269,7 +1439,10 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "unconfirmed",
+    "geocode_failed": "2026-12-08"
   },
   "passage": {
     "name": "Passage Gallery",
@@ -1277,8 +1450,8 @@
     "address": "Level 1, 102/8 Quay St",
     "suburb": "Haymarket",
     "postcode": "2000",
-    "latitude": -33.8811302,
-    "longitude": 151.2033723,
+    "latitude": -33.88107795459022,
+    "longitude": 151.20344474587785,
     "website": "https://www.passagegallery.com/",
     "instagram": "@passagegallery_",
     "email": "info@passagegallery.com",
@@ -1287,7 +1460,10 @@
     "entry": "unknown",
     "accessibility": "wheelchair-accessible building",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "Level 1, 102/8 Quay St|Haymarket"
   },
   "redbase": {
     "name": "Redbase",
@@ -1295,8 +1471,8 @@
     "address": "",
     "suburb": "Chippendale",
     "postcode": "2008",
-    "latitude": -33.8863291,
-    "longitude": 151.1998211,
+    "latitude": -33.8865421,
+    "longitude": 151.2009357,
     "website": "",
     "instagram": "@redbaseau",
     "email": "",
@@ -1305,7 +1481,9 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "geocoded_by": "osm-place",
+    "geocoded_address": "|Chippendale"
   },
   "cbd": {
     "name": "CBD Gallery",
@@ -1313,8 +1491,8 @@
     "address": "72 Erskine St",
     "suburb": "Sydney",
     "postcode": "2000",
-    "latitude": -33.8666561,
-    "longitude": 151.2054175,
+    "latitude": -33.86658593336305,
+    "longitude": 151.20462985640123,
     "website": "https://cbdgallery.com.au/",
     "instagram": "@cbdgallerysyd",
     "email": "info@cbdgallery.com.au",
@@ -1323,16 +1501,19 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "72 Erskine St|Sydney"
   },
   "tiles": {
     "name": "Tiles",
     "type": "commercial",
-    "address": "",
+    "address": "24 Victoria St",
     "suburb": "Lewisham",
     "postcode": "2049",
-    "latitude": -33.8953868,
-    "longitude": 151.1466449,
+    "latitude": -33.89456344673596,
+    "longitude": 151.1462501094792,
     "website": "",
     "instagram": "@tiles.lewisham",
     "email": "",
@@ -1341,7 +1522,10 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "24 Victoria St|Lewisham"
   },
   "gallery_lnl": {
     "name": "Gallery LNL",
@@ -1349,8 +1533,8 @@
     "address": "49-51 King St",
     "suburb": "Newtown",
     "postcode": "2042",
-    "latitude": -33.8936915,
-    "longitude": 151.1832714,
+    "latitude": -33.89225934554427,
+    "longitude": 151.1861560798385,
     "website": "https://gallerylnl.com.au/",
     "instagram": "@gallerylnl",
     "email": "info@gallerylnl.com.au",
@@ -1359,7 +1543,10 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "49-51 King St|Newtown"
   },
   "mais_wright": {
     "name": "Mais Wright",
@@ -1377,7 +1564,9 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "geocoded_by": "unconfirmed",
+    "geocode_failed": "2026-12-08"
   },
   "the_shop": {
     "name": "The Shop Gallery",
@@ -1385,8 +1574,8 @@
     "address": "",
     "suburb": "Glebe",
     "postcode": "2037",
-    "latitude": -33.8777782,
-    "longitude": 151.1862377,
+    "latitude": -33.8817508,
+    "longitude": 151.1888905,
     "website": "",
     "instagram": "@sesquitria",
     "email": "",
@@ -1395,16 +1584,18 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "geocoded_by": "osm-place",
+    "geocoded_address": "|Glebe"
   },
   "draw_space": {
     "name": "DRAW Space",
     "type": "commercial",
-    "address": "",
+    "address": "31A Enmore Rd",
     "suburb": "Newtown",
     "postcode": "2042",
-    "latitude": -33.8961132,
-    "longitude": 151.1801893,
+    "latitude": -33.89819174267649,
+    "longitude": 151.17686521089334,
     "website": "",
     "instagram": "@drawspacesydney",
     "email": "",
@@ -1413,16 +1604,19 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "31A Enmore Rd|Newtown"
   },
   "gallery_144": {
     "name": "Gallery 144",
     "type": "commercial",
-    "address": "144 Redfern St",
+    "address": "144 Commonwealth St",
     "suburb": "Surry Hills",
     "postcode": "2010",
-    "latitude": -33.8845123,
-    "longitude": 151.2100301,
+    "latitude": -33.88166280075847,
+    "longitude": 151.2110727344174,
     "website": "https://www.gallery144.com.au/",
     "instagram": "@gallery144__",
     "email": "",
@@ -1431,16 +1625,19 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-18"
+    "last_verified": "2026-08-18",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "144 Commonwealth St|Surry Hills"
   },
   "8_wall": {
     "name": "8 Wall Gallery",
     "type": "commercial",
-    "address": "",
+    "address": "Suite 1, Level 1, 8 Soudan Lane",
     "suburb": "Paddington",
     "postcode": "2021",
-    "latitude": -33.8841572,
-    "longitude": 151.2272766,
+    "latitude": -33.88269865158987,
+    "longitude": 151.23414622479808,
     "website": "",
     "instagram": "@8wallgallery",
     "email": "",
@@ -1449,7 +1646,10 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "Suite 1, Level 1, 8 Soudan Lane|Paddington"
   },
   "eloise_cato": {
     "name": "Eloise Cato Gallery",
@@ -1457,8 +1657,8 @@
     "address": "Lower Ground, 67 Fitzroy St",
     "suburb": "Surry Hills",
     "postcode": "2010",
-    "latitude": null,
-    "longitude": null,
+    "latitude": -33.88557491485178,
+    "longitude": 151.2162365066904,
     "website": "https://catogallery.com/",
     "instagram": "@catogallery",
     "email": "info@catogallery.com",
@@ -1468,7 +1668,9 @@
     "accessibility": "",
     "source": "exhibition:instagram",
     "last_verified": "2026-08-16",
-    "geocode_failed": "2026-12-07"
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "Lower Ground, 67 Fitzroy St|Surry Hills"
   },
   "campbelltown_arts_centre": {
     "name": "Campbelltown Arts Centre",
@@ -1476,8 +1678,8 @@
     "address": "1 Art Gallery Rd",
     "suburb": "Campbelltown",
     "postcode": "2560",
-    "latitude": -34.0727273,
-    "longitude": 150.8087803,
+    "latitude": -34.072694568304016,
+    "longitude": 150.80909467845325,
     "website": "https://www.campbelltownartscentre.com.au/Home",
     "instagram": "@campbelltownartscentre",
     "email": "",
@@ -1486,7 +1688,10 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "1 Art Gallery Rd|Campbelltown"
   },
   "sydneysydney": {
     "name": "SydneySydney",
@@ -1504,7 +1709,9 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "geocoded_by": "unconfirmed",
+    "geocode_failed": "2026-12-08"
   },
   "saint_cloche": {
     "name": "Saint Cloche",
@@ -1512,8 +1719,8 @@
     "address": "37 MacDonald St",
     "suburb": "Paddington",
     "postcode": "2021",
-    "latitude": -33.8814192,
-    "longitude": 151.2250574,
+    "latitude": -33.881463513563595,
+    "longitude": 151.22480966574096,
     "website": "https://saintcloche.com/",
     "instagram": "@saint_cloche",
     "email": "",
@@ -1522,16 +1729,19 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-18"
+    "last_verified": "2026-08-18",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "37 MacDonald St|Paddington"
   },
   "1301sw": {
     "name": "1301SW",
     "type": "commercial",
-    "address": "",
+    "address": "3 Hiles St",
     "suburb": "Alexandria",
     "postcode": "2015",
-    "latitude": -33.9091568,
-    "longitude": 151.1921281,
+    "latitude": -33.902525065291485,
+    "longitude": 151.19917422598408,
     "website": "",
     "instagram": "@1301sw_au",
     "email": "",
@@ -1540,7 +1750,10 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "3 Hiles St|Alexandria"
   },
   "palas": {
     "name": "PALAS",
@@ -1548,8 +1761,8 @@
     "address": "42 Hansard St",
     "suburb": "Zetland",
     "postcode": "2017",
-    "latitude": -33.9098656,
-    "longitude": 151.2057276,
+    "latitude": -33.90950196405983,
+    "longitude": 151.2048584282338,
     "website": "https://palas.sydney/",
     "instagram": "@palas.sydney",
     "email": "",
@@ -1558,7 +1771,10 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "42 Hansard St|Zetland"
   },
   "tiliqua_tiliqua": {
     "name": "Tiliqua Tiliqua",
@@ -1566,8 +1782,8 @@
     "address": "257 Enmore Rd",
     "suburb": "Enmore",
     "postcode": "2042",
-    "latitude": -33.8990915,
-    "longitude": 151.1718414,
+    "latitude": -33.90075495732621,
+    "longitude": 151.16992028692277,
     "website": "https://www.tiliquastudio.com/",
     "instagram": "@tiliquatiliqua",
     "email": "",
@@ -1576,16 +1792,19 @@
     "entry": "unknown",
     "accessibility": "not wheelchair accessible",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-18"
+    "last_verified": "2026-08-18",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "257 Enmore Rd|Enmore"
   },
   "sydenham_international": {
     "name": "Sydenham International",
     "type": "commercial",
-    "address": "",
+    "address": "81 Sydenham Rd",
     "suburb": "Marrickville",
     "postcode": "2204",
-    "latitude": -33.9104,
-    "longitude": 151.1560775,
+    "latitude": -33.911270485112716,
+    "longitude": 151.16474664485978,
     "website": "",
     "instagram": "@sydenham_international",
     "email": "",
@@ -1594,7 +1813,10 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "81 Sydenham Rd|Marrickville"
   },
   "flinders_street": {
     "name": "Flinders Street Gallery",
@@ -1602,8 +1824,8 @@
     "address": "61 Flinders St",
     "suburb": "Surry Hills",
     "postcode": "2010",
-    "latitude": -33.8822907,
-    "longitude": 151.2172011,
+    "latitude": -33.88304029582659,
+    "longitude": 151.2171750260751,
     "website": "https://www.flindersstreetgallery.com/",
     "instagram": "@flindersstgallery",
     "email": "",
@@ -1612,7 +1834,10 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "61 Flinders St|Surry Hills"
   },
   "scieppan": {
     "name": "Scieppan Gallery",
@@ -1620,8 +1845,8 @@
     "address": "Shop 2/1 Francis St",
     "suburb": "Darlinghurst",
     "postcode": "2010",
-    "latitude": -33.8760582,
-    "longitude": 151.2133778,
+    "latitude": -33.87623625831428,
+    "longitude": 151.213154564817,
     "website": "https://scieppan.com.au/",
     "instagram": "@scieppangallery",
     "email": "info@scieppan.com.au",
@@ -1630,7 +1855,10 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-18"
+    "last_verified": "2026-08-18",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "Shop 2/1 Francis St|Darlinghurst"
   },
   "minerva": {
     "name": "Minerva",
@@ -1638,8 +1866,8 @@
     "address": "14 Vine St",
     "suburb": "Redfern",
     "postcode": "2016",
-    "latitude": -33.8898218,
-    "longitude": 151.1993979,
+    "latitude": -33.88956447737419,
+    "longitude": 151.1993117059518,
     "website": "https://minervasydney.com/",
     "instagram": "@minerva.gallery",
     "email": "",
@@ -1648,7 +1876,10 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "14 Vine St|Redfern"
   },
   "chalk_horse": {
     "name": "Chalk Horse",
@@ -1656,8 +1887,8 @@
     "address": "167 William St",
     "suburb": "Darlinghurst",
     "postcode": "2010",
-    "latitude": -33.8749569,
-    "longitude": 151.2188788,
+    "latitude": -33.874957474663574,
+    "longitude": 151.2188764882238,
     "website": "https://www.chalkhorse.com.au/",
     "instagram": "@chalkhorsegallery",
     "email": "",
@@ -1666,16 +1897,19 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-18"
+    "last_verified": "2026-08-18",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "167 William St|Darlinghurst"
   },
   "mega": {
     "name": "Mega",
     "type": "commercial",
-    "address": "",
+    "address": "14 Vine St",
     "suburb": "Redfern",
     "postcode": "2016",
-    "latitude": -33.8931044,
-    "longitude": 151.2040292,
+    "latitude": -33.88956447737419,
+    "longitude": 151.1993117059518,
     "website": "",
     "instagram": "@_mega_mega_mega_mega_",
     "email": "",
@@ -1684,7 +1918,10 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "14 Vine St|Redfern"
   },
   "artbank_sydney": {
     "name": "Artbank Sydney",
@@ -1692,8 +1929,8 @@
     "address": "222 Young St",
     "suburb": "Waterloo",
     "postcode": "2017",
-    "latitude": -33.9000713,
-    "longitude": 151.2082757,
+    "latitude": -33.89900083154451,
+    "longitude": 151.2086083034535,
     "website": "https://www.artbank.gov.au/",
     "instagram": "@artbankau",
     "email": "",
@@ -1702,7 +1939,10 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "222 Young St|Waterloo"
   },
   "fine_arts_sydney": {
     "name": "Fine Arts, Sydney",
@@ -1710,8 +1950,8 @@
     "address": "23 Hampden St",
     "suburb": "Paddington",
     "postcode": "2021",
-    "latitude": -33.8818994,
-    "longitude": 151.2337593,
+    "latitude": -33.88179224075724,
+    "longitude": 151.2333060933949,
     "website": "https://www.finearts.sydney/",
     "instagram": "@fineartssydney",
     "email": "email@finearts.sydney",
@@ -1720,12 +1960,15 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "23 Hampden St|Paddington"
   },
   "chauffeur": {
     "name": "Chauffeur",
     "type": "commercial",
-    "address": "",
+    "address": "3 Liverpool Lane",
     "suburb": "Darlinghurst",
     "postcode": "2010",
     "latitude": -33.8783381,
@@ -1738,7 +1981,10 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "unconfirmed",
+    "geocode_failed": "2026-12-08"
   },
   "day0o1": {
     "name": "day01.",
@@ -1746,8 +1992,8 @@
     "address": "189 Crown St",
     "suburb": "Darlinghurst",
     "postcode": "2010",
-    "latitude": -33.8783174,
-    "longitude": 151.2154203,
+    "latitude": -33.877256592036154,
+    "longitude": 151.21549925574345,
     "website": "https://day01.gallery/",
     "instagram": "@day01.gallery",
     "email": "",
@@ -1756,7 +2002,10 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "189 Crown St|Darlinghurst"
   },
   "australian_design_centre": {
     "name": "Australian Design Centre",
@@ -1783,8 +2032,8 @@
     "address": "13 Gurner St",
     "suburb": "Paddington",
     "postcode": "2021",
-    "latitude": -33.8821423,
-    "longitude": 151.2300654,
+    "latitude": -33.88228379848507,
+    "longitude": 151.2300157756133,
     "website": "https://barometer.net.au/",
     "instagram": "@barometergallery",
     "email": "look@barometer.net.au",
@@ -1793,7 +2042,10 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-18"
+    "last_verified": "2026-08-18",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "13 Gurner St|Paddington"
   },
   "syrup": {
     "name": "Syrup",
@@ -1801,8 +2053,8 @@
     "address": "20 Farr St",
     "suburb": "Marrickville",
     "postcode": "2204",
-    "latitude": -33.9078625,
-    "longitude": 151.1616036,
+    "latitude": -33.90794307420785,
+    "longitude": 151.16121250634373,
     "website": "https://www.syrupcontemporary.com/",
     "instagram": "@syrup.contemporary",
     "email": "syrupcontemporary@gmail.com",
@@ -1811,7 +2063,10 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "20 Farr St|Marrickville"
   },
   "behind_the": {
     "name": "Behind the Gallery",
@@ -1829,16 +2084,18 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "geocoded_by": "unconfirmed",
+    "geocode_failed": "2026-12-08"
   },
   "scratch_art_space": {
     "name": "Scratch Art Space",
     "type": "commercial",
-    "address": "",
+    "address": "67 Sydenham Rd",
     "suburb": "Marrickville",
     "postcode": "2204",
-    "latitude": -33.9104,
-    "longitude": 151.1560775,
+    "latitude": -33.91174111198653,
+    "longitude": 151.16536066850927,
     "website": "",
     "instagram": "@scratchartspace",
     "email": "",
@@ -1847,16 +2104,19 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "67 Sydenham Rd|Marrickville"
   },
   "local_edition": {
     "name": "Local Edition",
     "type": "commercial",
-    "address": "",
+    "address": "279 Broadway",
     "suburb": "Glebe",
     "postcode": "2037",
-    "latitude": -33.8777782,
-    "longitude": 151.1862377,
+    "latitude": -33.88425138295214,
+    "longitude": 151.19316716652634,
     "website": "",
     "instagram": "@localedition.au",
     "email": "",
@@ -1865,17 +2125,20 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "279 Broadway|Glebe"
   },
   "wentworth": {
     "name": "Wentworth Galleries",
     "type": "commercial",
-    "address": "",
+    "address": "175 Pitt St",
     "suburb": "Sydney",
     "postcode": "",
-    "latitude": -33.8698439,
-    "longitude": 151.2082848,
-    "website": "",
+    "latitude": -33.86855412740346,
+    "longitude": 151.20793934872268,
+    "website": "https://www.wentworthgalleries.com.au",
     "instagram": "@wentworth_galleries",
     "email": "",
     "phone": "",
@@ -1883,16 +2146,19 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "175 Pitt St|Sydney"
   },
   "central_space": {
     "name": "Central Space",
     "type": "commercial",
-    "address": "",
+    "address": "Level 3, 342 Elizabeth St",
     "suburb": "Surry Hills",
     "postcode": "2010",
-    "latitude": -33.8845123,
-    "longitude": 151.2100301,
+    "latitude": -33.884546997156576,
+    "longitude": 151.20847682872343,
     "website": "",
     "instagram": "@central_space_",
     "email": "",
@@ -1901,16 +2167,19 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "Level 3, 342 Elizabeth St|Surry Hills"
   },
   "prop": {
     "name": "Prop Gallery",
     "type": "commercial",
-    "address": "",
+    "address": "1/361 Liverpool Rd",
     "suburb": "Ashfield",
     "postcode": "2131",
-    "latitude": -33.8894781,
-    "longitude": 151.1274125,
+    "latitude": -33.88755869730017,
+    "longitude": 151.12093762305017,
     "website": "",
     "instagram": "@prop.gallery",
     "email": "",
@@ -1919,7 +2188,10 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "1/361 Liverpool Rd|Ashfield"
   },
   "coma": {
     "name": "COMA",
@@ -1927,8 +2199,8 @@
     "address": "37 Chapel St",
     "suburb": "Marrickville",
     "postcode": "2204",
-    "latitude": -33.9062021,
-    "longitude": 151.1634039,
+    "latitude": -33.90697247201199,
+    "longitude": 151.1650206471911,
     "website": "https://www.comagallery.com/",
     "instagram": "@comagallery",
     "email": "info@comagallery.com",
@@ -1937,7 +2209,10 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "37 Chapel St|Marrickville"
   },
   "pari": {
     "name": "Pari",
@@ -1945,8 +2220,8 @@
     "address": "",
     "suburb": "Parramatta",
     "postcode": "2150",
-    "latitude": -33.8139843,
-    "longitude": 151.002666,
+    "latitude": -33.8150993,
+    "longitude": 150.9993509,
     "website": "",
     "instagram": "@pari_ari_",
     "email": "",
@@ -1955,25 +2230,9 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-16"
-  },
-  "25b": {
-    "name": "25B",
-    "type": "commercial",
-    "address": "",
-    "suburb": "Darlinghurst",
-    "postcode": "2010",
-    "latitude": -33.8783381,
-    "longitude": 151.219225,
-    "website": "",
-    "instagram": "@25b_gallery",
-    "email": "",
-    "phone": "",
-    "hours": "",
-    "entry": "unknown",
-    "accessibility": "",
-    "source": "exhibition:instagram",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "geocoded_by": "osm-place",
+    "geocoded_address": "|Parramatta"
   },
   "wagner_contemporary": {
     "name": "Wagner Contemporary",
@@ -1981,8 +2240,8 @@
     "address": "2 Hampden St",
     "suburb": "Paddington",
     "postcode": "2021",
-    "latitude": -33.8818994,
-    "longitude": 151.2337593,
+    "latitude": -33.88181743814887,
+    "longitude": 151.23392637381036,
     "website": "https://wagnercontemporary.com.au/",
     "instagram": "@wagnercontemporary",
     "email": "",
@@ -1991,16 +2250,19 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "2 Hampden St|Paddington"
   },
   "ngununggula": {
     "name": "Ngununggula",
     "type": "commercial",
-    "address": "",
+    "address": "1 Art Gallery Lane",
     "suburb": "Bowral",
     "postcode": "2576",
-    "latitude": -34.4816626,
-    "longitude": 150.4177868,
+    "latitude": -34.48759267805142,
+    "longitude": 150.44972590471093,
     "website": "",
     "instagram": "@ngununggula",
     "email": "",
@@ -2009,16 +2271,19 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "1 Art Gallery Lane|Bowral"
   },
   "blank": {
     "name": "Blank Gallery",
     "type": "commercial",
-    "address": "",
+    "address": "Level 2, 17 Valentine St",
     "suburb": "Haymarket",
     "postcode": "2000",
-    "latitude": -33.8814408,
-    "longitude": 151.2044524,
+    "latitude": -33.88198847996738,
+    "longitude": 151.2040464985406,
     "website": "",
     "instagram": "@blankgalleryaus",
     "email": "",
@@ -2027,17 +2292,20 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "Level 2, 17 Valentine St|Haymarket"
   },
   "artereal": {
     "name": "Artereal",
     "type": "commercial",
-    "address": "",
+    "address": "747 Darling St",
     "suburb": "Rozelle",
     "postcode": "2039",
-    "latitude": -33.8645002,
-    "longitude": 151.1743543,
-    "website": "",
+    "latitude": -33.86523541133945,
+    "longitude": 151.16742858670008,
+    "website": "https://artereal.com.au",
     "instagram": "@arterealgallery",
     "email": "",
     "phone": "",
@@ -2045,7 +2313,10 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-16"
+    "last_verified": "2026-08-16",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "747 Darling St|Rozelle"
   },
   "museum_of_sydney": {
     "name": "Museum of Sydney",
@@ -2053,8 +2324,8 @@
     "address": "Cnr Phillip and Bridge streets",
     "suburb": "Sydney",
     "postcode": "2000",
-    "latitude": null,
-    "longitude": null,
+    "latitude": -33.8637523,
+    "longitude": 151.2114802,
     "website": "https://mhnsw.au/visit-us/museum-of-sydney/",
     "instagram": "@museumsofhistorynsw",
     "email": "",
@@ -2064,7 +2335,9 @@
     "accessibility": "Wheelchair accessible",
     "source": "seed",
     "last_verified": "2026-08-17",
-    "geocode_failed": "2026-12-07"
+    "address_source": "seed",
+    "geocoded_by": "osm-place",
+    "geocoded_address": "Cnr Phillip and Bridge streets|Sydney"
   },
   "sydney_observatory": {
     "name": "Sydney Observatory",
@@ -2072,8 +2345,8 @@
     "address": "1003 Upper Fort Street",
     "suburb": "Millers Point",
     "postcode": "2000",
-    "latitude": -33.8597274,
-    "longitude": 151.2056262,
+    "latitude": -33.85957976725759,
+    "longitude": 151.20474044440266,
     "website": "https://powerhouse.com.au/visit/sydney-observatory",
     "instagram": "@powerhousemuseum",
     "email": "info@powerhouse.com.au",
@@ -2082,7 +2355,10 @@
     "entry": "paid",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "1003 Upper Fort Street|Millers Point"
   },
   "sydney_jewish_museum": {
     "name": "Sydney Jewish Museum",
@@ -2090,8 +2366,8 @@
     "address": "148 Darlinghurst Road",
     "suburb": "Darlinghurst",
     "postcode": "2010",
-    "latitude": -33.8769123,
-    "longitude": 151.2210805,
+    "latitude": -33.87889046602214,
+    "longitude": 151.2202845507192,
     "website": "https://sydneyjewishmuseum.com.au/",
     "instagram": "@sydneyjewishmuseum",
     "email": "admin@sjm.com.au",
@@ -2100,7 +2376,10 @@
     "entry": "paid",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "148 Darlinghurst Road|Darlinghurst"
   },
   "robin_gibson": {
     "name": "Robin Gibson Gallery",
@@ -2108,8 +2387,8 @@
     "address": "278 Liverpool St",
     "suburb": "Darlinghurst",
     "postcode": "2010",
-    "latitude": -33.8794982,
-    "longitude": 151.2235667,
+    "latitude": -33.87772798987149,
+    "longitude": 151.21925079733805,
     "website": "https://robingibson.net/",
     "instagram": "@robingibsongallery",
     "email": "robin@robingibson.net",
@@ -2118,7 +2397,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "278 Liverpool St|Darlinghurst"
   },
   "freeman": {
     "name": "Freeman Gallery",
@@ -2126,8 +2408,8 @@
     "address": "03/46a Macleay St",
     "suburb": "Potts Point",
     "postcode": "2011",
-    "latitude": -33.8712763,
-    "longitude": 151.2255544,
+    "latitude": -33.86842549451596,
+    "longitude": 151.22541462718587,
     "website": "https://www.free-man.gallery/",
     "instagram": "@__free__man___",
     "email": "info@free-man.gallery",
@@ -2136,7 +2418,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "03/46a Macleay St|Potts Point"
   },
   "becker_minty": {
     "name": "Becker Minty",
@@ -2144,8 +2429,8 @@
     "address": "Shop 7, 81 Macleay St",
     "suburb": "Potts Point",
     "postcode": "2011",
-    "latitude": -33.8701406,
-    "longitude": 151.2252405,
+    "latitude": -33.870376343415494,
+    "longitude": 151.2249680054879,
     "website": "https://www.beckerminty.com/",
     "instagram": "@beckerminty",
     "email": "",
@@ -2154,7 +2439,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "Shop 7, 81 Macleay St|Potts Point"
   },
   "art_and_gallery": {
     "name": "Art+ Gallery",
@@ -2162,8 +2450,8 @@
     "address": "Shop 5, 81 Macleay St",
     "suburb": "Potts Point",
     "postcode": "2011",
-    "latitude": -33.8701406,
-    "longitude": 151.2252405,
+    "latitude": -33.870376343415494,
+    "longitude": 151.2249680054879,
     "website": "https://artplusgallery.co/",
     "instagram": "@artplusgallery_",
     "email": "",
@@ -2172,7 +2460,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "Shop 5, 81 Macleay St|Potts Point"
   },
   "art2muse": {
     "name": "Art2Muse Gallery",
@@ -2180,8 +2471,8 @@
     "address": "234 Jersey Rd",
     "suburb": "Woollahra",
     "postcode": "2025",
-    "latitude": -33.8837942,
-    "longitude": 151.2381052,
+    "latitude": -33.8849019,
+    "longitude": 151.2373838,
     "website": "https://art2muse.com.au/",
     "instagram": "@art2muse",
     "email": "katrina.hampton@art2muse.com.au",
@@ -2190,13 +2481,16 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "osm-place",
+    "geocoded_address": "234 Jersey Rd|Woollahra"
   },
   "blender": {
     "name": "Blender Gallery",
     "type": "commercial",
-    "address": "Shop 2, 682 Bourke St",
-    "suburb": "Redfern",
+    "address": "37B Elizabeth St",
+    "suburb": "Paddington",
     "postcode": "2021",
     "latitude": -33.8935748,
     "longitude": 151.2140229,
@@ -2208,7 +2502,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "unconfirmed",
+    "geocode_failed": "2026-12-08"
   },
   "brenda_colahan_fine_art": {
     "name": "Brenda Colahan Fine Art",
@@ -2216,8 +2513,8 @@
     "address": "G04/59 Great Buckingham St",
     "suburb": "Redfern",
     "postcode": "2016",
-    "latitude": -33.8916339,
-    "longitude": 151.2066423,
+    "latitude": -33.891637962580205,
+    "longitude": 151.20692515525843,
     "website": "https://bcfa.au/",
     "instagram": "@brendacolahanfineart",
     "email": "info@brendacolahanfineart.com",
@@ -2226,7 +2523,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "G04/59 Great Buckingham St|Redfern"
   },
   "damien_minton_presents": {
     "name": "Damien Minton Presents",
@@ -2234,8 +2534,8 @@
     "address": "50 Buckingham St",
     "suburb": "Surry Hills",
     "postcode": "2010",
-    "latitude": -33.8881232,
-    "longitude": 151.2073082,
+    "latitude": -33.88756865566446,
+    "longitude": 151.2075556719766,
     "website": "https://damienmintonpresents.com/",
     "instagram": "@damienminton",
     "email": "",
@@ -2244,7 +2544,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "50 Buckingham St|Surry Hills"
   },
   "fox_jensen": {
     "name": "Fox Jensen Gallery",
@@ -2252,8 +2555,8 @@
     "address": "68-70 Burrows Rd",
     "suburb": "Alexandria",
     "postcode": "2015",
-    "latitude": -33.9119711,
-    "longitude": 151.1890361,
+    "latitude": -33.91291204971509,
+    "longitude": 151.18900990622353,
     "website": "https://www.jensengallery.com/",
     "instagram": "@foxjensengallery",
     "email": "gallery@fjmgallery.com",
@@ -2262,7 +2565,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "68-70 Burrows Rd|Alexandria"
   },
   "palangi": {
     "name": "Palangi Gallery",
@@ -2270,8 +2576,8 @@
     "address": "Level 1, 59 Flinders St",
     "suburb": "Surry Hills",
     "postcode": "2010",
-    "latitude": -33.8822907,
-    "longitude": 151.2172011,
+    "latitude": -33.88298665471284,
+    "longitude": 151.2171651032844,
     "website": "https://gallery.palangi.com.au/",
     "instagram": "@palangigallery",
     "email": "amin@palangi.com.au",
@@ -2280,7 +2586,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "Level 1, 59 Flinders St|Surry Hills"
   },
   "revolve_gallery_and_studios": {
     "name": "Revolve Gallery & Studios",
@@ -2298,7 +2607,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "unconfirmed",
+    "geocode_failed": "2026-12-08"
   },
   "rogue_popup": {
     "name": "Rogue Pop-up Gallery",
@@ -2306,8 +2618,8 @@
     "address": "130 Regent St",
     "suburb": "Redfern",
     "postcode": "2016",
-    "latitude": -33.8942802,
-    "longitude": 151.1993502,
+    "latitude": -33.894260356926225,
+    "longitude": 151.19923941133433,
     "website": "https://roguepopup.com.au/",
     "instagram": "@rogue_pop_up",
     "email": "diane@roguepopup.com.au",
@@ -2316,7 +2628,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "130 Regent St|Redfern"
   },
   "sabbia": {
     "name": "Sabbia Gallery",
@@ -2324,8 +2639,8 @@
     "address": "609 Elizabeth St",
     "suburb": "Redfern",
     "postcode": "2016",
-    "latitude": -33.8930545,
-    "longitude": 151.2073753,
+    "latitude": -33.89159265842514,
+    "longitude": 151.20732037715257,
     "website": "https://sabbiagallery.com/",
     "instagram": "@sabbiagallery",
     "email": "gallery@sabbiagallery.com",
@@ -2334,7 +2649,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "609 Elizabeth St|Redfern"
   },
   "stella_downer_fine_art": {
     "name": "Stella Downer Fine Art",
@@ -2342,8 +2660,8 @@
     "address": "1/24 Wellington St",
     "suburb": "Waterloo",
     "postcode": "2017",
-    "latitude": -33.8987095,
-    "longitude": 151.2003752,
+    "latitude": -33.89886236505341,
+    "longitude": 151.20717292858012,
     "website": "https://www.stelladownerfineart.com.au/",
     "instagram": "@stelladowner_fineart",
     "email": "info@stelladownerfineart.com.au",
@@ -2352,7 +2670,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "1/24 Wellington St|Waterloo"
   },
   "the_renshaws_sydney": {
     "name": "The Renshaws, Sydney",
@@ -2360,8 +2681,8 @@
     "address": "111-117 McEvoy St",
     "suburb": "Alexandria",
     "postcode": "2015",
-    "latitude": -33.9018504,
-    "longitude": 151.1985426,
+    "latitude": -33.90186699252329,
+    "longitude": 151.198542991512,
     "website": "https://therenshaws.com.au/",
     "instagram": "@the.renshaws",
     "email": "",
@@ -2370,7 +2691,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "111-117 McEvoy St|Alexandria"
   },
   "tom_bass_clara_street": {
     "name": "Clara Street Gallery",
@@ -2378,8 +2702,8 @@
     "address": "1A Clara St",
     "suburb": "Erskineville",
     "postcode": "2043",
-    "latitude": -33.8991601,
-    "longitude": 151.1880437,
+    "latitude": -33.8991709680249,
+    "longitude": 151.18804405559635,
     "website": "https://www.clarastreetgallery.com/current-upcoming",
     "instagram": "@clarastreetgallery",
     "email": "admin@tbsss.org.au",
@@ -2388,7 +2712,9 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "1A Clara St|Erskineville"
   },
   "apy_gallery_sydney": {
     "name": "APY Gallery Sydney",
@@ -2396,8 +2722,8 @@
     "address": "143 Redfern St",
     "suburb": "Redfern",
     "postcode": "2016",
-    "latitude": -33.8926052,
-    "longitude": 151.2011084,
+    "latitude": -33.89263124314119,
+    "longitude": 151.20110651024507,
     "website": "https://www.apygallery.com/pages/apy-gallery-sydney",
     "instagram": "@apy_ac_collective",
     "email": "sydneygallery@apyacc.com",
@@ -2406,7 +2732,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "143 Redfern St|Redfern"
   },
   "aboriginal_and_pacific_art": {
     "name": "Aboriginal & Pacific Art",
@@ -2414,8 +2743,8 @@
     "address": "1/24 Wellington St",
     "suburb": "Waterloo",
     "postcode": "2017",
-    "latitude": -33.8987095,
-    "longitude": 151.2003752,
+    "latitude": -33.89886236505341,
+    "longitude": 151.20717292858012,
     "website": "https://www.aboriginalpacificart.com.au/",
     "instagram": "@aboriginalpacificart",
     "email": "info@aboriginalpacificart.com.au",
@@ -2424,7 +2753,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "1/24 Wellington St|Waterloo"
   },
   "ambush": {
     "name": "aMBUSH Gallery",
@@ -2442,16 +2774,19 @@
     "entry": "free",
     "accessibility": "please call the gallery prior to visiting if special assistance is required",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "unconfirmed",
+    "geocode_failed": "2026-12-08"
   },
   "art_atrium": {
     "name": "Art Atrium 48",
     "type": "commercial",
-    "address": "12 Daniel St",
-    "suburb": "Botany",
-    "postcode": "2019",
-    "latitude": -33.9425599,
-    "longitude": 151.1999181,
+    "address": "Level 1, 48 Alfred St South",
+    "suburb": "Milsons Point",
+    "postcode": "",
+    "latitude": -33.84738480163725,
+    "longitude": 151.2108713231476,
     "website": "https://artatrium.com.au/",
     "instagram": "@art_atrium",
     "email": "gallery@artatrium48.com",
@@ -2460,7 +2795,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "Level 1, 48 Alfred St South|Milsons Point"
   },
   "art_moment": {
     "name": "Art Moment Gallery",
@@ -2468,8 +2806,8 @@
     "address": "99 Curlewis St",
     "suburb": "Bondi Beach",
     "postcode": "2026",
-    "latitude": -33.8897419,
-    "longitude": 151.2754987,
+    "latitude": -33.888314028550774,
+    "longitude": 151.27280172950205,
     "website": "https://www.artmoment.com.au/",
     "instagram": "@artmomentgallery",
     "email": "",
@@ -2478,7 +2816,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "99 Curlewis St|Bondi Beach"
   },
   "china_cultural_centre_in_sydney": {
     "name": "China Cultural Centre in Sydney",
@@ -2486,8 +2827,8 @@
     "address": "Level 1, 151 Castlereagh St",
     "suburb": "Sydney",
     "postcode": "2000",
-    "latitude": -33.8675951,
-    "longitude": 151.2047986,
+    "latitude": -33.87193829926626,
+    "longitude": 151.2089878201015,
     "website": "https://cccsydney.org/",
     "instagram": "@cccsyd",
     "email": "",
@@ -2496,7 +2837,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "Level 1, 151 Castlereagh St|Sydney"
   },
   "d_lan_contemporary": {
     "name": "D Lan Contemporary",
@@ -2504,8 +2848,8 @@
     "address": "97-99 Queen St",
     "suburb": "Woollahra",
     "postcode": "2025",
-    "latitude": -33.8876361,
-    "longitude": 151.2414475,
+    "latitude": -33.888659581693545,
+    "longitude": 151.23692378511385,
     "website": "https://dlangalleries.com/",
     "instagram": "@dlangalleries",
     "email": "",
@@ -2514,7 +2858,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "97-99 Queen St|Woollahra"
   },
   "korean_cultural_centre_australia": {
     "name": "Korean Cultural Centre Australia Gallery",
@@ -2522,8 +2869,8 @@
     "address": "Ground Floor, 255 Elizabeth St",
     "suburb": "Sydney",
     "postcode": "2000",
-    "latitude": -33.8757242,
-    "longitude": 151.209197,
+    "latitude": -33.87571236780107,
+    "longitude": 151.20920348493993,
     "website": "https://au.korean-culture.org/en",
     "instagram": "@kccaustralia",
     "email": "info@koreanculture.org.au",
@@ -2532,7 +2879,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "Ground Floor, 255 Elizabeth St|Sydney"
   },
   "maunsell_wickes": {
     "name": "Maunsell Wickes Gallery",
@@ -2540,8 +2890,8 @@
     "address": "19 Glenmore Rd",
     "suburb": "Paddington",
     "postcode": "2021",
-    "latitude": -33.882203,
-    "longitude": 151.2285368,
+    "latitude": -33.88309121115185,
+    "longitude": 151.22277691300027,
     "website": "https://maunsellwickes.com/",
     "instagram": "@maunsellwickesgallery",
     "email": "",
@@ -2550,7 +2900,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "19 Glenmore Rd|Paddington"
   },
   "soho_galleries_sydney": {
     "name": "SOHO Galleries Sydney",
@@ -2558,8 +2911,8 @@
     "address": "150 Edgecliff Rd",
     "suburb": "Woollahra",
     "postcode": "2025",
-    "latitude": -33.8863035,
-    "longitude": 151.2419809,
+    "latitude": -33.88965863512468,
+    "longitude": 151.24964201432883,
     "website": "https://www.sohogalleries.net/",
     "instagram": "@soho_galleries",
     "email": "",
@@ -2568,7 +2921,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "150 Edgecliff Rd|Woollahra"
   },
   "comber_street_studios": {
     "name": "Comber Street Studios",
@@ -2576,8 +2932,8 @@
     "address": "5 Comber St",
     "suburb": "Paddington",
     "postcode": "2021",
-    "latitude": -33.8820543,
-    "longitude": 151.2215383,
+    "latitude": -33.88244876212043,
+    "longitude": 151.221561353182,
     "website": "https://www.comberstreetstudios.com.au/",
     "instagram": "@comberstreetstudios",
     "email": "info@comberstreet.com.au",
@@ -2586,7 +2942,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "5 Comber St|Paddington"
   },
   "vermilion_art": {
     "name": "Vermilion Art",
@@ -2605,7 +2964,8 @@
     "accessibility": "",
     "source": "seed",
     "last_verified": "2026-08-17",
-    "geocode_failed": "2026-12-07"
+    "geocode_failed": "2026-12-08",
+    "address_source": "seed"
   },
   "la_perouse_museum": {
     "name": "La Perouse Museum",
@@ -2613,8 +2973,8 @@
     "address": "1542 Anzac Parade",
     "suburb": "La Perouse",
     "postcode": "2036",
-    "latitude": -33.9885156,
-    "longitude": 151.2316002,
+    "latitude": -33.989156291213106,
+    "longitude": 151.23026654212146,
     "website": "https://www.laperousemuseum.com.au/",
     "instagram": "@laperousemuseum",
     "email": "",
@@ -2623,7 +2983,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "1542 Anzac Parade|La Perouse"
   },
   "sheffer": {
     "name": "Sheffer Gallery",
@@ -2631,8 +2994,8 @@
     "address": "38 Lander St",
     "suburb": "Darlington",
     "postcode": "2008",
-    "latitude": -33.8910304,
-    "longitude": 151.1944774,
+    "latitude": -33.890969114809394,
+    "longitude": 151.194449598731,
     "website": "https://www.facebook.com/sheffergallery/",
     "instagram": "@sheffer.gallery",
     "email": "",
@@ -2641,7 +3004,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "38 Lander St|Darlington"
   },
   "the_balmain_watch_house": {
     "name": "The Balmain Watch House",
@@ -2649,8 +3015,8 @@
     "address": "179 Darling St",
     "suburb": "Balmain",
     "postcode": "2041",
-    "latitude": -33.8579048,
-    "longitude": 151.182899,
+    "latitude": -33.85805305811015,
+    "longitude": 151.18642203236655,
     "website": "https://balmainassociation.org.au/exhibitions/#schedule",
     "instagram": "@balmainassociation",
     "email": "bookings@balmainassociation.org.au",
@@ -2659,7 +3025,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "179 Darling St|Balmain"
   },
   "chrissie_cotter": {
     "name": "Chrissie Cotter Gallery",
@@ -2667,8 +3036,8 @@
     "address": "31A Pidcock St",
     "suburb": "Camperdown",
     "postcode": "2050",
-    "latitude": -33.8877522,
-    "longitude": 151.1764839,
+    "latitude": -33.887991513705785,
+    "longitude": 151.17631566472164,
     "website": "https://www.innerwest.nsw.gov.au/exhibitions-and-public-art/chrissie-cotter-gallery",
     "instagram": "",
     "email": "creative.programs@innerwest.nsw.gov.au",
@@ -2677,7 +3046,10 @@
     "entry": "free",
     "accessibility": "Wheelchair accessible, Step free entrance, Accessible toilet, Seating available, Guide and support animals welcome, Low sensory environment",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "31A Pidcock St|Camperdown"
   },
   "the_corner_gallery_stanmore": {
     "name": "The Corner Gallery Stanmore",
@@ -2685,8 +3057,8 @@
     "address": "1/88 Percival Rd",
     "suburb": "Stanmore",
     "postcode": "2048",
-    "latitude": -33.8934262,
-    "longitude": 151.1642661,
+    "latitude": -33.89246604566478,
+    "longitude": 151.16430333165698,
     "website": "https://thecornergallerystanmore.com.au/",
     "instagram": "",
     "email": "",
@@ -2695,7 +3067,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "1/88 Percival Rd|Stanmore"
   },
   "delmar": {
     "name": "Delmar Gallery",
@@ -2713,7 +3088,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "unconfirmed",
+    "geocode_failed": "2026-12-08"
   },
   "44": {
     "name": "44",
@@ -2721,8 +3099,8 @@
     "address": "44 Callan St",
     "suburb": "Rozelle",
     "postcode": "2039",
-    "latitude": -33.862158,
-    "longitude": 151.1667068,
+    "latitude": -33.863061861056096,
+    "longitude": 151.16558721553915,
     "website": "https://linktr.ee/44_rozelle",
     "instagram": "@44_rozelle",
     "email": "",
@@ -2731,7 +3109,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "44 Callan St|Rozelle"
   },
   "gallery_371": {
     "name": "Gallery 371",
@@ -2739,8 +3120,8 @@
     "address": "371 Enmore Rd",
     "suburb": "Marrickville",
     "postcode": "2204",
-    "latitude": -33.903625,
-    "longitude": 151.1686398,
+    "latitude": -33.90378796420534,
+    "longitude": 151.16825364976268,
     "website": "https://www.gallery371.com.au/",
     "instagram": "@gallery371",
     "email": "louisebeck371@gmail.com",
@@ -2749,7 +3130,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "371 Enmore Rd|Marrickville"
   },
   "glass_artists": {
     "name": "Glass Artists' Gallery",
@@ -2757,8 +3141,8 @@
     "address": "Level 2, 68 Glebe Point Rd",
     "suburb": "Glebe",
     "postcode": "2037",
-    "latitude": -33.8803055,
-    "longitude": 151.1873884,
+    "latitude": -33.88287454282671,
+    "longitude": 151.19028435959186,
     "website": "https://glassartistsgallery.com.au/",
     "instagram": "@glassartistsgallery",
     "email": "",
@@ -2767,7 +3151,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "Level 2, 68 Glebe Point Rd|Glebe"
   },
   "mcglade_gallery_australian_catholic_university": {
     "name": "McGlade Gallery, Australian Catholic University",
@@ -2775,8 +3162,8 @@
     "address": "25a Barker Rd",
     "suburb": "Strathfield",
     "postcode": "2135",
-    "latitude": -33.876586,
-    "longitude": 151.078259,
+    "latitude": -33.876703254756876,
+    "longitude": 151.07833036563093,
     "website": "https://www.acu.edu.au/about-acu/faculties-directorates-and-staff/faculty-of-education-and-arts/acu-galleries/acu-mcglade-gallery-at-strathfield",
     "instagram": "@mcglade_gallery_acu",
     "email": "",
@@ -2785,7 +3172,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "25a Barker Rd|Strathfield"
   },
   "16albermarle_project_space": {
     "name": "16albermarle Project Space",
@@ -2793,8 +3183,8 @@
     "address": "16 Albermarle St",
     "suburb": "Newtown",
     "postcode": "2042",
-    "latitude": -33.8956327,
-    "longitude": 151.1760327,
+    "latitude": -33.8954528261354,
+    "longitude": 151.1771904324672,
     "website": "https://www.16albermarle.com/",
     "instagram": "@16albermarleprojectspace",
     "email": "john@16albermarle.com",
@@ -2803,7 +3193,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "16 Albermarle St|Newtown"
   },
   "studio_551": {
     "name": "Studio 551",
@@ -2811,8 +3204,8 @@
     "address": "551 King St",
     "suburb": "Newtown",
     "postcode": "2042",
-    "latitude": -33.9040224,
-    "longitude": 151.1799364,
+    "latitude": -33.90416550027253,
+    "longitude": 151.17993980185275,
     "website": "https://studio551.com.au/",
     "instagram": "@studio551_newtown",
     "email": "",
@@ -2821,7 +3214,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "551 King St|Newtown"
   },
   "upspace_gallery_and_studio": {
     "name": "UPSpace Gallery + Studio",
@@ -2829,8 +3225,8 @@
     "address": "Building 24, 142 Addison Rd",
     "suburb": "Marrickville",
     "postcode": "2204",
-    "latitude": -33.9025209,
-    "longitude": 151.1614379,
+    "latitude": -33.9024367075357,
+    "longitude": 151.16115153319382,
     "website": "https://www.upspacegallery.com/",
     "instagram": "@upspacegallery",
     "email": "contact@upspacegallery.com",
@@ -2839,7 +3235,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "Building 24, 142 Addison Rd|Marrickville"
   },
   "adelaide_perry": {
     "name": "Adelaide Perry Gallery",
@@ -2858,7 +3257,8 @@
     "accessibility": "",
     "source": "seed",
     "last_verified": "2026-08-17",
-    "geocode_failed": "2026-12-07"
+    "geocode_failed": "2026-12-08",
+    "address_source": "seed"
   },
   "mosman": {
     "name": "Mosman Art Gallery",
@@ -2876,7 +3276,10 @@
     "entry": "free",
     "accessibility": "Two dedicated parking spaces for people with disabilities at the side of the Gallery and Community Centre (corner Vista Street and Art Gallery Way), Permanent ramp at the front of the Gallery leading directly to Gallery Foyer, Lifts to all exhibition spaces, One wheelchair available on request, Wheelchair accessible toilet (ground floor)",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "unconfirmed",
+    "geocode_failed": "2026-12-08"
   },
   "art_bau": {
     "name": "Art Bau",
@@ -2884,8 +3287,8 @@
     "address": "1 Mitchell Rd",
     "suburb": "Brookvale",
     "postcode": "2100",
-    "latitude": -33.7628782,
-    "longitude": 151.2745749,
+    "latitude": -33.76190027502994,
+    "longitude": 151.2751515201644,
     "website": "https://www.artbau.com.au/",
     "instagram": "@artbau_by_frankie",
     "email": "",
@@ -2894,7 +3297,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "1 Mitchell Rd|Brookvale"
   },
   "depart": {
     "name": "depart Art Gallery",
@@ -2902,8 +3308,8 @@
     "address": "350 Pacific Highway",
     "suburb": "Lindfield",
     "postcode": "2070",
-    "latitude": -33.7749795,
-    "longitude": 151.1682637,
+    "latitude": -33.77503719353388,
+    "longitude": 151.16818099671747,
     "website": "https://mayflower-reindeer-by2b.squarespace.com/",
     "instagram": "@departgalleries",
     "email": "",
@@ -2912,7 +3318,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "350 Pacific Highway|Lindfield"
   },
   "gallery_lane_cove_and_creative_studios": {
     "name": "Gallery Lane Cove + Creative Studios",
@@ -2920,8 +3329,8 @@
     "address": "164 Longueville Rd",
     "suburb": "Lane Cove",
     "postcode": "2066",
-    "latitude": -33.8131139,
-    "longitude": 151.1705077,
+    "latitude": -33.81545394076303,
+    "longitude": 151.1702890561267,
     "website": "https://www.gallerylanecove.com.au/",
     "instagram": "@gallerylanecove",
     "email": "info@gallerylanecove.com.au",
@@ -2930,7 +3339,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "164 Longueville Rd|Lane Cove"
   },
   "harvey_galleries_seaforth": {
     "name": "Harvey Galleries Seaforth",
@@ -2948,7 +3360,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "unconfirmed",
+    "geocode_failed": "2026-12-08"
   },
   "mc_and_shelly": {
     "name": "M.C. & SHELLY Gallery",
@@ -2956,8 +3371,8 @@
     "address": "Shop 1, 934-936 Military Rd",
     "suburb": "Mosman",
     "postcode": "2088",
-    "latitude": -33.8243205,
-    "longitude": 151.2373094,
+    "latitude": -33.83143060348123,
+    "longitude": 151.244725925546,
     "website": "https://www.instagram.com/mcshelly.gallery/",
     "instagram": "@mcshelly.gallery",
     "email": "",
@@ -2966,16 +3381,19 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "Shop 1, 934-936 Military Rd|Mosman"
   },
   "michael_reid_northern_beaches": {
     "name": "Michael Reid Northern Beaches",
     "type": "commercial",
-    "address": "Shop 2/358 Barrenjoey Rd",
-    "suburb": "Newport",
-    "postcode": "2106",
-    "latitude": -33.6578208,
-    "longitude": 151.3175329,
+    "address": "2/22 Chard Rd",
+    "suburb": "Brookvale",
+    "postcode": "2100",
+    "latitude": -33.762973935205906,
+    "longitude": 151.27367369989383,
     "website": "https://michaelreidnorthernbeaches.com.au/",
     "instagram": "@michaelreid.northernbeaches",
     "email": "northernbeaches@michaelreid.com.au",
@@ -2984,7 +3402,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "2/22 Chard Rd|Brookvale"
   },
   "rochfort": {
     "name": "Rochfort Gallery",
@@ -2992,8 +3413,8 @@
     "address": "317 Pacific Highway",
     "suburb": "North Sydney",
     "postcode": "2070",
-    "latitude": -33.7762936,
-    "longitude": 151.1690976,
+    "latitude": -33.83215142388035,
+    "longitude": 151.20440187566027,
     "website": "https://rochfortgallery.com/",
     "instagram": "@rochfort_gallery",
     "email": "",
@@ -3002,7 +3423,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "317 Pacific Highway|North Sydney"
   },
   "bankstown_arts_centre": {
     "name": "Bankstown Arts Centre",
@@ -3010,8 +3434,8 @@
     "address": "5 Olympic Parade",
     "suburb": "Bankstown",
     "postcode": "2200",
-    "latitude": -33.918762,
-    "longitude": 151.0311493,
+    "latitude": -33.91864049898493,
+    "longitude": 151.03115560259016,
     "website": "https://www.bankstownartscentre.com.au/",
     "instagram": "@bankstownartscentre",
     "email": "",
@@ -3020,7 +3444,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "5 Olympic Parade|Bankstown"
   },
   "fairfield_city_museum_and_gallery": {
     "name": "Fairfield City Museum & Gallery",
@@ -3028,8 +3455,8 @@
     "address": "634 The Horsley Drive",
     "suburb": "Smithfield",
     "postcode": "2164",
-    "latitude": -33.8537529,
-    "longitude": 150.9410803,
+    "latitude": -33.85454049593834,
+    "longitude": 150.942082166938,
     "website": "https://www.fcmg.nsw.gov.au/Home",
     "instagram": "@fairfieldcitymuseumgallery",
     "email": "",
@@ -3038,7 +3465,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "634 The Horsley Drive|Smithfield"
   },
   "granville_centre": {
     "name": "Granville Centre Art Gallery",
@@ -3046,8 +3476,8 @@
     "address": "1 Memorial Drive",
     "suburb": "Granville",
     "postcode": "2142",
-    "latitude": -33.834589,
-    "longitude": 151.0133008,
+    "latitude": -33.83485354354991,
+    "longitude": 151.01355164585232,
     "website": "https://www.cumberland.nsw.gov.au/granville-centre-art-gallery",
     "instagram": "@granvillecentreartgallery",
     "email": "",
@@ -3056,7 +3486,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "1 Memorial Drive|Granville"
   },
   "hawkesbury_regional": {
     "name": "Hawkesbury Regional Gallery",
@@ -3064,8 +3497,8 @@
     "address": "300 George St",
     "suburb": "Windsor",
     "postcode": "2756",
-    "latitude": -33.6118609,
-    "longitude": 150.8138258,
+    "latitude": -33.60972830938234,
+    "longitude": 150.81748576965697,
     "website": "https://www.hawkesbury.nsw.gov.au/gallery",
     "instagram": "@hawkesburyregional_gallery",
     "email": "",
@@ -3074,7 +3507,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "300 George St|Windsor"
   },
   "hurstville_museum_and_gallery": {
     "name": "Hurstville Museum & Gallery",
@@ -3082,8 +3518,8 @@
     "address": "14 MacMahon St",
     "suburb": "Hurstville",
     "postcode": "2220",
-    "latitude": -33.964465,
-    "longitude": 151.1024219,
+    "latitude": -33.964436378359,
+    "longitude": 151.10240624381638,
     "website": "https://www.georgesriver.nsw.gov.au/Community/Art-and-Culture/Hurstville-Museum-Gallery/Exhibitions",
     "instagram": "@hurstvillemuseumgallery",
     "email": "",
@@ -3092,7 +3528,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "14 MacMahon St|Hurstville"
   },
   "liverpool_powerhouse": {
     "name": "Liverpool Powerhouse",
@@ -3100,8 +3539,8 @@
     "address": "1 Powerhouse Rd",
     "suburb": "Casula",
     "postcode": "2170",
-    "latitude": -33.9494662,
-    "longitude": 150.9128271,
+    "latitude": -33.94907367698712,
+    "longitude": 150.9131628260656,
     "website": "https://www.liverpoolpowerhouse.com.au/whats-on/galleries/current-exhibitions",
     "instagram": "@liverpoolpowerhouse",
     "email": "",
@@ -3110,7 +3549,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "1 Powerhouse Rd|Casula"
   },
   "penrith_regional": {
     "name": "Penrith Regional Gallery",
@@ -3118,8 +3560,8 @@
     "address": "86 River Rd",
     "suburb": "Emu Plains",
     "postcode": "2750",
-    "latitude": -33.7582939,
-    "longitude": 150.664527,
+    "latitude": -33.75832511683623,
+    "longitude": 150.66457099544542,
     "website": "https://www.penrithregionalgallery.com.au/",
     "instagram": "@penrithregionalgallery",
     "email": "gallerymailbox@ppandva.com.au",
@@ -3128,7 +3570,10 @@
     "entry": "free",
     "accessibility": "Penrith Regional Gallery is committed to accessibility, ensuring an inclusive and welcoming experience for all visitors.",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "86 River Rd|Emu Plains"
   },
   "powerhouse_castle_hill": {
     "name": "Powerhouse Castle Hill",
@@ -3136,8 +3581,8 @@
     "address": "2 Green Rd",
     "suburb": "Castle Hill",
     "postcode": "2154",
-    "latitude": -33.7244119,
-    "longitude": 150.9766794,
+    "latitude": -33.72422886253049,
+    "longitude": 150.97542705985435,
     "website": "https://powerhouse.com.au/visit/castle-hill",
     "instagram": "@powerhousemuseum",
     "email": "info@powerhouse.com.au",
@@ -3146,7 +3591,10 @@
     "entry": "free",
     "accessibility": "Access within the precinct is fully accessible, via ramps and elevators. Accessible toilets are available onsite. Accessible parking is available onsite. A limited number of wheelchairs are available for visitor use. Assistance animals are welcome.",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "2 Green Rd|Castle Hill"
   },
   "si_space_ideation_projects": {
     "name": "SI Space Ideation Projects",
@@ -3164,7 +3612,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "unconfirmed",
+    "geocode_failed": "2026-12-08"
   },
   "boom_gate": {
     "name": "Boom Gate Gallery",
@@ -3172,8 +3623,8 @@
     "address": "1300 Anzac Parade",
     "suburb": "Malabar",
     "postcode": "2036",
-    "latitude": -33.9701211,
-    "longitude": 151.2426502,
+    "latitude": -33.97088131868173,
+    "longitude": 151.24359025290588,
     "website": "https://www.nsw.gov.au/arts-and-culture/boom-gate-gallery",
     "instagram": "@boomgategallery",
     "email": "",
@@ -3182,7 +3633,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "1300 Anzac Parade|Malabar"
   },
   "kuringgai_art_centre": {
     "name": "Ku-ring-gai Art Centre",
@@ -3190,8 +3644,8 @@
     "address": "3 Recreation Ave",
     "suburb": "Roseville",
     "postcode": "2069",
-    "latitude": -33.7839284,
-    "longitude": 151.1841769,
+    "latitude": -33.783966464348914,
+    "longitude": 151.18422908395962,
     "website": "https://www.krg.nsw.gov.au/Things-to-do/Ku-ring-gai-Art-Centre/Exhibitions",
     "instagram": "@kuringgaiartcentre",
     "email": "",
@@ -3200,7 +3654,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "3 Recreation Ave|Roseville"
   },
   "wallarobba_arts_and_cultural_centre": {
     "name": "Wallarobba Arts and Cultural Centre",
@@ -3208,8 +3665,8 @@
     "address": "25 Edgeworth David Ave",
     "suburb": "Hornsby",
     "postcode": "2077",
-    "latitude": -33.7053422,
-    "longitude": 151.1050554,
+    "latitude": -33.705608095111764,
+    "longitude": 151.10488666658898,
     "website": "https://www.hornsby.nsw.gov.au/Community/Arts-and-culture/Wallarobba-Arts-and-Cultural-Centre",
     "instagram": "@hornsbycouncil",
     "email": "",
@@ -3218,7 +3675,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-17"
+    "last_verified": "2026-08-17",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "25 Edgeworth David Ave|Hornsby"
   },
   "yavuz": {
     "name": "Yavuz Gallery",
@@ -3226,8 +3686,8 @@
     "address": "56-64 Foster St",
     "suburb": "Surry Hills",
     "postcode": "2010",
-    "latitude": -33.8797985,
-    "longitude": 151.2102246,
+    "latitude": -33.88082416665496,
+    "longitude": 151.20962662018485,
     "website": "https://www.yavuzgallery.com",
     "instagram": "@amesyavuz",
     "email": "",
@@ -3236,7 +3696,9 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-18"
+    "last_verified": "2026-08-18",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "56-64 Foster St|Surry Hills"
   },
   "redfern_art_gallery": {
     "name": "Redfern Art Gallery",
@@ -3244,8 +3706,8 @@
     "address": "80 Redfern St",
     "suburb": "Redfern",
     "postcode": "2016",
-    "latitude": -33.8925002,
-    "longitude": 151.2019051,
+    "latitude": -33.89274868870322,
+    "longitude": 151.20532542551905,
     "website": "https://www.redfernartgallery.com.au/",
     "instagram": "@redfern_art_gallery",
     "email": "",
@@ -3254,17 +3716,20 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-18"
+    "last_verified": "2026-08-18",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "80 Redfern St|Redfern"
   },
   "artsite_contemporary": {
     "name": "Artsite Contemporary",
     "type": "commercial",
-    "address": "",
+    "address": "165-167 Salisbury Rd",
     "suburb": "Camperdown",
     "postcode": "2050",
     "latitude": -33.8896116,
     "longitude": 151.1800986,
-    "website": "",
+    "website": "https://artsite.com.au",
     "instagram": "@artsitecontemporary",
     "email": "",
     "phone": "",
@@ -3272,12 +3737,15 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-18"
+    "last_verified": "2026-08-18",
+    "address_source": "seed",
+    "geocoded_by": "unconfirmed",
+    "geocode_failed": "2026-12-08"
   },
   "lennox_street_studios": {
     "name": "Lennox Street Studios",
     "type": "commercial",
-    "address": "",
+    "address": "111 Lennox St",
     "suburb": "Newtown",
     "postcode": "2042",
     "latitude": -33.8961132,
@@ -3290,7 +3758,10 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-18"
+    "last_verified": "2026-08-18",
+    "address_source": "seed",
+    "geocoded_by": "unconfirmed",
+    "geocode_failed": "2026-12-08"
   },
   "gallery_9": {
     "name": "Gallery 9",
@@ -3298,8 +3769,8 @@
     "address": "",
     "suburb": "Darlinghurst",
     "postcode": "2010",
-    "latitude": -33.8783381,
-    "longitude": 151.219225,
+    "latitude": -33.8786769,
+    "longitude": 151.219428,
     "website": "",
     "instagram": "@gallery9syd",
     "email": "",
@@ -3308,7 +3779,9 @@
     "entry": "unknown",
     "accessibility": "",
     "source": "exhibition:instagram",
-    "last_verified": "2026-08-18"
+    "last_verified": "2026-08-18",
+    "geocoded_by": "osm-place",
+    "geocoded_address": "|Darlinghurst"
   },
   "clara_street_gallery": {
     "name": "Clara Street Gallery",
@@ -3316,8 +3789,8 @@
     "address": "1A Clara St",
     "suburb": "Erskineville",
     "postcode": "2043",
-    "latitude": -33.8991601,
-    "longitude": 151.1880437,
+    "latitude": -33.8991709680249,
+    "longitude": 151.18804405559635,
     "website": "https://www.clarastreetgallery.com/current-upcoming",
     "instagram": "@clarastreetgallery",
     "email": "admin@tbsss.org.au",
@@ -3326,7 +3799,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-18"
+    "last_verified": "2026-08-18",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "1A Clara St|Erskineville"
   },
   "tramsheds_harold_park": {
     "name": "Tramsheds Harold Park",
@@ -3334,8 +3810,8 @@
     "address": "1 Dalgal Way",
     "suburb": "Forest Lodge",
     "postcode": "2037",
-    "latitude": -33.8762496,
-    "longitude": 151.1782329,
+    "latitude": -33.87642220681537,
+    "longitude": 151.17805413027355,
     "website": "https://tramshedsharoldpark.com.au/",
     "instagram": "@tramsheds",
     "email": "",
@@ -3344,7 +3820,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-18"
+    "last_verified": "2026-08-18",
+    "address_source": "seed",
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "1 Dalgal Way|Forest Lodge"
   },
   "the_corner_gallery": {
     "name": "The Corner Gallery",
@@ -3362,7 +3841,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-18"
+    "last_verified": "2026-08-18",
+    "address_source": "seed",
+    "geocoded_by": "unconfirmed",
+    "geocode_failed": "2026-12-08"
   },
   "the_garden_gallery_royal_botanic_garden_sydney": {
     "name": "The Garden Gallery, Royal Botanic Garden Sydney",
@@ -3380,7 +3862,10 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-08-19"
+    "last_verified": "2026-08-19",
+    "address_source": "seed",
+    "geocoded_by": "unconfirmed",
+    "geocode_failed": "2026-12-08"
   },
   "b_e_ll": {
     "name": "B E LL",
@@ -3398,7 +3883,8 @@
     "entry": "free",
     "accessibility": "",
     "source": "seed",
-    "last_verified": "2026-09-03"
+    "last_verified": "2026-09-03",
+    "address_source": "seed"
   },
   "season": {
     "postcode": "",
@@ -3416,6 +3902,6 @@
     "address": "Joynton Avenue Creative Centre (JACC)",
     "website": "https://season-season.org/",
     "last_verified": "2026-09-15",
-    "geocode_failed": "2026-12-07"
+    "geocode_failed": "2026-12-08"
   }
 }
