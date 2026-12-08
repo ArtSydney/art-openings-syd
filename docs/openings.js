@@ -539,7 +539,7 @@ async function ensureMap(){
   try{ await loadLeaflet(); }catch(e){ $("#map-note").textContent = "The map couldn't load. The list still works."; return; }
   map = L.map("map", {scrollWheelZoom:false, zoomControl:true}).setView([-33.885, 151.205], 13);
   L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
-    maxZoom:18, attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+    maxZoom:18, attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · Gallery locations: <a href="https://www.spatial.nsw.gov.au/">NSW Spatial Services</a> (CC BY 4.0)',
   }).addTo(map);
   updateMap(true);
 }
@@ -550,14 +550,14 @@ function updateMap(fit){
   const byGal = {};
   state.filtered.forEach((ex) => {
     const g = ex._gal;
-    if(!g || !g.latitude || !g.longitude) return;
+    if(!g || !g.pinned || !g.latitude || !g.longitude) return;
     (byGal[g.id] = byGal[g.id] || {g, shows:[]}).shows.push(ex);
   });
   const pts = [];
   Object.values(byGal).forEach(({g, shows}) => {
     const icon = L.divIcon({className:"", html:'<span class="pin">' + shows.length + '</span>', iconSize:[30,30], iconAnchor:[15,15]});
     const m = L.marker([g.latitude, g.longitude], {icon, title:g.name, alt:g.name + ", " + shows.length + " exhibitions", keyboard:true}).addTo(map);
-    m.bindPopup('<b>' + esc(g.name) + '</b><br><span style="color:var(--muted)">' + esc([g.address, g.suburb].filter(Boolean).join(", ")) + '</span>' +
+    m.bindPopup('<b>' + esc(g.name) + '</b><br><span style="color:var(--muted)">' + esc(g.suburb || "") + '</span>' +
       '<ul>' + shows.map((ex) => '<li>' + esc(ex.title) + (ex.end_date ? ' <span style="color:var(--muted)">until ' + esc(fmt(ex.end_date)) + '</span>' : "") + '</li>').join("") + '</ul>' +
       (g.hours ? '<div style="margin-top:6px;color:var(--muted);font-size:13px">' + esc(g.hours.slice(0, 120)) + '</div>' : ""));
     m.on("click", () => highlightCards(g.id));

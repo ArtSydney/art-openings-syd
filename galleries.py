@@ -2,7 +2,7 @@
 
 Maintains a persistent database of Sydney galleries with location, contact,
 and visiting info. Seeded from a curated list, enriched from exhibition data,
-and geocoded via Nominatim (free, no API key).
+and placed on the map by geocode.py (NSW address points, then OpenStreetMap).
 
 Data model per gallery:
 
@@ -13,6 +13,10 @@ suburb        - Sydney suburb
 postcode      - Postcode
 latitude      - Decimal degrees (from geocoding)
 longitude     - Decimal degrees (from geocoding)
+geocoded_by   - How the pin was placed: nsw-address | osm-place (shown on the map)
+                or unconfirmed (coordinates kept, not shown on the map)
+geocoded_address - The "address|suburb" the pin was placed for; a pin follows its address
+address_source - "seed" when the address comes from SEED_GALLERIES; nothing else may change it
 website       - Gallery website URL
 instagram     - Instagram handle (@handle)
 email         - Contact email
@@ -25,17 +29,17 @@ last_verified - ISO date of last update
 """
 
 import json
+from collections import Counter
 import os
 import re
 import time
 import requests
 from datetime import datetime, timezone
 
+import geocode as geocoder
 import health
 
 GALLERIES_FILE = "galleries.json"
-NOMINATIM_URL = "https://nominatim.openstreetmap.org/search"
-USER_AGENT = "art-openings-syd/1.0 (github.com/SurlyKM/art-openings-syd)"
 
 # TLDs that indicate a scraped handle is actually an email domain, not Instagram
 _DOMAIN_TLD_RE = re.compile(
@@ -112,9 +116,6 @@ SEED_GALLERIES = [
     {"name": "Olsen Gallery", "type": "commercial", "suburb": "Woollahra",
      "address": "63 Jersey Rd", "website": "https://www.olsengallery.com",
      "instagram": "@olsengallery", "entry": "free"},
-    {"name": "Sarah Cottier Gallery", "type": "commercial", "suburb": "Alexandria",
-     "address": "6 MacDonald St", "website": "https://www.sarahcottiergallery.com",
-     "instagram": "@sarahcottiergallery", "entry": "free"},
     {"name": "Darren Knight Gallery", "type": "commercial", "suburb": "Waterloo",
      "address": "840 Elizabeth St", "website": "https://www.darrenknightgallery.com",
      "instagram": "@darrenknightgallery", "entry": "free"},
@@ -226,8 +227,8 @@ SEED_GALLERIES = [
     {"name": "VELVET LOBSTER", "type": "commercial", "suburb": "Surry Hills",
      "address": "Level 1/45 Hutchinson St", "website": "https://www.velvetlobster.com.au/",
      "instagram": "@velvet.lobster", "entry": "free"},
-    {"name": "Blender Gallery", "type": "commercial", "suburb": "Redfern",
-     "address": "Shop 2, 682 Bourke St", "website": "https://blendergallery.com/en-au",
+    {"name": "Blender Gallery", "type": "commercial", "suburb": "Paddington",
+     "address": "37B Elizabeth St", "website": "https://blendergallery.com/en-au",
      "instagram": "", "entry": "free"},
     {"name": "Brenda Colahan Fine Art", "type": "commercial", "suburb": "Redfern",
      "address": "G04/59 Great Buckingham St", "website": "https://bcfa.au/",
@@ -272,7 +273,7 @@ SEED_GALLERIES = [
      "address": "1A Clara St", "website": "https://www.clarastreetgallery.com/current-upcoming",
      "instagram": "@clarastreetgallery", "entry": "free"},
     {"name": "Gallery 144", "type": "commercial", "suburb": "Surry Hills",
-     "address": "144 Redfern St", "website": "https://www.gallery144.com.au/",
+     "address": "144 Commonwealth St", "website": "https://www.gallery144.com.au/",
      "instagram": "@gallery144__", "entry": "free"},
     {"name": "Redfern Art Gallery", "type": "commercial", "suburb": "Redfern",
      "address": "80 Redfern St", "website": "https://www.redfernartgallery.com.au/",
@@ -372,7 +373,7 @@ SEED_GALLERIES = [
      "address": "497 Parramatta Rd", "website": "https://www.articulateprojectspace.org",
      "instagram": "@articulateprojectspace", "entry": "free"},
     {"name": "Cross Art Projects", "type": "project_space", "suburb": "Kings Cross",
-     "address": "8 Llankelly Lane", "website": "https://www.crossart.com.au",
+     "address": "8 Llankelly Place", "website": "https://www.crossart.com.au",
      "instagram": "@thecrossartprojects", "entry": "free"},
     {"name": "Tap Gallery", "type": "ari", "suburb": "Darlinghurst",
      "address": "259 Riley St", "website": "https://tapgallery.org.au",
@@ -475,8 +476,8 @@ SEED_GALLERIES = [
     {"name": "M.C. & SHELLY Gallery", "type": "commercial", "suburb": "Mosman",
      "address": "Shop 1, 934-936 Military Rd", "website": "https://www.instagram.com/mcshelly.gallery/",
      "instagram": "@mcshelly.gallery", "entry": "free"},
-    {"name": "Michael Reid Northern Beaches", "type": "commercial", "suburb": "Newport",
-     "address": "Shop 2/358 Barrenjoey Rd", "website": "https://michaelreidnorthernbeaches.com.au/",
+    {"name": "Michael Reid Northern Beaches", "type": "commercial", "suburb": "Brookvale",
+     "address": "2/22 Chard Rd", "website": "https://michaelreidnorthernbeaches.com.au/",
      "instagram": "", "entry": "free"},
     {"name": "Rochfort Gallery", "type": "commercial", "suburb": "North Sydney",
      "address": "317 Pacific Highway", "website": "https://rochfortgallery.com/",
@@ -673,64 +674,6 @@ def fuzzy_match_gallery(galleries, name, threshold=0.85):
     return best_key
 
 # ---------------------------------------------------------------------------
-# Geocoding via Nominatim
-# ---------------------------------------------------------------------------
-
-class GeocodeBlocked(Exception):
-    """Nominatim answered with something other than JSON (throttled/blocked)."""
-
-
-# "Shop 2, ", "Level 1, ", "G04/", "Upper Level, 3/", "Building 24, " ...
-# Nominatim matches street addresses, not the unit in front of them.
-_UNIT_PREFIX = re.compile(
-    r"^\s*(?:(?:shop|suite|unit|level|ground floor|upper level|lower level|building|floor)"
-    r"\s*[\w-]*\s*,?\s*)+|^\s*[A-Z]?\d+[A-Z]?\s*/\s*", re.I)
-
-
-def _nominatim(query):
-    resp = requests.get(
-        NOMINATIM_URL,
-        params={"q": query, "format": "json", "limit": 1, "addressdetails": 1},
-        headers={"User-Agent": USER_AGENT},
-        timeout=15,
-    )
-    # Usage policy: at most one request per second, failures included.
-    time.sleep(1.1)
-    if resp.status_code in (403, 429) or "json" not in resp.headers.get("Content-Type", ""):
-        raise GeocodeBlocked(f"HTTP {resp.status_code} {resp.headers.get('Content-Type', '')}")
-    resp.raise_for_status()
-    return resp.json()
-
-
-def geocode(address, suburb):
-    """Geocode an address to lat/lng using Nominatim. Returns (lat, lng, postcode).
-
-    Tries the address as given, then without a unit prefix. Raises
-    GeocodeBlocked when Nominatim stops answering with JSON, so the caller
-    can stop for this run instead of hammering it with the rest of the list.
-    """
-    tail = [p for p in (suburb, "NSW", "Australia") if p]
-    queries = [", ".join([address] + tail) if address else ", ".join(tail)]
-    stripped = address or ""
-    for _ in range(3):              # "Upper Level, 3/81 Scott St" needs two passes
-        stripped = _UNIT_PREFIX.sub("", stripped).strip(" ,")
-    if stripped and stripped != address:
-        queries.append(", ".join([stripped] + tail))
-
-    for query in queries:
-        try:
-            results = _nominatim(query)
-        except GeocodeBlocked:
-            raise
-        except Exception as e:
-            print(f"[galleries] Geocode error for '{query}': {e}")
-            continue
-        if results:
-            r = results[0]
-            return float(r["lat"]), float(r["lon"]), r.get("address", {}).get("postcode", "")
-    return None, None, ""
-
-# ---------------------------------------------------------------------------
 # Instagram enrichment from gallery websites
 # ---------------------------------------------------------------------------
 
@@ -813,14 +756,48 @@ def enrich_gallery_instagram(galleries, max_fetches=10):
 # Seed + enrich
 # ---------------------------------------------------------------------------
 
+# Galleries that have closed, with where that was confirmed. Removed from
+# galleries.json on every run, even if an old listing names them again.
+CLOSED_GALLERIES = {
+    "Sarah Cottier Gallery": "closed 1 June 2024 (sarahcottiergallery.com/about)",
+    "25B": "farewell group show '25Bye' on @25b_gallery, posted 4 June 2025; no posts since",
+}
+
+
+def remove_closed(galleries):
+    for name, why in CLOSED_GALLERIES.items():
+        key = fuzzy_match_gallery(galleries, name)
+        if key:
+            del galleries[key]
+            print(f"[galleries] Removed {name}: {why}")
+
+
+def _suburb_postcodes(galleries):
+    """Suburb -> the postcode most galleries in that suburb already have."""
+    seen = {}
+    for g in galleries.values():
+        sub, pc = (g.get("suburb") or "").lower(), g.get("postcode") or ""
+        if sub and pc:
+            seen.setdefault(sub, Counter())[pc] += 1
+    return {sub: c.most_common(1)[0][0] for sub, c in seen.items()}
+
+
 def seed_galleries(galleries):
     """Add curated seed galleries that aren't already present.
 
     For existing entries, propagates name, address, website, entry, type,
     and instagram from seed — so fixes to seed names (e.g. Nanda/Hobbs)
     automatically flow through to galleries.json on the next pipeline run.
+
+    The seed address and suburb are the checked ones: they replace whatever
+    is stored (an address scraped long ago may be one the gallery has moved
+    away from). A blank seed field leaves the stored value alone. When the
+    suburb changes, the postcode follows it. A seed gallery is marked
+    address_source=seed so that nothing later in the run (exhibition
+    enrichment, scrapes) fills or changes its address.
     """
     added = 0
+    postcodes = _suburb_postcodes(galleries)
 
     for seed in SEED_GALLERIES:
         key = normalize_name(seed["name"])
@@ -830,9 +807,20 @@ def seed_galleries(galleries):
             # Propagate name from seed so fixes (e.g. backslash -> slash) self-heal
             if seed.get("name"):
                 galleries[matched]["name"] = seed["name"]
-            for field in ("address", "website", "entry", "type", "email", "hours"):
-                if seed.get(field) and not galleries[matched].get(field):
-                    galleries[matched][field] = seed[field]
+            g = galleries[matched]
+            for field in ("website", "entry", "type", "email", "hours"):
+                if seed.get(field) and not g.get(field):
+                    g[field] = seed[field]
+            if seed.get("suburb") and seed["suburb"] != g.get("suburb"):
+                print(f"[galleries] {seed['name']}: suburb {g.get('suburb')!r} -> {seed['suburb']!r} (seed)")
+                if g.get("suburb") or not g.get("postcode"):
+                    # a different suburb: the old postcode belongs to the old one
+                    g["postcode"] = postcodes.get(seed["suburb"].lower(), "")
+                g["suburb"] = seed["suburb"]
+            if seed.get("address") and seed["address"] != g.get("address"):
+                print(f"[galleries] {seed['name']}: address {g.get('address')!r} -> {seed['address']!r} (seed)")
+                g["address"] = seed["address"]
+            g["address_source"] = "seed"
             # Always apply seed instagram (seed is verified)
             if seed.get("instagram"):
                 galleries[matched]["instagram"] = seed["instagram"]
@@ -843,7 +831,7 @@ def seed_galleries(galleries):
             "type": seed.get("type", "commercial"),
             "address": seed.get("address", ""),
             "suburb": seed.get("suburb", ""),
-            "postcode": "",
+            "postcode": postcodes.get((seed.get("suburb") or "").lower(), ""),
             "latitude": None,
             "longitude": None,
             "website": seed.get("website", ""),
@@ -853,6 +841,7 @@ def seed_galleries(galleries):
             "hours": "",
             "entry": seed.get("entry", "unknown"),
             "accessibility": "",
+            "address_source": "seed",
             "source": "seed",
             "last_verified": datetime.now(tz=timezone.utc).strftime("%Y-%m-%d"),
         }
@@ -910,10 +899,13 @@ def enrich_from_exhibitions(galleries, state):
         matched_key = fuzzy_match_gallery(galleries, venue)
         if matched_key:
             g = galleries[matched_key]
-            if not g.get("suburb") and rec.get("suburb"):
-                g["suburb"] = rec["suburb"]
-            if not g.get("address") and rec.get("address"):
-                g["address"] = rec["address"]
+            # A seed gallery's address and suburb are hand-verified; a blank
+            # one is blank on purpose (B E LL gives no address).
+            if g.get("address_source") != "seed":
+                if not g.get("suburb") and rec.get("suburb"):
+                    g["suburb"] = rec["suburb"]
+                if not g.get("address") and rec.get("address"):
+                    g["address"] = rec["address"]
             if not g.get("website") and rec.get("website"):
                 web = rec["website"]
                 if not any(d in web for d in ["timeout", "broadsheet", "artalmanac",
@@ -928,55 +920,101 @@ def enrich_from_exhibitions(galleries, state):
     return added
 
 GEOCODE_RETRY_DAYS = 30
+# Failures recorded before geocode.py replaced the old street-level lookup
+# are retried at once rather than after GEOCODE_RETRY_DAYS.
+GEOCODER_SINCE = "2026-12-08"
 
 
-def geocode_missing(galleries, max_geocodes=20):
-    """Geocode galleries that have an address/suburb but no coordinates.
+def _metres(lat1, lng1, lat2, lng2):
+    import math
+    p1, p2 = math.radians(lat1), math.radians(lat2)
+    h = (math.sin((p2 - p1) / 2) ** 2 +
+         math.cos(p1) * math.cos(p2) * math.sin(math.radians(lng2 - lng1) / 2) ** 2)
+    return 2 * 6371000 * math.asin(math.sqrt(h))
 
-    An address Nominatim cannot place is stamped `geocode_failed` and left
-    alone for GEOCODE_RETRY_DAYS, instead of being retried (and failing)
-    every day. If Nominatim starts refusing requests, stop for this run.
+
+CONFIDENT_PINS = {"nsw-address", "osm-place"}
+
+
+def geocode_missing(galleries, max_geocodes=20, max_rechecks=None):
+    """Find a confident map location for each gallery.
+
+    Only two answers count as confident: the gallery's own property in the
+    NSW address register, or an OpenStreetMap place tagged as an art venue
+    whose name matches the gallery. Anything else is left off the map.
+
+    Coordinates are never deleted. A pin that cannot be confirmed (made by
+    the old geocoder, or placed for an address that has since been corrected)
+    keeps its coordinates, is marked `unconfirmed` and is not shown on the
+    map. The Directions link reads the coordinates, so it does not change.
+
+    A gallery that cannot be confirmed is stamped `geocode_failed` and tried
+    again after GEOCODE_RETRY_DAYS. If Nominatim or the NSW register stops
+    answering, stop for this run without changing anything else.
     """
-    geocoded, missed = 0, 0
     today = datetime.now(timezone.utc).date()
+    placed = missed = confirmed = unconfirmed = moved = 0
 
-    for key, g in galleries.items():
-        if geocoded + missed >= max_geocodes:
-            break
-        if g.get("latitude") is not None:
-            continue
-        if not g.get("address") and not g.get("suburb"):
-            continue
+    def due(g):
         failed = g.get("geocode_failed")
-        if failed:
-            try:
-                if (today - datetime.fromisoformat(failed).date()).days < GEOCODE_RETRY_DAYS:
-                    continue
-            except ValueError:
-                pass
-
+        if not failed or failed < GEOCODER_SINCE:
+            return True
         try:
-            lat, lng, postcode = geocode(g.get("address", ""), g.get("suburb", ""))
-        except GeocodeBlocked as e:
-            print(f"[galleries] Nominatim refused requests ({e}); stopping geocoding for this run")
-            health.report("geocoding", f"Nominatim refused requests ({e})")
-            break
-        if lat is not None:
-            g["latitude"] = lat
-            g["longitude"] = lng
-            if postcode and not g.get("postcode"):
-                g["postcode"] = postcode
+            return (today - datetime.fromisoformat(failed).date()).days >= GEOCODE_RETRY_DAYS
+        except ValueError:
+            return True
+
+    def where(g):
+        return f"{g.get('address') or ''}|{g.get('suburb') or ''}"
+
+    # A pin belongs to the address it was placed for. If the address has
+    # since been corrected by hand, the pin is no longer confirmed.
+    for g in galleries.values():
+        if g.get("geocoded_by") in CONFIDENT_PINS and g.get("geocoded_address") != where(g):
+            g["geocoded_by"] = "unconfirmed"
             g.pop("geocode_failed", None)
-            geocoded += 1
-        else:
-            g["geocode_failed"] = today.isoformat()
-            missed += 1
 
-    if geocoded or missed:
-        print(f"[galleries] Geocoded {geocoded} galleries, {missed} not found "
+    missing = [g for g in galleries.values()
+               if g.get("latitude") is None
+               and (g.get("address") or g.get("osm_place")) and due(g)][:max_geocodes]
+    recheck = [g for g in galleries.values()
+               if g.get("latitude") is not None
+               and g.get("geocoded_by") not in CONFIDENT_PINS and due(g)][:max_rechecks]
+
+    try:
+        for g in missing:
+            lat, lng, how = geocoder.locate(g)
+            if lat is not None:
+                g.update(latitude=lat, longitude=lng, geocoded_by=how, geocoded_address=where(g))
+                g.pop("geocode_failed", None)
+                placed += 1
+            else:
+                g["geocode_failed"] = today.isoformat()
+                missed += 1
+        for g in recheck:
+            lat, lng, how = geocoder.locate(g)
+            if lat is None:
+                g["geocoded_by"] = "unconfirmed"
+                g["geocode_failed"] = today.isoformat()
+                unconfirmed += 1
+                continue
+            d = _metres(g["latitude"], g["longitude"], lat, lng)
+            if d > 150:
+                moved += 1
+                print(f"[galleries] Moved {g.get('name')} {d:.0f} m to its {how} location")
+            g.update(latitude=lat, longitude=lng, geocoded_by=how, geocoded_address=where(g))
+            g.pop("geocode_failed", None)
+            confirmed += 1
+    except geocoder.GeocodeBlocked as e:
+        print(f"[galleries] Geocoding stopped for this run, nothing changed for the rest: {e}")
+        health.report("geocoding", f"Geocoding stopped: {e}")
+
+    if placed or missed or confirmed or unconfirmed:
+        print(f"[galleries] Placed {placed} new, {missed} not found; re-checked old pins: "
+              f"{confirmed} confirmed ({moved} moved), {unconfirmed} left off the map "
               f"(retry in {GEOCODE_RETRY_DAYS} days)")
+    return placed
 
-    return geocoded
 
 # ---------------------------------------------------------------------------
 # Build galleries output for frontend
@@ -996,6 +1034,7 @@ def build_galleries_json(galleries):
             "postcode": g.get("postcode", ""),
             "latitude": g.get("latitude"),
             "longitude": g.get("longitude"),
+            "pinned": g.get("geocoded_by") in CONFIDENT_PINS,
             "website": g.get("website", ""),
             "instagram": g.get("instagram", ""),
             "email": g.get("email", ""),
@@ -1029,6 +1068,7 @@ def update_galleries(state):
     galleries = load_galleries()
     seed_galleries(galleries)
     enrich_from_exhibitions(galleries, state)
+    remove_closed(galleries)
     geocode_missing(galleries)
     enrich_gallery_instagram(galleries)
     save_galleries(galleries)
