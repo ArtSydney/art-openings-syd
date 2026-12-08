@@ -543,6 +543,64 @@ SEED_GALLERIES = [
     {"name": "Wallarobba Arts and Cultural Centre", "type": "museum", "suburb": "Hornsby",
      "address": "25 Edgeworth David Ave", "website": "https://www.hornsby.nsw.gov.au/Community/Arts-and-culture/Wallarobba-Arts-and-Cultural-Centre",
      "instagram": "@hornsbycouncil", "entry": "free"},
+    # Addresses found 8 Dec 2026 for galleries that had only a suburb (source per line)
+    {"name": "Nasha", "type": "commercial", "suburb": "Haymarket",
+     "address": "Level 1, 215 Thomas St", "website": "",
+     "instagram": "@nasha.au", "entry": "unknown"},  # City of Sydney What's On; Sydney Contemporary
+    {"name": "Chauffeur", "type": "commercial", "suburb": "Darlinghurst",
+     "address": "3 Liverpool Lane", "website": "",
+     "instagram": "@chauffeur_syd", "entry": "unknown"},  # City of Sydney What's On, 2025
+    {"name": "Mega", "type": "commercial", "suburb": "Redfern",
+     "address": "14 Vine St", "website": "",
+     "instagram": "@_mega_mega_mega_mega_", "entry": "unknown"},  # ArtsHub review, 2024
+    {"name": "DRAW Space", "type": "commercial", "suburb": "Newtown",
+     "address": "31A Enmore Rd", "website": "",
+     "instagram": "@drawspacesydney", "entry": "unknown"},  # DRAW Space's own exhibition essay
+    {"name": "Ngununggula", "type": "commercial", "suburb": "Bowral",
+     "address": "1 Art Gallery Lane", "website": "",
+     "instagram": "@ngununggula", "entry": "unknown"},  # NSW Government visitor listing
+    {"name": "1301SW", "type": "commercial", "suburb": "Alexandria",
+     "address": "3 Hiles St", "website": "",
+     "instagram": "@1301sw_au", "entry": "unknown"},  # Ocula; Sydney Contemporary
+    {"name": "8 Wall Gallery", "type": "commercial", "suburb": "Paddington",
+     "address": "Suite 1, Level 1, 8 Soudan Lane", "website": "",
+     "instagram": "@8wallgallery", "entry": "unknown"},  # City of Sydney What's On
+    {"name": "Artereal", "type": "commercial", "suburb": "Rozelle",
+     "address": "747 Darling St", "website": "https://artereal.com.au",
+     "instagram": "@arterealgallery", "entry": "unknown"},  # Artguide; Time Out
+    {"name": "Artsite Contemporary", "type": "commercial", "suburb": "Camperdown",
+     "address": "165-167 Salisbury Rd", "website": "https://artsite.com.au",
+     "instagram": "@artsitecontemporary", "entry": "unknown"},  # artsite.com.au/about
+    {"name": "Blank Gallery", "type": "commercial", "suburb": "Haymarket",
+     "address": "Level 2, 17 Valentine St", "website": "",
+     "instagram": "@blankgalleryaus", "entry": "unknown"},  # City of Sydney What's On, 2024-25
+    {"name": "Central Space", "type": "commercial", "suburb": "Surry Hills",
+     "address": "Level 3, 342 Elizabeth St", "website": "",
+     "instagram": "@central_space_", "entry": "unknown"},  # City of Sydney What's On (Hibernian House)
+    {"name": "Goodspace", "type": "commercial", "suburb": "Chippendale",
+     "address": "Level 2, 115-119 Regent St", "website": "",
+     "instagram": "@goodspacegallery", "entry": "unknown"},  # Concrete Playground (above the Lord Gladstone Hotel)
+    {"name": "Lennox Street Studios", "type": "commercial", "suburb": "Newtown",
+     "address": "111 Lennox St", "website": "",
+     "instagram": "@lennoxstreetstudios", "entry": "unknown"},  # Time Out; City of Sydney What's On
+    {"name": "Local Edition", "type": "commercial", "suburb": "Glebe",
+     "address": "279 Broadway", "website": "",
+     "instagram": "@localedition.au", "entry": "unknown"},  # Classikon venue listing (single source)
+    {"name": "Prop Gallery", "type": "commercial", "suburb": "Ashfield",
+     "address": "1/361 Liverpool Rd", "website": "",
+     "instagram": "@prop.gallery", "entry": "unknown"},  # FBi Radio 2022; UNSW Kudos Offsite
+    {"name": "Scratch Art Space", "type": "commercial", "suburb": "Marrickville",
+     "address": "67 Sydenham Rd", "website": "",
+     "instagram": "@scratchartspace", "entry": "unknown"},  # Museums & Galleries NSW; Inner West Council
+    {"name": "Sydenham International", "type": "commercial", "suburb": "Marrickville",
+     "address": "81 Sydenham Rd", "website": "",
+     "instagram": "@sydenham_international", "entry": "unknown"},  # exhibition room sheet (single source)
+    {"name": "Tiles", "type": "commercial", "suburb": "Lewisham",
+     "address": "24 Victoria St", "website": "",
+     "instagram": "@tiles.lewisham", "entry": "unknown"},  # FBi Radio 2022
+    {"name": "Wentworth Galleries", "type": "commercial", "suburb": "Sydney",
+     "address": "175 Pitt St", "website": "https://www.wentworthgalleries.com.au",
+     "instagram": "@wentworth_galleries", "entry": "unknown"},  # wentworthgalleries.com.au/sydney
 ]
 
 # ---------------------------------------------------------------------------
