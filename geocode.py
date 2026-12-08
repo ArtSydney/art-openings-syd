@@ -48,7 +48,7 @@ _STREET = re.compile(r"^(?:[A-Z]?\d+[A-Z]?\s*/\s*)?(\d+)([A-Z]?)(?:\s*-\s*\d+[A-
 
 
 class GeocodeBlocked(Exception):
-    """Nominatim stopped answering; stop geocoding for this run."""
+    """Nominatim or the NSW register stopped answering; stop geocoding for this run."""
 
 
 def parse_address(address: str):
@@ -118,8 +118,8 @@ def nsw_lookup(address: str, suburb: str):
             # 87 is across the road), then the narrowest range.
             feats.sort(key=lambda f: _range_rank(f["attributes"].get("housenumber"), n))
     except Exception as e:
-        print(f"[geocode] NSW lookup failed for '{address}, {suburb}': {e}")
-        return None
+        # An outage is not "no such address": stop rather than unpin galleries.
+        raise GeocodeBlocked(f"NSW register lookup failed for '{address}, {suburb}': {e}") from e
     if not feats:
         return None
     g = feats[0]["geometry"]

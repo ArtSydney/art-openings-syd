@@ -925,8 +925,8 @@ def geocode_missing(galleries, max_geocodes=20, max_rechecks=None):
     map. The Directions link reads the coordinates, so it does not change.
 
     A gallery that cannot be confirmed is stamped `geocode_failed` and tried
-    again after GEOCODE_RETRY_DAYS. If Nominatim starts refusing requests,
-    stop for this run.
+    again after GEOCODE_RETRY_DAYS. If Nominatim or the NSW register stops
+    answering, stop for this run without changing anything else.
     """
     today = datetime.now(timezone.utc).date()
     placed = missed = confirmed = unconfirmed = moved = 0
@@ -982,8 +982,8 @@ def geocode_missing(galleries, max_geocodes=20, max_rechecks=None):
             g.pop("geocode_failed", None)
             confirmed += 1
     except geocoder.GeocodeBlocked as e:
-        print(f"[galleries] Nominatim refused requests ({e}); stopping geocoding for this run")
-        health.report("geocoding", f"Nominatim refused requests ({e})")
+        print(f"[galleries] Geocoding stopped for this run, nothing changed for the rest: {e}")
+        health.report("geocoding", f"Geocoding stopped: {e}")
 
     if placed or missed or confirmed or unconfirmed:
         print(f"[galleries] Placed {placed} new, {missed} not found; re-checked old pins: "
