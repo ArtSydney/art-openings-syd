@@ -29,6 +29,7 @@ last_verified - ISO date of last update
 """
 
 import json
+from collections import Counter
 import os
 import re
 import time
@@ -226,8 +227,8 @@ SEED_GALLERIES = [
     {"name": "VELVET LOBSTER", "type": "commercial", "suburb": "Surry Hills",
      "address": "Level 1/45 Hutchinson St", "website": "https://www.velvetlobster.com.au/",
      "instagram": "@velvet.lobster", "entry": "free"},
-    {"name": "Blender Gallery", "type": "commercial", "suburb": "Redfern",
-     "address": "Shop 2, 682 Bourke St", "website": "https://blendergallery.com/en-au",
+    {"name": "Blender Gallery", "type": "commercial", "suburb": "Paddington",
+     "address": "37B Elizabeth St", "website": "https://blendergallery.com/en-au",
      "instagram": "", "entry": "free"},
     {"name": "Brenda Colahan Fine Art", "type": "commercial", "suburb": "Redfern",
      "address": "G04/59 Great Buckingham St", "website": "https://bcfa.au/",
@@ -272,7 +273,7 @@ SEED_GALLERIES = [
      "address": "1A Clara St", "website": "https://www.clarastreetgallery.com/current-upcoming",
      "instagram": "@clarastreetgallery", "entry": "free"},
     {"name": "Gallery 144", "type": "commercial", "suburb": "Surry Hills",
-     "address": "144 Redfern St", "website": "https://www.gallery144.com.au/",
+     "address": "144 Commonwealth St", "website": "https://www.gallery144.com.au/",
      "instagram": "@gallery144__", "entry": "free"},
     {"name": "Redfern Art Gallery", "type": "commercial", "suburb": "Redfern",
      "address": "80 Redfern St", "website": "https://www.redfernartgallery.com.au/",
@@ -372,7 +373,7 @@ SEED_GALLERIES = [
      "address": "497 Parramatta Rd", "website": "https://www.articulateprojectspace.org",
      "instagram": "@articulateprojectspace", "entry": "free"},
     {"name": "Cross Art Projects", "type": "project_space", "suburb": "Kings Cross",
-     "address": "8 Llankelly Lane", "website": "https://www.crossart.com.au",
+     "address": "8 Llankelly Place", "website": "https://www.crossart.com.au",
      "instagram": "@thecrossartprojects", "entry": "free"},
     {"name": "Tap Gallery", "type": "ari", "suburb": "Darlinghurst",
      "address": "259 Riley St", "website": "https://tapgallery.org.au",
@@ -475,8 +476,8 @@ SEED_GALLERIES = [
     {"name": "M.C. & SHELLY Gallery", "type": "commercial", "suburb": "Mosman",
      "address": "Shop 1, 934-936 Military Rd", "website": "https://www.instagram.com/mcshelly.gallery/",
      "instagram": "@mcshelly.gallery", "entry": "free"},
-    {"name": "Michael Reid Northern Beaches", "type": "commercial", "suburb": "Newport",
-     "address": "Shop 2/358 Barrenjoey Rd", "website": "https://michaelreidnorthernbeaches.com.au/",
+    {"name": "Michael Reid Northern Beaches", "type": "commercial", "suburb": "Brookvale",
+     "address": "2/22 Chard Rd", "website": "https://michaelreidnorthernbeaches.com.au/",
      "instagram": "", "entry": "free"},
     {"name": "Rochfort Gallery", "type": "commercial", "suburb": "North Sydney",
      "address": "317 Pacific Highway", "website": "https://rochfortgallery.com/",
@@ -771,6 +772,16 @@ def remove_closed(galleries):
             print(f"[galleries] Removed {name}: {why}")
 
 
+def _suburb_postcodes(galleries):
+    """Suburb -> the postcode most galleries in that suburb already have."""
+    seen = {}
+    for g in galleries.values():
+        sub, pc = (g.get("suburb") or "").lower(), g.get("postcode") or ""
+        if sub and pc:
+            seen.setdefault(sub, Counter())[pc] += 1
+    return {sub: c.most_common(1)[0][0] for sub, c in seen.items()}
+
+
 def seed_galleries(galleries):
     """Add curated seed galleries that aren't already present.
 
@@ -778,11 +789,15 @@ def seed_galleries(galleries):
     and instagram from seed — so fixes to seed names (e.g. Nanda/Hobbs)
     automatically flow through to galleries.json on the next pipeline run.
 
-    Addresses are only filled when blank, never overwritten. A seed
-    gallery is marked address_source=seed so that nothing later in the run
-    (exhibition enrichment, scrapes) fills or changes its address.
+    The seed address and suburb are the checked ones: they replace whatever
+    is stored (an address scraped long ago may be one the gallery has moved
+    away from). A blank seed field leaves the stored value alone. When the
+    suburb changes, the postcode follows it. A seed gallery is marked
+    address_source=seed so that nothing later in the run (exhibition
+    enrichment, scrapes) fills or changes its address.
     """
     added = 0
+    postcodes = _suburb_postcodes(galleries)
 
     for seed in SEED_GALLERIES:
         key = normalize_name(seed["name"])
@@ -793,9 +808,18 @@ def seed_galleries(galleries):
             if seed.get("name"):
                 galleries[matched]["name"] = seed["name"]
             g = galleries[matched]
-            for field in ("address", "website", "entry", "type", "email", "hours"):
+            for field in ("website", "entry", "type", "email", "hours"):
                 if seed.get(field) and not g.get(field):
                     g[field] = seed[field]
+            if seed.get("suburb") and seed["suburb"] != g.get("suburb"):
+                print(f"[galleries] {seed['name']}: suburb {g.get('suburb')!r} -> {seed['suburb']!r} (seed)")
+                if g.get("suburb") or not g.get("postcode"):
+                    # a different suburb: the old postcode belongs to the old one
+                    g["postcode"] = postcodes.get(seed["suburb"].lower(), "")
+                g["suburb"] = seed["suburb"]
+            if seed.get("address") and seed["address"] != g.get("address"):
+                print(f"[galleries] {seed['name']}: address {g.get('address')!r} -> {seed['address']!r} (seed)")
+                g["address"] = seed["address"]
             g["address_source"] = "seed"
             # Always apply seed instagram (seed is verified)
             if seed.get("instagram"):
@@ -807,7 +831,7 @@ def seed_galleries(galleries):
             "type": seed.get("type", "commercial"),
             "address": seed.get("address", ""),
             "suburb": seed.get("suburb", ""),
-            "postcode": "",
+            "postcode": postcodes.get((seed.get("suburb") or "").lower(), ""),
             "latitude": None,
             "longitude": None,
             "website": seed.get("website", ""),
