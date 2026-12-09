@@ -1182,11 +1182,15 @@
     "72 bathurst street wea": "82bd31262a0a",
     "001 551 call sheet studio": "8a74fa8ded71",
     "50 glass maguraglass open ruby st studio": "2782cb2ad702",
-    "35th annual awards garden": "fd50d04b679c"
+    "35th annual awards garden": "fd50d04b679c",
+    "144 26 salon summer": "505c2032e99c",
+    "culture extinction goodspace": "8187ca8eb1a3",
+    "schmick sharehouse": "da8e37a125b0",
+    "china heights open world": "3069e4cdbc26"
   },
   "__meta__": {
-    "last_run": "2026-12-08T21:17:15.430745+00:00",
-    "instagram_latest": "2026-12-02T02:31:47+0000"
+    "last_run": "2026-12-09T23:59:31.995052+00:00",
+    "instagram_latest": "2026-12-08T23:38:41+0000"
   },
   "747cbd06e895": {
     "title": "Art openings Events and Things to do in Sydney, Australia",
@@ -21680,7 +21684,8 @@
     "source_url": "https://www.instagram.com/p/DgJVz-YkvYl/",
     "status": "active",
     "first_seen": "2026-12-07T09:51:30.746711+00:00",
-    "gallery_id": "arthouse"
+    "gallery_id": "arthouse",
+    "closing_soon_sent": true
   },
   "6aaa78bd6134": {
     "title": "William Potanin: Total Station",
@@ -21812,7 +21817,8 @@
     "source_url": "https://www.instagram.com/p/DgJVz-YkvYl/",
     "status": "active",
     "first_seen": "2026-12-07T09:51:32.405433+00:00",
-    "gallery_id": "stanley_street"
+    "gallery_id": "stanley_street",
+    "closing_soon_sent": true
   },
   "54b9a8b3ae08": {
     "title": "Martin King: Early Days of Ornithology",
@@ -21887,7 +21893,8 @@
     "source_url": "https://www.instagram.com/p/Df3O4xvDuPx/",
     "status": "active",
     "first_seen": "2026-12-07T09:51:33.484489+00:00",
-    "gallery_id": "eloise_cato"
+    "gallery_id": "eloise_cato",
+    "closing_soon_sent": true
   },
   "ab0c881c3f9a": {
     "title": "Vipoo Srivilasa | Joshua Charadia",
@@ -21906,7 +21913,8 @@
     "source_url": "https://www.instagram.com/p/Df3O4xvDuPx/",
     "status": "active",
     "first_seen": "2026-12-07T09:51:33.952106+00:00",
-    "gallery_id": "nsmith"
+    "gallery_id": "nsmith",
+    "closing_soon_sent": true
   },
   "c80f03e5a29f": {
     "title": "Hannah Lange: Where We Once Were",
@@ -22074,7 +22082,8 @@
     "source_url": "https://www.instagram.com/p/DflVNmBEhqJ/",
     "status": "active",
     "first_seen": "2026-12-07T09:51:34.991160+00:00",
-    "gallery_id": "flinders_street"
+    "gallery_id": "flinders_street",
+    "closing_soon_sent": true
   },
   "bc9a9d807734": {
     "title": "David Fairbairn | Kirsty Neilson",
@@ -23294,5 +23303,82 @@
     "source_url": "https://whatson.cityofsydney.nsw.gov.au/events/35th-annual-art-of-sydney-awards-exhibition",
     "status": "needs_review",
     "first_seen": "2026-12-07T22:42:40.594287+00:00"
+  },
+  "505c2032e99c": {
+    "title": "Summer Salon \u201926",
+    "artist": "",
+    "venue": "Gallery 144",
+    "address": "",
+    "suburb": "Surry Hills",
+    "start_date": "2026-01-26",
+    "end_date": "2026-01-23",
+    "opening_date": null,
+    "opening_time": null,
+    "website": "",
+    "instagram": "",
+    "description": "",
+    "source": "instagram",
+    "source_url": "https://www.instagram.com/p/DgtM_gUElGZ/",
+    "status": "closed",
+    "first_seen": "2026-12-09T23:59:23.791615+00:00",
+    "gallery_id": "gallery_144"
+  },
+  "8187ca8eb1a3": {
+    "title": "Group Exhibition: Extinction Culture",
+    "artist": "Group Exhibition",
+    "venue": "Goodspace",
+    "address": "",
+    "suburb": "Chippendale",
+    "start_date": null,
+    "end_date": null,
+    "opening_date": "2026-12-09",
+    "opening_time": "5-9 PM",
+    "website": "",
+    "instagram": "",
+    "description": "",
+    "source": "instagram",
+    "source_url": "https://www.instagram.com/p/DgtM_gUElGZ/",
+    "status": "active",
+    "first_seen": "2026-12-09T23:59:23.797172+00:00",
+    "gallery_id": "goodspace",
+    "opening_soon_sent": true
+  },
+  "da8e37a125b0": {
+    "title": "Group Exhibition: Sharehouse",
+    "artist": "Group Exhibition",
+    "venue": "Schmick Contemporary",
+    "address": "",
+    "suburb": "Haymarket",
+    "start_date": "2026-12-10",
+    "end_date": "2026-12-20",
+    "opening_date": "2026-12-10",
+    "opening_time": "6-8 PM",
+    "website": "",
+    "instagram": "",
+    "description": "",
+    "source": "instagram",
+    "source_url": "https://www.instagram.com/p/DgtM_gUElGZ/",
+    "status": "active",
+    "first_seen": "2026-12-09T23:59:24.904944+00:00",
+    "gallery_id": "schmick_contemporary"
+  },
+  "3069e4cdbc26": {
+    "title": "Group Exhibition: Open World",
+    "artist": "Group Exhibition",
+    "venue": "China Heights",
+    "address": "",
+    "suburb": "Surry Hills",
+    "start_date": null,
+    "end_date": null,
+    "opening_date": "2026-12-11",
+    "opening_time": "6-8 PM",
+    "website": "",
+    "instagram": "",
+    "description": "",
+    "source": "instagram",
+    "source_url": "https://www.instagram.com/p/DgtM_gUElGZ/",
+    "status": "active",
+    "first_seen": "2026-12-09T23:59:26.296127+00:00",
+    "gallery_id": "china_heights"
   }
 }

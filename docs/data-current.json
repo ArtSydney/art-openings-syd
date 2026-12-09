@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08T21:17:15.928891+00:00",
-  "count": 36,
+  "generated": "2026-12-09T23:59:32.774119+00:00",
+  "count": 39,
   "exhibitions": [
     {
       "id": "06374b9a8745",
@@ -649,6 +649,25 @@
       "status": "active"
     },
     {
+      "id": "8187ca8eb1a3",
+      "title": "Group Exhibition: Extinction Culture",
+      "artist": "Group Exhibition",
+      "venue": "Goodspace",
+      "gallery_key": "goodspace",
+      "address": "",
+      "suburb": "Chippendale",
+      "start_date": null,
+      "end_date": null,
+      "opening_date": "2026-12-09",
+      "opening_time": "5-9 PM",
+      "website": "",
+      "instagram": "",
+      "description": "",
+      "source": "instagram",
+      "source_url": "https://www.instagram.com/p/DgtM_gUElGZ/",
+      "status": "active"
+    },
+    {
       "id": "e7d943ebc679",
       "title": "SMALL \u2013 a big exhibition of tiny art",
       "artist": "Jennifer Burns",
@@ -665,6 +684,44 @@
       "description": "Over 450 works from 85 artists! It's the Tiliqua Tiliqua end of year show! Curated by Jennifer Burns and bringing together the work of 85 artists, this is the biggest show of our exhibition year. But the works are small \u2013 very small. Everything is 10 x 10 cm (or smaller) and nothing costs more than",
       "source": "city_of_sydney",
       "source_url": "https://whatson.cityofsydney.nsw.gov.au/events/small-a-big-exhibition-of-tiny-work",
+      "status": "active"
+    },
+    {
+      "id": "da8e37a125b0",
+      "title": "Group Exhibition: Sharehouse",
+      "artist": "Group Exhibition",
+      "venue": "Schmick Contemporary",
+      "gallery_key": "schmick_contemporary",
+      "address": "",
+      "suburb": "Haymarket",
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-20",
+      "opening_date": "2026-12-10",
+      "opening_time": "6-8 PM",
+      "website": "",
+      "instagram": "",
+      "description": "",
+      "source": "instagram",
+      "source_url": "https://www.instagram.com/p/DgtM_gUElGZ/",
+      "status": "active"
+    },
+    {
+      "id": "3069e4cdbc26",
+      "title": "Group Exhibition: Open World",
+      "artist": "Group Exhibition",
+      "venue": "China Heights Gallery",
+      "gallery_key": "china_heights",
+      "address": "",
+      "suburb": "Surry Hills",
+      "start_date": null,
+      "end_date": null,
+      "opening_date": "2026-12-11",
+      "opening_time": "6-8 PM",
+      "website": "",
+      "instagram": "",
+      "description": "",
+      "source": "instagram",
+      "source_url": "https://www.instagram.com/p/DgtM_gUElGZ/",
       "status": "active"
     },
     {
