@@ -1189,7 +1189,7 @@
     "china heights open world": "3069e4cdbc26"
   },
   "__meta__": {
-    "last_run": "2026-12-09T23:59:31.995052+00:00",
+    "last_run": "2026-12-11T02:29:33.764607+00:00",
     "instagram_latest": "2026-12-08T23:38:41+0000"
   },
   "747cbd06e895": {
@@ -20887,7 +20887,8 @@
     "status": "active",
     "first_seen": "2026-10-07T16:18:36.509972+00:00",
     "opening_soon_sent": true,
-    "gallery_id": "4a_centre_for_contemporary_asian_art"
+    "gallery_id": "4a_centre_for_contemporary_asian_art",
+    "closing_soon_sent": true
   },
   "a5ce0a9f068b": {
     "title": "Ren\u00e9e Est\u00e9e: One for Sorrow, Two for Joy",
@@ -23138,7 +23139,8 @@
     "source_url": "https://whatson.cityofsydney.nsw.gov.au/events/ancestor-spirits-and-in-the-half-light",
     "status": "active",
     "first_seen": "2026-12-07T10:39:32.171069+00:00",
-    "gallery_id": "4a_centre_for_contemporary_asian_art"
+    "gallery_id": "4a_centre_for_contemporary_asian_art",
+    "closing_soon_sent": true
   },
   "e7d943ebc679": {
     "title": "SMALL \u2013 a big exhibition of tiny art",
@@ -23379,6 +23381,7 @@
     "source_url": "https://www.instagram.com/p/DgtM_gUElGZ/",
     "status": "active",
     "first_seen": "2026-12-09T23:59:26.296127+00:00",
-    "gallery_id": "china_heights"
+    "gallery_id": "china_heights",
+    "opening_soon_sent": true
   }
 }
