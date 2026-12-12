@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T02:29:34.163906+00:00",
-  "count": 39,
+  "generated": "2026-12-12T02:21:02.784116+00:00",
+  "count": 38,
   "exhibitions": [
     {
       "id": "06374b9a8745",
@@ -413,25 +413,6 @@
       "end_date": "2026-12-23",
       "opening_date": "2026-12-02",
       "opening_time": "5-7 PM",
-      "website": "",
-      "instagram": "",
-      "description": "",
-      "source": "instagram",
-      "source_url": "https://www.instagram.com/p/DgbfPSfErgV/",
-      "status": "active"
-    },
-    {
-      "id": "8479aed49f41",
-      "title": "Group Exhibition: Pipsqueak Choir",
-      "artist": "Group Exhibition",
-      "venue": "Tiles",
-      "gallery_key": "tiles",
-      "address": "",
-      "suburb": "Lewisham",
-      "start_date": null,
-      "end_date": null,
-      "opening_date": "2026-12-04",
-      "opening_time": "6-8 PM",
       "website": "",
       "instagram": "",
       "description": "",
