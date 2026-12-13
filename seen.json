@@ -1190,7 +1190,7 @@
     "cj flower hendrys popup rutland shop street": "73405b21934a"
   },
   "__meta__": {
-    "last_run": "2026-12-12T02:21:02.227202+00:00",
+    "last_run": "2026-12-13T01:03:15.984698+00:00",
     "instagram_latest": "2026-12-08T23:38:41+0000"
   },
   "747cbd06e895": {
@@ -21607,7 +21607,7 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DgbfPSfErgV/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-12-07T09:51:29.588641+00:00",
     "gallery_id": "laila"
   },
@@ -21684,7 +21684,7 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DgJVz-YkvYl/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-12-07T09:51:30.746711+00:00",
     "gallery_id": "arthouse",
     "closing_soon_sent": true
@@ -21817,7 +21817,7 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DgJVz-YkvYl/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-12-07T09:51:32.405433+00:00",
     "gallery_id": "stanley_street",
     "closing_soon_sent": true
@@ -21858,7 +21858,8 @@
     "source_url": "https://www.instagram.com/p/DgJVz-YkvYl/",
     "status": "active",
     "first_seen": "2026-12-07T09:51:33.231346+00:00",
-    "gallery_id": "m_contemporary"
+    "gallery_id": "m_contemporary",
+    "closing_soon_sent": true
   },
   "4f6bd2ae8103": {
     "title": "Angela Lane and Clare Milledge: False Awakening",
@@ -21893,7 +21894,7 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/Df3O4xvDuPx/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-12-07T09:51:33.484489+00:00",
     "gallery_id": "eloise_cato",
     "closing_soon_sent": true
@@ -21913,7 +21914,7 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/Df3O4xvDuPx/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-12-07T09:51:33.952106+00:00",
     "gallery_id": "nsmith",
     "closing_soon_sent": true
@@ -22082,7 +22083,7 @@
     "description": "",
     "source": "instagram",
     "source_url": "https://www.instagram.com/p/DflVNmBEhqJ/",
-    "status": "active",
+    "status": "closed",
     "first_seen": "2026-12-07T09:51:34.991160+00:00",
     "gallery_id": "flinders_street",
     "closing_soon_sent": true
@@ -23269,7 +23270,8 @@
     "source_url": "https://whatson.cityofsydney.nsw.gov.au/events/call-sheet-001",
     "status": "active",
     "first_seen": "2026-12-07T10:39:33.617084+00:00",
-    "gallery_id": "studio_551"
+    "gallery_id": "studio_551",
+    "closing_soon_sent": true
   },
   "2782cb2ad702": {
     "title": "Glass art open studio @ maguraglass",
