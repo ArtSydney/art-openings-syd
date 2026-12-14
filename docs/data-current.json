@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-13T01:03:16.669766+00:00",
-  "count": 32,
+  "generated": "2026-12-14T00:43:22.907619+00:00",
+  "count": 30,
   "exhibitions": [
     {
       "id": "06374b9a8745",
@@ -57,25 +57,6 @@
       "description": "",
       "source": "instagram",
       "source_url": "https://www.instagram.com/p/DdDIJpgiVCK/",
-      "status": "active"
-    },
-    {
-      "id": "c920dca74cf4",
-      "title": "Andy Ewing | Kirthana Selvaraj",
-      "artist": "",
-      "venue": "4A Centre for Contemporary Asian Art",
-      "gallery_key": "4a_centre_for_contemporary_asian_art",
-      "address": "",
-      "suburb": "Haymarket",
-      "start_date": "2026-10-09",
-      "end_date": "2026-12-13",
-      "opening_date": "2026-10-09",
-      "opening_time": "6-8 PM",
-      "website": "",
-      "instagram": "",
-      "description": "",
-      "source": "instagram",
-      "source_url": "https://www.instagram.com/p/DeLGMVmktWH/",
       "status": "active"
     },
     {
@@ -494,25 +475,6 @@
       "description": "Kaori Endo\u2019s installation explores dreams as a conduit between the conscious and unconscious Born in Osaka and based in Tokyo, Endo is a textile and visual artist whose practice examines the social, political and ecological relationships embedded in everyday life. Her new site-specific installation",
       "source": "city_of_sydney",
       "source_url": "https://whatson.cityofsydney.nsw.gov.au/events/kaori-endo-sleeping-in-the-22nd-century",
-      "status": "active"
-    },
-    {
-      "id": "ddb3cfcf6e7f",
-      "title": "Ancestor Spirits and In the Half Light",
-      "artist": "",
-      "venue": "4A Centre for Contemporary Asian Art",
-      "gallery_key": "4a_centre_for_contemporary_asian_art",
-      "address": "181-187 Hay Street, Haymarket NSW 2000",
-      "suburb": "Glebe",
-      "start_date": "2026-12-09",
-      "end_date": "2026-12-13",
-      "opening_date": null,
-      "opening_time": null,
-      "website": "https://4a.com.au/",
-      "instagram": "@4a_aus",
-      "description": "Andy Ewing: Ancestor Spirits and Kirthana Selvaraj: In the Half Light 4A Centre for Contemporary Asian Art presents Andy Ewing: Ancestor Spirits , the first posthumous survey of pioneering queer Vietnamese-Australian artist and curator Andrew (Andy) Hau Ewing (1964\u20132021), alongside Kirthana Selvaraj",
-      "source": "city_of_sydney",
-      "source_url": "https://whatson.cityofsydney.nsw.gov.au/events/ancestor-spirits-and-in-the-half-light",
       "status": "active"
     },
     {
