@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T14:56:24.987793+00:00",
-  "count": 13,
+  "generated": "2026-12-20T15:10:58.849312+00:00",
+  "count": 11,
   "exhibitions": [
     {
       "id": "06374b9a8745",
@@ -209,44 +209,6 @@
       "description": "Kaori Endo\u2019s installation explores dreams as a conduit between the conscious and unconscious Born in Osaka and based in Tokyo, Endo is a textile and visual artist whose practice examines the social, political and ecological relationships embedded in everyday life. Her new site-specific installation",
       "source": "city_of_sydney",
       "source_url": "https://whatson.cityofsydney.nsw.gov.au/events/kaori-endo-sleeping-in-the-22nd-century",
-      "status": "active"
-    },
-    {
-      "id": "e7d943ebc679",
-      "title": "SMALL \u2013 a big exhibition of tiny art",
-      "artist": "Jennifer Burns",
-      "venue": "Tiliqua Tiliqua",
-      "gallery_key": "tiliqua_tiliqua",
-      "address": "257 Enmore Rd, Enmore NSW 2042",
-      "suburb": "Enmore",
-      "start_date": "2026-12-10",
-      "end_date": "2026-12-20",
-      "opening_date": null,
-      "opening_time": null,
-      "website": "https://www.tiliqua.com.au/",
-      "instagram": "@tiliquatiliqua",
-      "description": "Over 450 works from 85 artists! It's the Tiliqua Tiliqua end of year show! Curated by Jennifer Burns and bringing together the work of 85 artists, this is the biggest show of our exhibition year. But the works are small \u2013 very small. Everything is 10 x 10 cm (or smaller) and nothing costs more than",
-      "source": "city_of_sydney",
-      "source_url": "https://whatson.cityofsydney.nsw.gov.au/events/small-a-big-exhibition-of-tiny-work",
-      "status": "active"
-    },
-    {
-      "id": "da8e37a125b0",
-      "title": "Group Exhibition: Sharehouse",
-      "artist": "Group Exhibition",
-      "venue": "Schmick Contemporary",
-      "gallery_key": "schmick_contemporary",
-      "address": "",
-      "suburb": "Haymarket",
-      "start_date": "2026-12-10",
-      "end_date": "2026-12-20",
-      "opening_date": "2026-12-10",
-      "opening_time": "6-8 PM",
-      "website": "",
-      "instagram": "",
-      "description": "",
-      "source": "instagram",
-      "source_url": "https://www.instagram.com/p/DgtM_gUElGZ/",
       "status": "active"
     }
   ]
