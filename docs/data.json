@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-20T15:10:58.849303+00:00",
-  "count": 1086,
+  "generated": "2026-12-21T18:49:04.591221+00:00",
+  "count": 1087,
   "exhibitions": [
     {
       "id": "9515e19be2ea",
@@ -17709,6 +17709,25 @@
       "source": "city_of_sydney",
       "source_url": "https://whatson.cityofsydney.nsw.gov.au/events/call-sheet-001",
       "status": "closed"
+    },
+    {
+      "id": "00ceb50aef87",
+      "title": "Smart Expressions 2027",
+      "artist": "City Council",
+      "venue": "Art Space Gallery \u2013 The Concourse",
+      "gallery_key": "art_space_gallery_the_concourse",
+      "address": "Art Space Gallery \u2013 The Concourse, Victoria Avenue, Chatswood NSW, Australia",
+      "suburb": "Chatswood",
+      "start_date": "2027-02-17",
+      "end_date": "2027-04-04",
+      "opening_date": null,
+      "opening_time": null,
+      "website": "https://www.willoughby.nsw.gov.au/Events/Smart-Expressions-2027",
+      "instagram": "@https://www.instagram.com/willoughbyvisualarts/",
+      "description": "A Council-curated exhibition of student artworks selected from the 2026 HSC Visual Arts Higher School Certificate (HSC) Willoughby City Council presents an exhibition of student artworks selected from the 2026 NSW Higher School Certificate (HSC) practical examination in Visual Arts. Celebrating the",
+      "source": "city_of_sydney",
+      "source_url": "https://whatson.cityofsydney.nsw.gov.au/events/smart-expressions-2027",
+      "status": "active"
     },
     {
       "id": "747cbd06e895",
