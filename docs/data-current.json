@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T16:37:03.279489+00:00",
+  "generated": "2026-12-23T16:27:30.633636+00:00",
   "count": 12,
   "exhibitions": [
     {
@@ -38,25 +38,6 @@
       "description": "",
       "source": "instagram",
       "source_url": "https://www.instagram.com/p/Db7O-ilidjz/",
-      "status": "active"
-    },
-    {
-      "id": "af3bfcf757c0",
-      "title": "Holly Greenwood: Fever Dream",
-      "artist": "Holly Greenwood",
-      "venue": "Olsen Gallery",
-      "gallery_key": "olsen",
-      "address": "",
-      "suburb": "Woollahra",
-      "start_date": "2026-12-02",
-      "end_date": "2026-12-23",
-      "opening_date": "2026-12-02",
-      "opening_time": "5-7 PM",
-      "website": "",
-      "instagram": "",
-      "description": "",
-      "source": "instagram",
-      "source_url": "https://www.instagram.com/p/DgbfPSfErgV/",
       "status": "active"
     },
     {
@@ -209,6 +190,25 @@
       "description": "Kaori Endo\u2019s installation explores dreams as a conduit between the conscious and unconscious Born in Osaka and based in Tokyo, Endo is a textile and visual artist whose practice examines the social, political and ecological relationships embedded in everyday life. Her new site-specific installation",
       "source": "city_of_sydney",
       "source_url": "https://whatson.cityofsydney.nsw.gov.au/events/kaori-endo-sleeping-in-the-22nd-century",
+      "status": "active"
+    },
+    {
+      "id": "532af39aabca",
+      "title": "Celebrate the Lunar New Year with art",
+      "artist": "",
+      "venue": "The Shop Gallery",
+      "gallery_key": "the_shop",
+      "address": "112 Glebe Point Road, Glebe NSW 2037",
+      "suburb": "Glebe",
+      "start_date": "2027-02-04",
+      "end_date": "2027-02-10",
+      "opening_date": null,
+      "opening_time": null,
+      "website": "https://whatson.cityofsydney.nsw.gov.au/events/celebrate-the-lunar-new-year-with-art",
+      "instagram": "",
+      "description": "Australian Chinese Painting Society exhibits rice paper paintings for Lunar New Year. Celebrate the Lunar New Year with art. The Australian Chinese Painting Society members are exhibiting their rice paper paintings to celebrate the new year and welcomes visitors to come to view them.",
+      "source": "city_of_sydney",
+      "source_url": "https://whatson.cityofsydney.nsw.gov.au/events/celebrate-the-lunar-new-year-with-art",
       "status": "active"
     },
     {

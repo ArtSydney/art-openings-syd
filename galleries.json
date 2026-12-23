@@ -1571,11 +1571,11 @@
   "the_shop": {
     "name": "The Shop Gallery",
     "type": "commercial",
-    "address": "",
+    "address": "112 Glebe Point Road, Glebe NSW 2037",
     "suburb": "Glebe",
     "postcode": "2037",
-    "latitude": -33.8817508,
-    "longitude": 151.1888905,
+    "latitude": -33.88183838687287,
+    "longitude": 151.18880592217872,
     "website": "",
     "instagram": "@sesquitria",
     "email": "",
@@ -1585,8 +1585,8 @@
     "accessibility": "",
     "source": "exhibition:instagram",
     "last_verified": "2026-08-16",
-    "geocoded_by": "osm-place",
-    "geocoded_address": "|Glebe"
+    "geocoded_by": "nsw-address",
+    "geocoded_address": "112 Glebe Point Road, Glebe NSW 2037|Glebe"
   },
   "draw_space": {
     "name": "DRAW Space",
